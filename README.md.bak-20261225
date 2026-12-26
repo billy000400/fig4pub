@@ -1,0 +1,351 @@
+# fig4pub — provenance
+
+Figures collected for publication/presentation, with the exact command, model and
+input files that produced each one. Assembled 2026-12-18 (UTC 2026-12-19). Updated the same day: the CMS-format
+Brazil-band limit figures were added and the directory was renamed
+`figures4pub` -> `fig4pub`.
+
+Everything here is **expected / blind**: there are no collision data in any
+sensitivity figure. The only measured data that appear anywhere are the published
+CMS points in the background-validation figures.
+
+| file | what it shows |
+|---|---|
+| `octet_assignment_{purity,efficiency}_vs_mass.pdf` | Octet jet-assignment purity & efficiency vs mass — SPANet (two readouts) vs the CMS geometric pairing |
+| `octet_assignment_{purity,efficiency}_vs_mass_vanilla_vs_pairwise.pdf` | The same two quantities for **vanilla vs pairwise SPANet** vs CMS — an architecture comparison |
+| `octet_limit_assignment_only_spanet_vs_cms.pdf` | **Main limit figure.** Both pairing methods in one CMS-format Brazil-band panel |
+| `octet_limit_assignment_only_spanet.pdf` | The SPANet arm alone, with its own bands |
+| `octet_limit_assignment_only_cms_pairing.pdf` | The CMS geometric pairing alone, with its own bands |
+| `octet_limit_with_classifier_spanet_vs_cms.pdf` | The same, for the working point that **does** use the SPANet classification head |
+| `gluino_assignment_{purity,efficiency}_vs_mass.pdf` | Gluino jet-assignment purity & efficiency vs mass — SPANet vs the two cut-based baselines |
+| `background_validation_alpha_*.pdf` | QCD MC vs the published CMS dijet-search spectrum, three alpha categories |
+
+**This directory holds only the PDFs and this README.** Nothing is duplicated here:
+each section below gives the canonical path, on this volume, of the data file the
+figure was drawn from and of the script that produced it.
+
+---
+
+## Octet jet assignment purity and efficiency vs mass
+
+**Files:** `octet_assignment_purity_vs_mass.pdf`,
+`octet_assignment_efficiency_vs_mass.pdf`
+The original raster output of the same two figures is kept at
+`/maad-vol/hhh_analysis/maad_plots/jet_assignment_eff_pur/ak4_run3_presel_pairwise/after_preselection/summary/{purity,efficiency}_vs_mass.png`.
+
+**Curves**
+- `CMS (min Sigma|Delta R - 0.8|, 4 leading jets)` — the geometric pairing of arXiv:2206.09997
+- `SPANet (pairs from detection prob.)` — a dijet is emitted only when its detection probability passes
+- `SPANet (both pairs always)` — both dijets are always emitted, so the denominator matches CMS
+
+**Produced by** `/maad-vol/hhh_analysis/src/analysis/maad/jet_assignment_eff_pur_after_preselection.py`
+(run 2026-10-26), output at
+`/maad-vol/hhh_analysis/maad_plots/jet_assignment_eff_pur/ak4_run3_presel_pairwise/after_preselection/`
+
+| | |
+|---|---|
+| model | `ak4_run3_presel_pairwise` (pairwise attention) |
+| checkpoint | `logs/combined_ak4_run3_qcd_octet_pairwise_balanced/version_1`, epoch 105 |
+| signal predictions | `/maad-vol/spanet_predictions/ak4_run3_combined_presel_pairwise_on_octet` |
+| truth | `/maad-vol/mathias/combined_ak4_run3_eval/inputs/octet_ak4_run3_test_with_class` |
+| preselection | HLT (HT > 1050 GeV **or** AK8 pT > 550 GeV), >= 4 jets with pT > 80 GeV and abs(eta) < 2.5 |
+| definitions | `src/analysis/utils.calc_pur` / `calc_eff` on lookup tables from `src/analysis/resolved.parse_resolved_w_target_from_event` |
+
+**IMPORTANT — these two PDFs were regenerated, not taken from the original run.**
+The 2026-10-26 run wrote **PNG only**. The PDFs here were re-plotted from that run's
+own `eff_pur_summary.csv` by `/maad-vol/hhh_analysis/maad_plots/jet_assignment_eff_pur/ak4_run3_presel_pairwise/after_preselection/regenerate_summary_pdf.py`,
+using the method labels stored in that run's `configuration.json` and the asymmetric
+error bars from the `*_low` / `*_high` columns. Both inputs are in `/maad-vol/hhh_analysis/maad_plots/jet_assignment_eff_pur/ak4_run3_presel_pairwise/after_preselection/`. The regenerated figures were checked against the
+original PNGs and agree. The underlying numbers are untouched; only the rendering
+is new. To get a true vector original instead, re-run the generating script above.
+
+**Note on the curve set.** Both SPANet curves here come from the *same* pairwise
+model and differ only in readout, so this figure is **not** an architecture
+comparison. For vanilla vs pairwise SPANet see
+`octet_assignment_{purity,efficiency}_vs_mass_vanilla_vs_pairwise.pdf` and the
+section below.
+
+---
+
+## Octet jet assignment, vanilla vs pairwise SPANet vs CMS
+
+**Files:** `octet_assignment_purity_vs_mass_vanilla_vs_pairwise.pdf`,
+`octet_assignment_efficiency_vs_mass_vanilla_vs_pairwise.pdf`
+Built 2026-12-18; outputs and `configuration.json` at
+`/maad-vol/hhh_analysis/maad_plots/jet_assignment_eff_pur/three_models_vanilla_vs_pairwise/after_preselection/`.
+
+Three curves: the CMS geometric pairing, SPANet with plain attention, and SPANet
+with pairwise attention. **This is a genuine architecture comparison** — unlike the
+two-readout figure above.
+
+### Why it is a fair comparison
+
+| | |
+|---|---|
+| training options | the two runs differ in **exactly one** option, `use_pairwise_interactions` (0 vs 1). Same `training_file`, `testing_file`, `event_info_file`, `train_validation_split` = 0.95, `epochs` = 500, `num_attention_heads` = 6, everything else |
+| checkpoints | each model's **own best-validation** checkpoint: vanilla `combined_ak4_run3_qcd_octet_balanced/version_0`, epoch 84, val jet accuracy 0.463 (best of 0.463 / 0.459 / 0.460 over its three versions); pairwise `combined_ak4_run3_qcd_octet_pairwise_balanced/version_1`, epoch 105, 0.495 (best of 0.492 / 0.495 / 0.494) |
+| inference | both run on 2026-10-13 in the same session, same 11 octet test files, same order. Logs, naming the checkpoint on their first line: `/maad-vol/mathias/combined_ak4_run3_eval/predict_presel_vanilla.log` and `predict_presel_pairwise.log` |
+| inputs | identical row counts at all 11 masses, and byte-identical `Jets/pt`, `Jets/eta`, `Jets/phi` |
+| readout | **the same for both**: "both pairs always", so the denominator also matches the CMS baseline's. The detection-probability readout is not used here, because its threshold would confound the architecture difference |
+| cross-check | the CMS baseline was recomputed from the vanilla predictions and came out **byte-identical** to the one from the pairwise run, at all 11 masses. The plotting script re-checks this and aborts if it ever fails |
+
+### Produced by
+
+`jet_assignment_eff_pur_after_preselection.py` run a second time with the vanilla
+predictions substituted:
+
+```bash
+cd /maad-vol/hhh_analysis && python -m src.analysis.maad.jet_assignment_eff_pur_after_preselection \
+  --model ak4_run3_presel_pairwise \
+  --signal-pred-dir /maad-vol/spanet_predictions/ak4_run3_combined_presel_vanilla_on_octet \
+  --truth-dir /maad-vol/mathias/combined_ak4_run3_eval/inputs/octet_ak4_run3_test_with_class \
+  --formats png pdf
+```
+
+then merged into one figure by `plot_three_models.py`, kept next to the outputs in
+the directory above. Uncertainties are 68% Clopper-Pearson.
+
+### Result
+
+Pairwise attention is ahead of plain attention at **all 11 masses**, in both
+purity and efficiency.
+
+| m_S [GeV] | purity: CMS / vanilla / pairwise | efficiency: CMS / vanilla / pairwise |
+|---|---|---|
+| 500 | 0.209 / 0.186 / 0.213 | 0.285 / 0.255 / 0.291 |
+| 700 | 0.126 / 0.291 / 0.319 | 0.177 / 0.409 / 0.449 |
+| 1000 | 0.102 / 0.341 / 0.362 | 0.144 / 0.485 / 0.515 |
+| 1300 | 0.088 / 0.389 / 0.416 | 0.125 / 0.551 / 0.589 |
+| 1500 | 0.082 / 0.373 / 0.401 | 0.116 / 0.529 / 0.568 |
+
+**Report this honestly: at 500 GeV the vanilla model is *worse than the CMS
+geometric pairing*** in both purity (0.186 vs 0.209) and efficiency (0.255 vs
+0.285); only the pairwise model gets ahead there, and only barely. The SPANet
+advantage at the lowest mass is thin and belongs to the pairwise architecture.
+From 600 GeV upward both SPANet models beat CMS by a wide margin, and the gap
+grows with mass because the CMS geometric pairing degrades while SPANet improves.
+
+The relative pairwise-over-vanilla gain in purity runs from about +4% at 1400 GeV
+to about +14% at 500 GeV; in efficiency, roughly +7% to +14%.
+
+---
+
+## Octet sensitivity, SPANet assignment only vs CMS — the fits
+
+**This section holds no figures of its own.** It documents the fits behind the
+Brazil-band figures in the next section. The earlier two-curve comparison PDFs,
+`octet_sensitivity_spanet_vs_cms.pdf` and `octet_sensitivity_limit_ratio.pdf`, were
+**removed on 2026-12-18**, superseded by the CMS-format figures; the originals are
+still on uaf-2 at
+`~/maad_datacards/sets/<set>/results/{limit_comparison,limit_ratio}.pdf`.
+
+The limits are 95% CL **expected** upper limits on sigma x B in pb; where a curve
+crosses the generated sigma x B is the exclusion reach.
+
+**Card set** `ak4_run3_presel_pairwise_9M_assignment_only_no_deta_asym_dr1p6_det0p7`
+- on uaf-2: `~/maad_datacards/sets/<set>/`
+- on this volume: `/maad-vol/maad_datacards/sets/<set>/`
+- full provenance: `metadata/config.json` inside that set (both copies)
+
+**Selection.** SPANet arm: assignment only, both within-dijet `dR < 1.6`,
+`min(detection score) > 0.7`, **no** `|dEta(D1,D2)|` cut, **no** mass-asymmetry cut,
+and the classification head deliberately unused. CMS arm: the frozen baseline —
+geometric pairing, `dR < 2.0`, `|dEta| < 1.1`, asymmetry `< 0.10`. Both arms are
+computed from the **same rows of the same prediction files**, so no sample or
+normalisation difference can leak into the comparison.
+
+**Background.** Weighted QCD MC, 20 exclusive pt-hat samples, 10 prediction groups
+(1 eval + 9 extra 2M-per-bin groups), 242,998,606 rows read, identical for both arms.
+Per-bin MC statistics enter through `autoMCStats 10 0 1` (include-signal = 0).
+Two inclusive samples (`pthatmin_20_pthatmax_-1`, `pthatmin_200_pthatmax_-1`) are
+excluded to avoid double counting. No smooth parameterisation is fitted.
+
+**Fit.** `combine -M AsymptoticLimits -t -1 --expectSignal 0 --run blind`, `RMAX=100`,
+one datacard per mass holding the alpha categories as separate channels in a joint
+likelihood (shared POI `r`; `lumi_13p6TeV` lnN 1.016 and `qcd_norm` lnN 1.20
+correlated across channels). `r = 1` is the generated cross section.
+L = 355 /fb at 13.6 TeV is an **assumption**, flagged in the card header.
+
+**Result.** Geometric mean of CMS/SPANet over the 11 masses = **1.868**, SPANet
+stronger at **11/11** masses. Exclusion reach 752 -> **960 GeV**. Freezing the
+MC-stat nuisances (`--freezeParameters 'rgx{prop_bin.*}'`) gives 1.562, still 11/11,
+so about 84% of the margin survives with the MC error removed.
+
+**Caveat.** At this working point the `alpha_0p35_0p50` channel has exactly zero
+signal at 7 of 11 masses and was dropped by `trim_card.py` (a zero-signal channel is
+`r`-independent, and Combine otherwise aborts with `Null norm`). Those masses are
+therefore a 2-channel SPANet arm against a 3-channel CMS arm. Disclose this.
+
+---
+
+## Octet expected limit, CMS-format Brazil-band figures
+
+**Files**
+
+| file | working point | bands | median curves |
+|---|---|---|---|
+| `octet_limit_assignment_only_spanet_vs_cms.pdf` | assignment only | SPANet | SPANet **and** CMS pairing |
+| `octet_limit_assignment_only_spanet.pdf` | assignment only | SPANet | SPANet |
+| `octet_limit_assignment_only_cms_pairing.pdf` | assignment only | CMS pairing | CMS pairing |
+| `octet_limit_with_classifier_spanet_vs_cms.pdf` | **classification score used** | SPANet | SPANet **and** CMS pairing |
+
+### Unified format
+
+All four were redrawn on 2026-12-18 to share one format, so curves can be read
+**across** figures and not only within one:
+
+| | |
+|---|---|
+| x axis | `m_S [GeV]`, fixed range **500-1500 GeV** (not TeV) |
+| y axis | `95% CL sigma B [pb]`, log, fixed range **1e-3 to 6 pb** |
+| bands | 95% expected (yellow), 68% expected (green) — they belong to the **band method** only |
+| curves | band method dashed black; overlaid method blue dash-dot; generated cross section a solid red "theory" line |
+| labels | **Delphes** *Simulation*, 355 fb^-1 (13.6 TeV) |
+
+The y range is fixed rather than data-driven, which is what makes the figures
+comparable; the plotting script prints a warning and says so if a band would be
+clipped by it. Nothing was clipped in any of these four.
+
+**No observed limit** appears on any of them: the fits were run blind, so Combine
+wrote only the five expected quantiles (0.025, 0.16, 0.5, 0.84, 0.975) and no
+`quantileExpected = -1` entry.
+
+### Produced by
+
+`plot_brazil.py`, which imports `plot_limits_pr1.py` for the quantile reading and
+the card-driven r -> sigma x B conversion, so it cannot disagree with it:
+
+```bash
+python3 plot_brazil.py --bundle <set> --outdir <out> --name <stem> \
+  --band spanet --line cms_dr          # combined
+python3 plot_brazil.py --bundle <set> --outdir <out> --name <stem> --band spanet
+python3 plot_brazil.py --bundle <set> --outdir <out> --name <stem> \
+  --band cms_dr --band-label "CMS pairing"
+```
+
+**The r -> sigma x B conversion is not assumed.** For each mass the signal template
+integral of the card is divided by lumi x filter efficiency x the selected fraction
+of the test split, with raw entry counts from `tables/yields.csv`. In every set used
+here r = 1 came out exactly equal to the generated sigma x B, so the y axis is the
+physical cross section and the theory line is where r = 1.
+
+`mplhep` is not installed on uaf-2 and there is no `uv` there, so each bundle
+(cards, shapes, `metadata/`, `tables/`, `results/`; about 6-11 MB) was copied to a
+scratch directory and the plotting itself was run off-cluster.
+
+### The two working points
+
+| | assignment only | with classifier |
+|---|---|---|
+| card set | `ak4_run3_presel_pairwise_9M_assignment_only_no_deta_asym_dr1p6_det0p7` | `ak4_run3_presel_pairwise_9M_clsscore_no_deta_asym_dr2p0_det0p7_cls0p99` |
+| SPANet selection | assignment only, within-dijet dR < 1.6, min detection prob > 0.7 | assignment **plus** classification score log(P_octet/P_QCD) > 4.59512, within-dijet dR < 2.0, min detection prob > 0.7 |
+| classification head | **not used** | **used** |
+| SPANet median at 500 GeV | 0.673 pb | 0.698 pb |
+| SPANet median at 1500 GeV | 0.0139 pb | 0.00634 pb |
+| SPANet exclusion reach | **960 GeV** | **1058 GeV** |
+| CMS pairing reach | 752 GeV | 752 GeV (same frozen baseline) |
+
+Both share the identical frozen CMS baseline, which is why its curve is the same in
+both figures — a useful consistency check when reading them side by side.
+
+**The main study deliberately excludes the classification head**, so
+`octet_limit_assignment_only_*` are the figures that back its claims. The
+with-classifier figure is kept to show what the head buys (reach 960 -> 1058 GeV),
+not as a result of the assignment-only study. Do not mix them in one claim.
+
+**Provenance caveat on the with-classifier figure.** It was requested from a
+rendering whose source file was not on uaf-2 and whose generating script is not in
+`$HOME` there, so the card set was identified by matching the plotted curve rather
+than from a record: SPANet median 0.698 pb at 500 GeV and 0.00634 pb at 1500 GeV,
+against 0.724 / 0.00761 for the nearest alternative
+(`..._clsscore_no_deta_asym_dr1p8_det0p7_cls0p99`). The figure here is a fresh draw
+from the named set, so it is internally correct whatever the original was; if the
+original came from a different set, this figure should be regenerated from that one.
+
+### Crossings
+
+Computed by `plot_brazil.py` from the plotted curves themselves, and equal to what
+`reach.py` tabulated from the same fits — an independent check of the conversion:
+assignment-only SPANet **960 GeV**, with-classifier SPANet **1058 GeV**, CMS pairing
+**752 GeV**.
+
+The `alpha_0p35_0p50` caveat of the previous section applies to the assignment-only
+figures: they are drawn from the same fits.
+
+---
+
+## Gluino jet assignment purity and efficiency vs mass
+
+**Files:** `gluino_assignment_purity_vs_mass.pdf`,
+`gluino_assignment_efficiency_vs_mass.pdf`
+
+Sources:
+`/maad-vol/hhh_analysis/maad_plots/gluino_jet_assignment_eff_pur/gluino_{purity,efficiency}_vs_mass_spanet_both_with_chi2_d2_after_preselection.pdf`
+(run 2026-12-04; logs `run.log`, `run_am.log`, `run_d2.log` in that directory)
+
+**Produced by** `python -m src.analysis.maad.gluino.jet_assignment_eff_pur_after_preselection_gluino`
+
+**Curves** (`g -> qqq`, both triplets always, after preselection)
+- `SPANet with JMHA, trained after preselection` — `ak4_gluino_run3_presel_500_1500_pairwise`
+- `SPANet with JMHA, trained on all events` — `ak4_gluino_run3_full_500_1500_pairwise`
+- `Mass asymmetry A_m (6 leading jets)` — the mass-agnostic chi2 pairing (key `chi2_mass_agnostic`)
+- `Dalitz D2_[3,2] (6 leading jets)`
+
+Mean values per mass are in `/maad-vol/hhh_analysis/maad_plots/gluino_jet_assignment_eff_pur/gluino_avg_eff_pur_after_preselection.json`.
+
+**Caveat, same as for the octet figures.** The two SPANet curves are both the JMHA (pairwise)
+architecture and differ only in **training set**, not in architecture. There is no
+vanilla-SPANet gluino model on the volume, so a true "SPANet vs pairwise SPANet"
+gluino figure does not exist and cannot be made from what is stored.
+
+A three-curve variant without the Dalitz baseline is available at
+`.../three_methods/ak4_gluino_run3_presel_500_1500_pairwise/after_preselection/{purity,efficiency}_vs_mass.pdf`
+(one SPANet + A_m + D2).
+
+---
+
+## Background validation against the CMS dijet search
+
+**Files:** `background_validation_alpha_{0p15_0p25,0p25_0p35,0p35_0p50}.pdf`
+
+Source: `/maad-vol/hhh_analysis/maad_plots/background_validation_ak4/` (run 2026-09-24;
+that directory also carries a `REPRODUCE.md`, a `configuration.json` with every
+setting in the table below, and `cutflow.csv` / `cutflow_by_sample.csv`).
+
+Green histogram = our QCD multijet MC. Black points = the **published CMS
+measurement**, read from `/maad-vol/data/CMS-EXO-21-010/figure_9.json`
+(cross-section in pb/TeV with total uncertainty). This is the one figure here that
+contains real data.
+
+| | |
+|---|---|
+| QCD input | `/maad-vol/data/qcd_ak4`, 20 exclusive pt-hat samples |
+| excluded | `qcd_pthatmin_20.0_pthatmax_-1.0`, `qcd_pthatmin_200.0_pthatmax_-1.0` (inclusive, would double count) |
+| event weight | `sigma_pb * filter_efficiency * k / N_stored`, with `k = 1.0` (no k-factor applied) |
+| jets | pre-reconstructed `INPUTS/Jets` AK4 (anti-kT R = 0.4) |
+| trigger | applied: HT > 1050 GeV (jets pT > 30, abs(eta) < 3) **or** leading AK8 pT > 550 GeV, before the offline jet cut |
+| observable | `m_2j = (m_1 + m_2)/2`, Figure-9 variable-width binning from HEPData |
+| categories | alpha in (0.15,0.25) above 350 GeV, (0.25,0.35) above 530 GeV, (0.35,0.50) above 610 GeV |
+| axes | log-log, pb/TeV |
+
+`target_or_model_information_used = false` in the config: this validation uses no
+SPANet output at all. It tests the sample and the weighting, not the assignment.
+
+A `background_validation_ak4_notrigger` variant exists in the same parent directory
+for the no-HLT cross-check.
+
+---
+
+## Reproducing
+
+The assignment and background-validation figures come from scripts in
+`/maad-vol/hhh_analysis` and need only this
+volume. The sensitivity figures need Combine and currently live on uaf-2
+(`~/maad_datacards/`, helper scripts `run_set.sh`, `freeze.sh`, `trim_card.py`,
+`getlim2.py`, `reach.py`, `mkplots.sh` in `$HOME`); the card set itself is mirrored
+on this volume.
+
+Two things to know before re-running anything on NRP: the cluster silently rewrites
+`activeDeadlineSeconds` down to 21600 (6 h), so long pods die mid-job without an
+error; and pods scheduled on distant nodes stall on CephFS, so pin `nodeAffinity`
+to the San Diego nodes (`nrp-ai-100-01.sdsc`, `k8s-haosu-17.sdsc`, `patternlab.calit2`).
