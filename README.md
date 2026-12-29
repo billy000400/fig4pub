@@ -20,7 +20,9 @@ CMS points in the background-validation figures.
 | `octet_limit_assignment_only_spanet.pdf` | The SPANet arm alone, with its own bands |
 | `octet_limit_assignment_only_cms_pairing.pdf` | The CMS geometric pairing alone, with its own bands |
 | `octet_limit_with_classifier_spanet_vs_cms.pdf` | The same, for the working point that **does** use the SPANet classification head |
-| `gluino_assignment_{purity,efficiency}_vs_mass.pdf` | **LEVEL 1, trijet benchmark.** Gluino jet-assignment purity & efficiency vs mass — mass asymmetry A_m and Dalitz D2 vs two pairwise SPA-Net trainings, two trijet candidates per event throughout |
+| `gluino_resonance_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B left panel.** Fraction of reconstructible gluinos correctly reconstructed, against gluino mass, for four methods: mass asymmetry A_m, Dalitz distance D2, SPA-Net original attention, SPA-Net pairwise attention. Two trijet candidates per event for every method |
+| `gluino_event_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B right panel.** Fraction of events with two reconstructible gluinos in which both are correctly reconstructed, same four methods, same events |
+| `gluino_assignment_{purity,efficiency}_vs_mass.pdf` | **SUPERSEDED 2026-12-29**, moved to `_superseded_20261229/`. They used the 500-1500 GeV models and, worse, the *dijet* preselection; and their two SPA-Net curves differed in training set, not architecture |
 | `background_validation_alpha_*.pdf` | QCD MC vs the published CMS dijet-search spectrum, three alpha categories |
 
 **Publication style.** Every figure regenerated from 2026-12-25 onward is drawn
@@ -295,7 +297,18 @@ figures: they are drawn from the same fits.
 
 ---
 
-## Gluino jet assignment purity and efficiency vs mass
+## Gluino jet assignment purity and efficiency vs mass (SUPERSEDED 2026-12-29)
+
+> **Superseded.** These two figures were replaced on 2026-12-29 by
+> `gluino_resonance_efficiency_vs_mass.pdf` and
+> `gluino_event_efficiency_vs_mass.pdf`; see the Sec. 4.B section at the end of
+> this file. The PDFs are kept at `_superseded_20261229/`. Three things were
+> wrong with them for the manuscript: the models were the 500-1500 GeV
+> production, not the 21-point 500-2500 GeV one; the evaluation layered the
+> **dijet** preselection of CMS-EXO-21-010 on top of the trijet test file,
+> giving neither selection; and their two SPA-Net curves differed in training
+> set rather than in architecture, so they were not an attention comparison.
+> The description below is kept as the record of what they were.
 
 **Files:** `gluino_assignment_purity_vs_mass.pdf`,
 `gluino_assignment_efficiency_vs_mass.pdf`
@@ -386,11 +399,13 @@ common efficiency denominator, baselines identical across runs).
 |---|---|
 | `octet_assignment_*_vs_mass_three_methods.pdf` (= `*_vanilla_vs_pairwise.pdf`) | `src/analysis/maad/plot_assignment_three_methods.py` |
 | `octet_assignment_*_vs_mass.pdf` | `src/analysis/maad/plot_assignment_dp_readout.py` |
-| `gluino_assignment_*_vs_mass.pdf` | `src/analysis/maad/plot_gluino_assignment_methods.py` |
+| `gluino_assignment_*_vs_mass.pdf` (superseded) | `src/analysis/maad/plot_gluino_assignment_methods.py` |
+| `gluino_resonance_efficiency_vs_mass.pdf`, `gluino_event_efficiency_vs_mass.pdf` (Sec. 4.B, 2026-12-29) | `src/analysis/maad/gluino/plot_gluino_sec4b.py` via `src/analysis/maad/sec4b_panel.py` |
 | `background_validation_alpha_*.pdf` | `src/analysis/maad/plot_background_validation.py` |
 | `octet_limit_*.pdf` (all four) | `src/analysis/maad/plot_octet_limits.py` |
 | `octet_jet_accessibility_vs_mass.pdf`, `octet_conditional_efficiency_vs_mass.pdf` | `src/analysis/maad/plot_octet_accessibility.py` |
 | `octet_resonance_efficiency_vs_mass.pdf`, `octet_event_efficiency_vs_mass.pdf` (Sec. 4.A, 2026-12-28) | `src/analysis/maad/sec4a_panel.py`, called from `plot_assignment_three_methods.py` and `plot_octet_accessibility.py` |
+| the shared panel template behind all four of those | `src/analysis/maad/paper_panel.py` |
 
 The previous renderings are kept at `/maad-vol/fig4pub/_superseded_20261225/`.
 
@@ -663,3 +678,162 @@ the four `octet_limit_*.pdf` figures. They were not re-rendered. The gluino
 figures keep `$m_{\tilde{g}}$`, which is correct for that section.
 
 The previous renderings are at `/maad-vol/fig4pub/_superseded_20261228/`.
+
+
+---
+
+## Sec. 4.B: the two gluino efficiency panels, 2026-12-29
+
+**Files**
+
+| file | what it is |
+|---|---|
+| `gluino_resonance_efficiency_vs_mass.pdf` | left panel: resonance-level efficiency |
+| `gluino_event_efficiency_vs_mass.pdf` | right panel: event-level efficiency |
+| `gluino_resonance_efficiency_vs_mass.png`, `gluino_event_efficiency_vs_mass.png` | 300 dpi renders |
+| `gluino_assignment_preview.png` | the two panels side by side at the final publication size |
+| `previews/gluino_assignment_preview_guides.png` | the same with alignment guides on the axes edges |
+| `gluino_resonance_efficiency_vs_mass.csv`, `gluino_event_efficiency_vs_mass.csv` | the plotted numbers with their intervals and the integer counts behind them |
+| `gluino_counts.csv` | events, reconstructible gluinos, events with two, and the baselines' six-leading-jet ceiling, per mass |
+| `gluino_pairwise_gain_bootstrap.json` | paired-bootstrap sigma of the pairwise-minus-original difference |
+| `GLUINO_ASSIGNMENT_RESULTS.md` | the full manuscript-facing summary: setup, both complete tables, the comparisons, suggested observations |
+
+They are included side by side in one REVTeX `figure*` at `width=0.49\textwidth`.
+
+**Produced by**
+
+```
+python -m src.analysis.maad.gluino.sec4b_assignment_eval     # the numbers
+python -m src.analysis.maad.gluino.plot_gluino_sec4b         # the figures
+python -m src.analysis.maad.gluino.make_results_md           # the summary
+```
+
+Inference beforehand: `kube/jobs/gluino_qcd_ak4_run3/predict_presel_500_2500.yaml`,
+which runs `/maad-vol/billy/sec4b/predict_sec4b.py` on both frozen checkpoints.
+The two traditional baselines are the existing repository scripts, pointed at the
+new test file and otherwise unchanged:
+
+```
+python -m src.analysis.maad.gluino.mass_agnostic_baseline_gluino --input-file <test> --output-pred <out>
+python -m src.analysis.maad.gluino.dalitz_d2_baseline_gluino     --input-file <test> --output-pred <out>
+```
+
+**Models.** Both are the best-validation checkpoint of their run, selected on
+`validation_average_jet_accuracy` across every `version_*` directory (the newest
+directory's `best_model_path` is wrong after a restart, and the original-attention
+run is exactly that case). The two option files differ in **one line**,
+`use_pairwise_interactions`.
+
+| | original attention | pairwise attention |
+|---|---|---|
+| run | `ak4_qcd_gluino_run3_presel_500_2500_vanilla` | `ak4_qcd_gluino_run3_presel_500_2500_pairwise` |
+| checkpoint | `version_2`, epoch 79 | `version_2`, epoch 38 |
+| best validation jet accuracy | 0.132891 | 0.197887 |
+| parameters | 12,003,029 | 12,003,296 |
+| status when frozen | still training, ~epoch 105 | still training, ~epoch 122 |
+
+Pairwise attention is the four ParT-style two-body features ln k_T, ln z,
+ln dR, ln m^2 of every jet pair, embedded into a per-head attention bias. The
+**same four** the octet model uses (`num_pairwise_features` is 4 by default and
+overridden in neither option file), and **no explicit three-body feature**.
+
+**Events.** `/maad-vol/data/combined_ak4_qcd_gluino_run3_after_pre_selection_dataset/combined_test_ak4_qcd_gluino_run3_after_preselection_trijet.h5`
+— the held-out test split, after the CMS trijet preselection of arXiv:1810.10092
+Table 2 **region 1** (>=6 AK4 jets with pT > 30 GeV and |eta| < 2.4, HT > 650 GeV,
+sixth jet pT > 40 GeV), already applied in the file. **No** further selection:
+not the dijet preselection the old pipeline layered on, and no mass-dependent
+region cut. QCD events are excluded from both metrics. Every method emits
+exactly two trijet candidates per event; no DP threshold, no working-point cut,
+no event classification.
+
+**Resonance-level efficiency** — correctly reconstructed gluinos over all
+reconstructible gluinos. Uncertainties in the CSV; values here to 4 decimals.
+
+| m_gluino [GeV] | reconstructible | A_m | D2 | original | pairwise |
+|---|---|---|---|---|---|
+| 500 | 51273 | 0.1267 | 0.0694 | 0.1805 | 0.2751 |
+| 600 | 58157 | 0.1376 | 0.0701 | 0.1911 | 0.2924 |
+| 700 | 62828 | 0.1497 | 0.0677 | 0.1869 | 0.2857 |
+| 800 | 65977 | 0.1535 | 0.0678 | 0.1864 | 0.2815 |
+| 900 | 68035 | 0.1611 | 0.0681 | 0.1851 | 0.2818 |
+| 1000 | 69814 | 0.1691 | 0.0639 | 0.1807 | 0.2844 |
+| 1100 | 70842 | 0.1734 | 0.0656 | 0.1886 | 0.2912 |
+| 1200 | 71769 | 0.1811 | 0.0625 | 0.1930 | 0.2975 |
+| 1300 | 72636 | 0.1801 | 0.0614 | 0.1925 | 0.3008 |
+| 1400 | 73410 | 0.1858 | 0.0588 | 0.1991 | 0.3069 |
+| 1500 | 73470 | 0.1918 | 0.0581 | 0.2058 | 0.3157 |
+| 1600 | 73959 | 0.1951 | 0.0586 | 0.2100 | 0.3191 |
+| 1700 | 74445 | 0.1956 | 0.0557 | 0.2236 | 0.3378 |
+| 1800 | 74829 | 0.1985 | 0.0572 | 0.2349 | 0.3506 |
+| 1900 | 74998 | 0.2032 | 0.0527 | 0.2517 | 0.3636 |
+| 2000 | 75207 | 0.2044 | 0.0527 | 0.2639 | 0.3786 |
+| 2100 | 75362 | 0.2069 | 0.0547 | 0.2767 | 0.3929 |
+| 2200 | 75643 | 0.2061 | 0.0493 | 0.2841 | 0.4030 |
+| 2300 | 75689 | 0.2087 | 0.0499 | 0.2890 | 0.4164 |
+| 2400 | 75918 | 0.2105 | 0.0493 | 0.2789 | 0.4133 |
+| 2500 | 76087 | 0.2129 | 0.0483 | 0.2578 | 0.3905 |
+
+**Event-level efficiency** — events with both gluinos correct over events with
+both reconstructible.
+
+| m_gluino [GeV] | events with two | A_m | D2 | original | pairwise |
+|---|---|---|---|---|---|
+| 500 | 18441 | 0.1022 | 0.0343 | 0.1304 | 0.2260 |
+| 600 | 21268 | 0.1076 | 0.0356 | 0.1411 | 0.2422 |
+| 700 | 23319 | 0.1205 | 0.0346 | 0.1396 | 0.2387 |
+| 800 | 24725 | 0.1236 | 0.0372 | 0.1412 | 0.2370 |
+| 900 | 25584 | 0.1341 | 0.0394 | 0.1441 | 0.2438 |
+| 1000 | 26495 | 0.1398 | 0.0370 | 0.1392 | 0.2477 |
+| 1100 | 26900 | 0.1467 | 0.0399 | 0.1494 | 0.2570 |
+| 1200 | 27349 | 0.1564 | 0.0385 | 0.1536 | 0.2659 |
+| 1300 | 27803 | 0.1537 | 0.0383 | 0.1546 | 0.2691 |
+| 1400 | 28277 | 0.1608 | 0.0368 | 0.1623 | 0.2801 |
+| 1500 | 28321 | 0.1684 | 0.0385 | 0.1682 | 0.2864 |
+| 1600 | 28459 | 0.1724 | 0.0387 | 0.1728 | 0.2909 |
+| 1700 | 28802 | 0.1738 | 0.0362 | 0.1883 | 0.3114 |
+| 1800 | 28999 | 0.1775 | 0.0398 | 0.1990 | 0.3241 |
+| 1900 | 29156 | 0.1825 | 0.0370 | 0.2195 | 0.3397 |
+| 2000 | 29286 | 0.1847 | 0.0374 | 0.2317 | 0.3536 |
+| 2100 | 29202 | 0.1922 | 0.0400 | 0.2491 | 0.3735 |
+| 2200 | 29405 | 0.1907 | 0.0363 | 0.2560 | 0.3833 |
+| 2300 | 29528 | 0.1928 | 0.0370 | 0.2658 | 0.3998 |
+| 2400 | 29595 | 0.1973 | 0.0369 | 0.2567 | 0.4014 |
+| 2500 | 29654 | 0.1993 | 0.0359 | 0.2385 | 0.3779 |
+
+**What the numbers say**
+
+- Pairwise attention wins at **21 of 21** masses in **both** metrics. Resonance
+  level +9.46 to +13.44 percentage points, event level
+  +9.56 to +14.47. The smallest gain is tens of paired-bootstrap
+  sigmas.
+- Pairwise SPA-Net beats the better traditional algorithm (always A_m) at 21 of
+  21 masses in both metrics. **Original** SPA-Net does not: at event level it is
+  at or below A_m at 1000, 1200 and 1500 GeV.
+- D2 alone is far the weakest method and is the only curve that falls with mass.
+- Both networks peak near 2300-2400 GeV and fall at 2500, the top of the
+  training range. Stated as an observation; no cause investigated.
+
+**Two conventions worth stating in the manuscript**
+
+1. The two traditional algorithms use the **six highest-pT stored jets**, not
+   the six highest-pT jets passing the trijet preselection. The two collections
+   coincide in 92.79% of preselected signal events. The implementations
+   were not changed.
+2. 25.3% of reconstructible gluinos have at least one decay jet outside
+   those six leading jets and are unreachable by either baseline at any working
+   point. SPA-Net reads all 10 stored jets. The denominator counts those
+   gluinos for every method, so the cost is measured rather than hidden.
+
+**Geometry.** Identical to the Sec. 4.A octet panels, because all four are drawn
+by `src/analysis/maad/paper_panel.py`: canvas 7.2 x 6.4 in, MediaBox
+`0 0 518.4 460.8`, no CropBox in any of them, axes rect
+`(0.131944444, 0.1328125, 0.845833333, 0.8046875)`, y range 0-1 with majors
+every 0.2. The gluino pair differs only in x range (440-2560 GeV, majors every
+500, minors every 100) and in carrying four curves. Verified programmatically:
+no raster image XObject, no Type 3 font, both fonts Type0 with an embedded
+`/FontFile`.
+
+**Caveat.** Both trainings were still running when these checkpoints were
+frozen. Neither best-validation value had moved for tens of epochs, but if
+either run eventually improves, these figures should be regenerated — the three
+commands above reproduce everything from the checkpoints.
