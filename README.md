@@ -20,6 +20,10 @@ CMS points in the background-validation figures.
 | `octet_limit_assignment_only_spanet.pdf` | The SPANet arm alone, with its own bands |
 | `octet_limit_assignment_only_cms_pairing.pdf` | The CMS geometric pairing alone, with its own bands |
 | `octet_limit_with_classifier_spanet_vs_cms.pdf` | The same, for the working point that **does** use the SPANet classification head |
+| `octet_limit_architecture_assignment_only.pdf` | **LEVEL 3, architecture comparison, assignment only.** CMS geometric pairing vs SPA-Net original attention vs SPA-Net pairwise attention, each at its own working point. Geometric mean of limit(CMS)/limit(SPA-Net) over the 11 masses: **1.436** (original, stronger at 9/11) and **1.868** (pairwise, 11/11); pairwise over original **1.301**. Reach 752 / 958 / 960 GeV. New name, added 2026-12-29; nothing it replaces |
+| `octet_limit_architecture_with_classification.pdf` | **LEVEL 3, architecture comparison, with the event-classification head.** Same three strategies. Geometric means **2.561** (original, 10/11) and **2.772** (pairwise, 11/11); pairwise over original **1.082**. Reach 752 / 1203 / 1143 GeV. The CMS baseline has no event-level tagger, so this branch compares the two SPA-Net curves with each other, not with the baseline |
+| `octet_limit_architecture_*_same_wp.pdf` | **Control for the two above.** Both architectures read at one and the same selection (assignment: dR < 1.6, DP > 0.7; classifier: dR < 2.0, DP > 0.7, P(S) > 0.99 — the pairwise arm's published points), so only the network differs. Pairwise over original **1.347** and **1.308** |
+| `OCTET_ARCHITECTURE_SENSITIVITY.md` | Per-mass limit tables, ratios, the working-point selection rule, model provenance and the caveats behind the four figures above. Every number in it is computed from the four CSVs beside it |
 | `gluino_resonance_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B left panel.** Fraction of reconstructible gluinos correctly reconstructed, against gluino mass, for four methods: mass asymmetry A_m, Dalitz distance D2, SPA-Net original attention, SPA-Net pairwise attention. Two trijet candidates per event for every method |
 | `gluino_event_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B right panel.** Fraction of events with two reconstructible gluinos in which both are correctly reconstructed, same four methods, same events |
 | `gluino_assignment_{purity,efficiency}_vs_mass.pdf` | **SUPERSEDED 2026-12-29**, moved to `_superseded_20261229/`. They used the 500-1500 GeV models and, worse, the *dijet* preselection; and their two SPA-Net curves differed in training set, not architecture |
@@ -837,3 +841,98 @@ no raster image XObject, no Type 3 font, both fonts Type0 with an embedded
 frozen. Neither best-validation value had moved for tens of epochs, but if
 either run eventually improves, these figures should be regenerated — the three
 commands above reproduce everything from the checkpoints.
+
+## Architecture sensitivity comparison, 2026-12-29
+
+**Files**
+
+`octet_limit_architecture_assignment_only.{pdf,png,csv}`,
+`octet_limit_architecture_with_classification.{pdf,png,csv}`,
+`octet_limit_architecture_assignment_only_same_wp.{pdf,png,csv}`,
+`octet_limit_architecture_with_classification_same_wp.{pdf,png,csv}`,
+`OCTET_ARCHITECTURE_SENSITIVITY.md`.
+
+All five names are new. Nothing `main.tex` references was touched.
+
+**What was missing.** The projected-sensitivity study existed for the CMS
+geometric baseline and for SPA-Net with pairwise attention, with and without the
+event-classification head, but not for SPA-Net with the **original** attention.
+These four figures close that gap: strategy 2 (original, assignment only) and
+strategy 4 (original, assignment plus classification).
+
+**Models.** Identical runs but for one flag.
+
+| strategy | run | checkpoint | val. avg. jet accuracy |
+|---|---|---|---|
+| original attention | `combined_ak4_run3_qcd_octet_balanced` | `version_0/epoch=84-step=102680` | **0.463067** |
+| pairwise attention | `combined_ak4_run3_qcd_octet_pairwise_balanced` | `version_1/epoch=105-step=128048` | **0.494527** |
+
+For both, the best validation checkpoint is **not** in the newest version
+directory, and both were chosen on `validation_average_jet_accuracy`, never on
+test performance. The two `options.json` differ only in
+`use_pairwise_interactions`. The original-attention checkpoint was pinned by
+replaying each candidate against the stored evaluation file: version_0 epoch 84
+reproduced 49,993 of 49,993 assignments exactly; no other candidate exceeded 76%.
+
+**Produced by**
+
+```
+# nine extra QCD groups through the original-attention model (70,822,489 rows)
+PREDICT_DEVICE=gpu python3 /maad-vol/billy/predict_octet_extra.py \
+  /maad-vol/SPANet/spanet_output/combined_ak4_run3_qcd_octet_balanced \
+  version_0/checkpoints/epoch=84-step=102680-validation_average_jet_accuracy=0.463.ckpt
+
+# cached observables, then one card set per working point
+cd /maad-vol/spanet_cut_study_vanilla
+bash scripts/build_wp9v.sh     1.4 0.7 dr1p4_det0p7
+bash scripts/build_wp9v_cls.sh 1.8 0.7 5.2933048 dr1p8_det0p7_cls0p995
+
+# limits on uaf-2, inside the el8 container
+JOBS=16 RMAX=100 bash ship_and_run.sh <set> [<set> ...]
+
+# the four figures, their CSVs and the summary
+python3 -m src.analysis.maad.plot_octet_limits_architecture \
+  --assignment-vanilla  ak4_run3_presel_vanilla_9M_assignment_only_no_deta_asym_dr1p4_det0p7 \
+  --assignment-pairwise ak4_run3_presel_pairwise_9M_assignment_only_no_deta_asym_dr1p6_det0p7 \
+  --classifier-vanilla  ak4_run3_presel_vanilla_9M_clsscore_no_deta_asym_dr1p8_det0p7_cls0p995 \
+  --classifier-pairwise ak4_run3_presel_pairwise_9M_clsscore_no_deta_asym_dr2p0_det0p7_cls0p995
+```
+
+**How each working point was chosen.** One rule, applied to both architectures
+over the same candidate list: most masses at which the SPA-Net limit beats the
+CMS geometric baseline; then fewest steps at which the median limit on the signal
+strength *falls* as the mass rises (a thin-MC fit instability, not a physical
+gain); then the highest geometric mean of limit(CMS)/limit(SPA-Net) over the 11
+masses. The original arm was evaluated at 20 working points and the pairwise arm
+at 45, and the original arm was built at every leading pairwise point so neither
+arm is favoured by having been searched harder.
+
+The rule reproduces the pairwise arm's existing assignment-only choice
+(dR < 1.6, DP > 0.7). In the classification branch it moves the pairwise arm from
+P(S) > 0.99 to **P(S) > 0.995** — the one place where these figures use a working
+point different from the pairwise limit figure already in the manuscript. The
+`_same_wp` controls hold both architectures at the published points instead.
+
+**What the numbers say**
+
+| branch | original | pairwise | pairwise / original |
+|---|---|---|---|
+| assignment only, own working points | 1.436 (9/11) | 1.868 (11/11) | **1.301** |
+| assignment only, same working point | 1.387 (8/11) | 1.868 (11/11) | **1.347** |
+| with classification, own working points | 2.561 (10/11) | 2.772 (11/11) | **1.082** |
+| with classification, same working point | 1.983 (9/11) | 2.592 (11/11) | **1.308** |
+
+Numbers are the geometric mean of limit(CMS)/limit(SPA-Net) over the 11 masses,
+with the count of masses at which that arm beats the baseline. Pairwise attention
+is ahead in every row. Held at one selection it is worth a consistent ~1.31-1.35
+times in limit; allowed its own working point in the classification branch, the
+original architecture closes most of that gap, because its optimum sits at a
+looser dR and a different score cut.
+
+**Caveat on the margins.** Freezing the bin-by-bin MC-statistics nuisances
+(`--freezeParameters rgx{prop_bin.*}`) keeps every arm above 1 but moves the
+numbers: assignment only 1.436 -> 1.109 and 1.868 -> 1.562; with classification
+2.561 -> 2.186 and 2.772 -> 2.214. The ordering between the architectures does
+not change in any branch. At 500 GeV the original-attention arm is far worse than
+both the baseline and the pairwise arm (2.97 pb against 1.19 and 0.673), and that
+point is included in every geometric mean quoted here.
