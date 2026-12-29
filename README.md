@@ -12,6 +12,8 @@ CMS points in the background-validation figures.
 | file | what it shows |
 |---|---|
 | `octet_assignment_{purity,efficiency}_vs_mass.pdf` | **Supporting study.** Octet jet-assignment purity & efficiency vs mass — CMS geometric pairing vs the two SPA-Net detection-probability readouts. The multiplicity procedure comes from the earlier JHEP paper and is not this paper's methodological novelty |
+| `octet_resonance_efficiency_vs_mass.pdf` | **Sec. 4.A, left panel.** Resonance-level efficiency vs mass: the fraction of reconstructible octet scalars correctly reconstructed, for CMS geometric pairing vs SPA-Net (original attention) vs SPA-Net (pairwise attention) |
+| `octet_event_efficiency_vs_mass.pdf` | **Sec. 4.A, right panel.** Event-level efficiency vs mass: of the events with two reconstructible scalars, the fraction in which both are correctly reconstructed. Same three methods. Matched to the left panel in every dimension |
 | `octet_assignment_{purity,efficiency}_vs_mass_three_methods.pdf` | **LEVEL 1, the primary Sec. 4.A comparison.** Octet jet-assignment purity & efficiency vs mass for CMS geometric pairing vs SPA-Net (original attention) vs SPA-Net (pairwise attention), two dijet candidates per event for all three |
 | `octet_assignment_{purity,efficiency}_vs_mass_vanilla_vs_pairwise.pdf` | **Byte-identical alias** of the `_three_methods` pair above, kept because `main.tex` still includes this name. `_three_methods` is the preferred name |
 | `octet_limit_assignment_only_spanet_vs_cms.pdf` | **LEVEL 3, assignment-only comparison.** Both pairing methods in one CMS-format Brazil-band panel. The component study, *not* the primary sensitivity result; the complete SPA-Net strategy including event classification is `octet_limit_with_classifier_spanet_vs_cms.pdf` |
@@ -388,6 +390,7 @@ common efficiency denominator, baselines identical across runs).
 | `background_validation_alpha_*.pdf` | `src/analysis/maad/plot_background_validation.py` |
 | `octet_limit_*.pdf` (all four) | `src/analysis/maad/plot_octet_limits.py` |
 | `octet_jet_accessibility_vs_mass.pdf`, `octet_conditional_efficiency_vs_mass.pdf` | `src/analysis/maad/plot_octet_accessibility.py` |
+| `octet_resonance_efficiency_vs_mass.pdf`, `octet_event_efficiency_vs_mass.pdf` (Sec. 4.A, 2026-12-28) | `src/analysis/maad/sec4a_panel.py`, called from `plot_assignment_three_methods.py` and `plot_octet_accessibility.py` |
 
 The previous renderings are kept at `/maad-vol/fig4pub/_superseded_20261225/`.
 
@@ -521,3 +524,142 @@ the Level-1 figures show at that mass.
 Error bars are 68% Clopper-Pearson. The same correlation caveat as the other
 assignment figures applies: there are at most two resonances per event, so the
 binomial assumption can understate the interval by at most sqrt(2).
+
+
+---
+
+## Sec. 4.A finalised, 2026-12-28
+
+Terminology, labels and layout only. **No number changed**: the two panels are
+drawn from the same `eff_pur_summary.csv` files as before, every guard in both
+scripts still runs and still passes, and the values below reproduce the ones
+recorded on 2026-12-25 exactly.
+
+### The two panels
+
+| final file | y axis | what the metric counts |
+|---|---|---|
+| `octet_resonance_efficiency_vs_mass.pdf` | Resonance-level efficiency | the fraction of **reconstructible** octet scalars that are correctly reconstructed (`truth_resonances_found / truth_resonances`) |
+| `octet_event_efficiency_vs_mass.pdf` | Event-level efficiency | the fraction of events **with two reconstructible octet scalars** in which both are correctly reconstructed (`event_efficiency_2_targets`) |
+
+Both carry `$M_S$ [GeV]` on the x axis, `Delphes simulation` and `13.6 TeV`
+above the axes, and the single annotation `Color-octet scalars, $S \to gg$`.
+Everything else that used to sit inside the axes — "Two dijet candidates per
+event", "Events where both are reconstructible", "Truth level, before any
+pairing" — has been removed; it belongs in the caption.
+
+"Conditional efficiency" is gone as a term. The quantity it named is the
+event-level efficiency.
+
+### Old names still work
+
+`main.tex` is not edited. The names it already includes are written with the
+**new** content, so the manuscript picks up the finalised figures either way:
+
+| name in main.tex | now byte-identical to |
+|---|---|
+| `octet_assignment_efficiency_vs_mass_vanilla_vs_pairwise.pdf` | `octet_resonance_efficiency_vs_mass.pdf` |
+| `octet_assignment_efficiency_vs_mass_three_methods.pdf` | `octet_resonance_efficiency_vs_mass.pdf` |
+| `octet_conditional_efficiency_vs_mass.pdf` | `octet_event_efficiency_vs_mass.pdf` |
+
+### Matched geometry
+
+Both panels come out of one function,
+`src/analysis/maad/sec4a_panel.py::efficiency_panel`, which fixes the canvas and
+states the four margins in inches, and exports with `save(..., tight=False)`.
+A tight bounding box would crop each panel to its own content — the two y labels
+have different widths — and the axes would no longer line up.
+
+| property | both panels |
+|---|---|
+| canvas | 7.2 x 6.4 in |
+| `/MediaBox` | `[0 0 518.4 460.8]` pt, identical in both files |
+| `/CropBox` | absent in both, so it defaults to the MediaBox (PDF 32000-1:2008, 14.11.2) |
+| axes rectangle | `(0.131944444, 0.1328125, 0.845833333, 0.8046875)` in figure fractions |
+| margins | left 0.95, right 0.16, bottom 0.85, top 0.40 in |
+| white border in the exported file | left 0.137, right 0.150, top 0.123, bottom 0.137 in — measured, identical in both |
+| x limits / ticks | 440-1560 GeV; major 250, minor 50 |
+| y limits / ticks | 0-1; major 0.2, minor 0.05 |
+| legend | upper left, anchored (0.035, 0.88), 16 pt, same in both |
+| fonts | `TeXGyreHeros-Regular` and `-Italic`, embedded, Type0; no Type 3 |
+| raster content | none; no image XObjects in either file |
+
+At `width=0.49\textwidth` in a REVTeX `figure*` (textwidth 7.0 in) each panel is
+3.430 x 3.049 in on the page and the axes box is 2.901 x 2.453 in. Previews:
+`previews/sec4a_side_by_side.png`, and `previews/sec4a_side_by_side_guides.png`,
+which draws guide lines across both panels at the axes edges.
+
+### Resonance-level efficiency, all 11 mass points
+
+| $M_S$ [GeV] | CMS geometric pairing | SPA-Net, original attention | SPA-Net, pairwise attention | pairwise - original |
+|---:|---:|---:|---:|---:|
+| 500 | 0.2854 | 0.2551 | 0.2907 | +0.0356 |
+| 600 | 0.2095 | 0.3651 | 0.4027 | +0.0376 |
+| 700 | 0.1771 | 0.4094 | 0.4487 | +0.0393 |
+| 800 | 0.1625 | 0.4355 | 0.4735 | +0.0380 |
+| 900 | 0.1525 | 0.4596 | 0.4911 | +0.0314 |
+| 1000 | 0.1443 | 0.4846 | 0.5150 | +0.0304 |
+| 1100 | 0.1382 | 0.5084 | 0.5379 | +0.0295 |
+| 1200 | 0.1339 | 0.5314 | 0.5631 | +0.0317 |
+| 1300 | 0.1248 | 0.5514 | 0.5889 | +0.0375 |
+| 1400 | 0.1204 | 0.5555 | 0.5939 | +0.0384 |
+| 1500 | 0.1160 | 0.5286 | 0.5679 | +0.0393 |
+
+### Event-level efficiency, all 11 mass points
+
+| $M_S$ [GeV] | CMS geometric pairing | SPA-Net, original attention | SPA-Net, pairwise attention | pairwise - original |
+|---:|---:|---:|---:|---:|
+| 500 | 0.1752 | 0.1785 | 0.2268 | +0.0483 |
+| 600 | 0.1221 | 0.2980 | 0.3459 | +0.0479 |
+| 700 | 0.0993 | 0.3441 | 0.3940 | +0.0499 |
+| 800 | 0.0899 | 0.3711 | 0.4188 | +0.0477 |
+| 900 | 0.0857 | 0.3982 | 0.4390 | +0.0408 |
+| 1000 | 0.0781 | 0.4236 | 0.4606 | +0.0370 |
+| 1100 | 0.0751 | 0.4536 | 0.4911 | +0.0375 |
+| 1200 | 0.0727 | 0.4767 | 0.5140 | +0.0372 |
+| 1300 | 0.0654 | 0.5047 | 0.5497 | +0.0450 |
+| 1400 | 0.0651 | 0.5132 | 0.5587 | +0.0456 |
+| 1500 | 0.0605 | 0.4835 | 0.5288 | +0.0453 |
+
+### Does pairwise attention beat the original everywhere?
+
+**Yes, at all 11 mass points, in both metrics.**
+
+| metric | pairwise > original | smallest margin |
+|---|---|---|
+| resonance-level | 11/11 | +0.0295 at 1100 GeV |
+| event-level | 11/11 | +0.0370 at 1000 GeV |
+
+So the proposed caption sentence — "The inclusion of pairwise attention improves
+both reconstruction efficiencies across the entire mass range" — is supported.
+
+**A separate claim that is not true at every mass:** at 500 GeV the *original*
+SPA-Net is **worse** than CMS geometric pairing at resonance level, 0.2551
+against 0.2854. Original attention beats the CMS baseline at 10/11 masses
+on that metric, not 11. Pairwise attention does beat CMS at all 11 on both
+metrics, but at 500 GeV only by +0.0053 in resonance-level efficiency, which is
+comparable to the statistical interval. Nothing in the caption should say SPA-Net
+beats the baseline everywhere without that qualification.
+
+Error bars are 68% Clopper-Pearson, unchanged. They are drawn and are smaller
+than the markers at every point; the same correlation caveat applies (at most two
+resonances per event, so the binomial assumption can understate the interval by
+at most sqrt(2)).
+
+### Also re-rendered, for terminology only
+
+Not part of Sec. 4.A, but they are octet figures in the same region of the
+manuscript and would otherwise disagree with it:
+
+- `octet_assignment_purity_vs_mass_{three_methods,vanilla_vs_pairwise}.pdf` —
+  now on the same panel template, `$M_S$`, American spelling. Not referenced by
+  `main.tex`.
+- `octet_jet_accessibility_vs_mass.pdf` — `$M_S$`, American spelling, and the
+  "Truth level, before any pairing" line dropped. Layout otherwise unchanged.
+
+**Still on the lowercase `$m_S$` label:** `octet_assignment_purity_vs_mass.pdf`,
+`octet_assignment_efficiency_vs_mass.pdf` (the DP-readout supporting study) and
+the four `octet_limit_*.pdf` figures. They were not re-rendered. The gluino
+figures keep `$m_{\tilde{g}}$`, which is correct for that section.
+
+The previous renderings are at `/maad-vol/fig4pub/_superseded_20261228/`.
