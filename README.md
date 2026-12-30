@@ -27,7 +27,7 @@ CMS points in the background-validation figures.
 | `gluino_resonance_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B left panel.** Fraction of reconstructible gluinos correctly reconstructed, against gluino mass, for four methods: mass asymmetry A_m, Dalitz distance D2, SPA-Net original attention, SPA-Net pairwise attention. Two trijet candidates per event for every method |
 | `gluino_event_efficiency_vs_mass.pdf` | **LEVEL 1, trijet benchmark. Sec. 4.B right panel.** Fraction of events with two reconstructible gluinos in which both are correctly reconstructed, same four methods, same events |
 | `gluino_assignment_{purity,efficiency}_vs_mass.pdf` | **SUPERSEDED 2026-12-29**, moved to `_superseded_20261229/`. They used the 500-1500 GeV models and, worse, the *dijet* preselection; and their two SPA-Net curves differed in training set, not architecture |
-| `background_validation_alpha_*.pdf` | QCD MC vs the published CMS dijet-search spectrum, three alpha categories |
+| `background_validation_alpha_*.pdf` | **Sec. 5.B.** QCD MC at **13 TeV** vs the published CMS dijet-search spectrum (13 TeV data), three alpha categories. Replaced 2026-12-29; the earlier 14 TeV versions are in `_superseded_20261229/`. Full report: `QCD_BACKGROUND_VALIDATION.md` |
 
 **Publication style.** Every figure regenerated from 2026-12-25 onward is drawn
 through `/maad-vol/hhh_analysis/src/analysis/publication_style.py`, which owns the
@@ -346,19 +346,32 @@ A three-curve variant without the Dalitz baseline is available at
 
 **Files:** `background_validation_alpha_{0p15_0p25,0p25_0p35,0p35_0p50}.pdf`
 
-Source: `/maad-vol/hhh_analysis/maad_plots/background_validation_ak4/` (run 2026-09-24;
-that directory also carries a `REPRODUCE.md`, a `configuration.json` with every
-setting in the table below, and `cutflow.csv` / `cutflow_by_sample.csv`).
+> **Replaced 2026-12-29.** The simulation is now at **13 TeV**, the energy of the
+> CMS Run 2 data it is compared with. The earlier PDFs used a **14 TeV** sample
+> (`/maad-vol/data/qcd_ak4`); they are kept at `_superseded_20261229/` and their
+> simulation/data ratios must not be quoted. The projected sensitivity uses
+> separate 13.6 TeV samples and is not affected.
 
-Green histogram = our QCD multijet MC. Black points = the **published CMS
+Integrated simulation/data, absolute normalization, simulation statistics only:
+**0.99 +- 0.01**, **1.21 +- 0.03**, **1.06 +- 0.11** for low, middle and high alpha.
+The middle-alpha excess is not a simulation fluctuation and its cause is unknown.
+Details, per-bin values and suggested caption: `QCD_BACKGROUND_VALIDATION.md`.
+
+Source: `~/qcd13_validation/` on uaf-2 (`run13.py`, `scripts/merge13.py`,
+`scripts/plot13.py`, `tables/`; run 2026-12-29). The selection code is the unchanged
+`background_validation.py`. The 14 TeV run is at
+`/maad-vol/hhh_analysis/maad_plots/background_validation_ak4/` (run 2026-09-24).
+
+Orange histogram = our QCD multijet MC. Black points = the **published CMS
 measurement**, read from `/maad-vol/data/CMS-EXO-21-010/figure_9.json`
 (cross-section in pb/TeV with total uncertainty). This is the one figure here that
 contains real data.
 
 | | |
 |---|---|
-| QCD input | `/maad-vol/data/qcd_ak4`, 20 exclusive pt-hat samples |
-| excluded | `qcd_pthatmin_20.0_pthatmax_-1.0`, `qcd_pthatmin_200.0_pthatmax_-1.0` (inclusive, would double count) |
+| QCD input | `qcd_ak4_run2` (13 TeV, 4.0 M generated per bin), 20 exclusive pt-hat samples |
+| header | `Delphes simulation`, `sqrt(s) = 13 TeV` |
+| excluded | any `qcd_pthatmin_20.0_pthatmax_-1.0`, `qcd_pthatmin_200.0_pthatmax_-1.0` (inclusive, would double count) |
 | event weight | `sigma_pb * filter_efficiency * k / N_stored`, with `k = 1.0` (no k-factor applied) |
 | jets | pre-reconstructed `INPUTS/Jets` AK4 (anti-kT R = 0.4) |
 | trigger | applied: HT > 1050 GeV (jets pT > 30, abs(eta) < 3) **or** leading AK8 pT > 550 GeV, before the offline jet cut |
@@ -369,16 +382,16 @@ contains real data.
 `target_or_model_information_used = false` in the config: this validation uses no
 SPANet output at all. It tests the sample and the weighting, not the assignment.
 
-A `background_validation_ak4_notrigger` variant exists in the same parent directory
-for the no-HLT cross-check.
+A `background_validation_ak4_notrigger` variant exists next to the 14 TeV run,
+for the no-HLT cross-check (14 TeV sample).
 
 ---
 
 ## Reproducing
 
-The assignment and background-validation figures come from scripts in
-`/maad-vol/hhh_analysis` and need only this
-volume. The sensitivity figures need Combine and currently live on uaf-2
+The assignment figures come from scripts in `/maad-vol/hhh_analysis` and need only this
+volume. The 13 TeV background validation runs on uaf-2 (`~/qcd13_validation/`), where
+its input sample lives. The sensitivity figures need Combine and currently live on uaf-2
 (`~/maad_datacards/`, helper scripts `run_set.sh`, `freeze.sh`, `trim_card.py`,
 `getlim2.py`, `reach.py`, `mkplots.sh` in `$HOME`); the card set itself is mirrored
 on this volume.
@@ -405,7 +418,7 @@ common efficiency denominator, baselines identical across runs).
 | `octet_assignment_*_vs_mass.pdf` | `src/analysis/maad/plot_assignment_dp_readout.py` |
 | `gluino_assignment_*_vs_mass.pdf` (superseded) | `src/analysis/maad/plot_gluino_assignment_methods.py` |
 | `gluino_resonance_efficiency_vs_mass.pdf`, `gluino_event_efficiency_vs_mass.pdf` (Sec. 4.B, 2026-12-29) | `src/analysis/maad/gluino/plot_gluino_sec4b.py` via `src/analysis/maad/sec4b_panel.py` |
-| `background_validation_alpha_*.pdf` | `src/analysis/maad/plot_background_validation.py` |
+| `background_validation_alpha_*.pdf` | `src/analysis/maad/plot_background_validation.py` (14 TeV versions); `~/qcd13_validation/scripts/plot13.py` on uaf-2 (current 13 TeV versions, same style) |
 | `octet_limit_*.pdf` (all four) | `src/analysis/maad/plot_octet_limits.py` |
 | `octet_jet_accessibility_vs_mass.pdf`, `octet_conditional_efficiency_vs_mass.pdf` | `src/analysis/maad/plot_octet_accessibility.py` |
 | `octet_resonance_efficiency_vs_mass.pdf`, `octet_event_efficiency_vs_mass.pdf` (Sec. 4.A, 2026-12-28) | `src/analysis/maad/sec4a_panel.py`, called from `plot_assignment_three_methods.py` and `plot_octet_accessibility.py` |
@@ -416,6 +429,10 @@ The previous renderings are kept at `/maad-vol/fig4pub/_superseded_20261225/`.
 **All eleven figures are now on the shared style.** Nothing is left on the old one.
 
 ### The background-validation figures
+
+> This describes the 2026-12-25 restyling of the **14 TeV** versions, now in
+> `_superseded_20261229/`. The current 13 TeV figures use the same style and checks,
+> with their own tables; their x axes end at 2.231 / 3.019 / 2.659 TeV.
 
 Replotted from the cached histogram tables
 `maad_plots/background_validation_ak4/spectrum_alpha_*.csv`, which are already in
@@ -440,9 +457,9 @@ histogram carries the paper's `cms` orange because what it shows **is** our
 emulation of the CMS Fig.-9 selection; no method comparison appears in this
 figure, so the colour cannot be read as "CMS geometric pairing".
 
-**Open:** the simulated spectra and the published points are not stated to be at
-the same beam energy anywhere in the run record, so no `sqrt(s)` header is drawn
-on these three. The caption has to resolve it.
+**Resolved 2026-12-29:** the beam energy was not in the run record, so these
+versions had no `sqrt(s)` header. The production logs show 14 TeV simulation against
+13 TeV data. The current figures use 13 TeV simulation and say so in the header.
 
 ### The limit figures
 

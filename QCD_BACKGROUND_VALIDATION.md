@@ -1,12 +1,12 @@
 # QCD multijet background validation: technical summary for Section 5.B
 
-Updated 2026-12-29. First version: read-only investigation of the existing figures. This version: the validation has been recomputed at 13 TeV from an existing sample. No sample was generated, no inference was run, and the manuscript and the PDFs in this repository are unchanged.
+Updated 2026-12-29. First version: read-only investigation of the existing figures. This version: the validation has been recomputed at 13 TeV from an existing sample. No sample was generated, no inference was run, and the manuscript is unchanged. The three validation PDFs in this repository were replaced with the 13 TeV versions on the same day.
 
 ## 0. Read this first
 
 1. **Decision: the validation uses 13 TeV simulation, because the CMS reference is 13 TeV Run 2 data. The projected sensitivity stays at 13.6 TeV (Run 3).** The generator and detector setup is the same for both.
 2. **Result at 13 TeV, absolute normalization, nothing fitted.** Simulation/data is **0.99 ± 0.01, 1.21 ± 0.03 and 1.06 ± 0.11** in the low, middle and high α categories (simulation statistics only).
-3. **The three `background_validation_alpha_*.pdf` files in this repository are still the old ones and use 14 TeV simulation.** Their ratios (1.32, 1.55, 5.4) must not be quoted as the validation result. Replacement drafts at 13 TeV exist and await approval.
+3. **The three `background_validation_alpha_*.pdf` files in this repository now show the 13 TeV simulation** and carry a "√s = 13 TeV" header. The earlier versions used 14 TeV simulation; they are archived in `_superseded_20261229/`. Their ratios (1.32, 1.55, 5.4) must not be quoted as the validation result. "Old PDFs" below means these archived files.
 4. **The validation sample is not the sensitivity background.** The projection uses separate 13.6 TeV samples, and no correction factor is carried over.
 5. **The 20% QCD normalization uncertainty is an assumption** made before this comparison. The 13 TeV offsets turn out to be of that size or smaller, but the value was not derived from them.
 
@@ -113,7 +113,7 @@ m₂ⱼ = (m₁ + m₂)/2 and α = m₂ⱼ/m₄ⱼ. No SPA-Net output or truth i
 - **This is an absolute comparison.** No shape normalization, luminosity scaling, global factor or per-category factor is applied to either side.
 - **Beam energy** is 13 TeV on both sides. **No correction** is made for trigger efficiency or detector response.
 - **Simulation errors:** √(Σw²)/width. Statistical only: no scale, PDF, tune, cross-section or jet-energy uncertainty.
-- **Ratio panel:** neither the existing figures nor the 13 TeV drafts **have one**. All ratios in this report were computed separately from the stored tables.
+- **Ratio panel:** the figures **do not have one**. All ratios in this report were computed separately from the stored tables.
 - The simulation is drawn in the paper's "CMS" orange because it uses the CMS selection. The histogram is our simulation; the black points are the CMS data.
 
 ## 6. Results
@@ -215,7 +215,7 @@ The last column of Section 6.1 divides these 13.6 TeV templates by 13 TeV data. 
 
 > Average dijet mass spectra after the CMS geometric selection for the three α categories. Orange: simulated QCD multijet background at √s = 13 TeV (Pythia 8 and Delphes), normalized to the leading-order cross section; vertical bars show the simulation statistical uncertainty. Points: CMS data at 13 TeV from Ref. [EXO-21-010].
 
-Do not pair this text with the 14 TeV PDFs that are still in the repository.
+This text matches the current PDFs. Do not pair it with the archived 14 TeV ones.
 
 **Avoid:**
 - "the CMS background" for the orange histogram, or "CMS simulation" for the black points;
@@ -237,7 +237,7 @@ Do not pair this text with the 14 TeV PDFs that are still in the repository.
 | Old 14 TeV input, σ and filter efficiencies | `/maad-vol/data/qcd_ak4/` (`xsec_err_*.dat`, `efficiency-t2.csv`) |
 | CMS points | `/maad-vol/data/CMS-EXO-21-010/figure_9.json` |
 | Old 14 TeV tables and settings | `/maad-vol/hhh_analysis/maad_plots/background_validation_ak4/` (`spectrum_alpha_*.csv`, `cutflow*.csv`, `configuration.json`, `REPRODUCE.md`) |
-| Old 14 TeV PDFs | `.../background_validation_ak4/publication/`, byte-identical (MD5) to the three PDFs here |
+| Old 14 TeV PDFs | `.../background_validation_ak4/publication/`, byte-identical (MD5) to the three PDFs archived in `_superseded_20261229/` |
 | Production cards and logs (all three energies) | sample producer's area on uaf-2 ceph: `qcd_ak4` (14 TeV), `qcd_ak4_run2` (13 TeV), `qcd_ak4_run3` (13.6 TeV) |
 | Sensitivity QCD input | `/maad-vol/mathias/combined_ak4_run3_eval/inputs/qcd_ak4_run3_eval` |
 | Sensitivity card builder | `/maad-vol/spanet_cut_study/analysis_wp/make_datacards.py` |
@@ -271,13 +271,12 @@ Both path options are needed: the defaults point to the older AK5 sample. The 14
 - The two halves of the sample agree: 0.99/0.99, 1.21/1.21 and 1.17 ± 0.16/0.94 ± 0.14 in the three categories.
 - The producer's independent selection code was compared with ours on the same runs. At 14 TeV it gives 34,714 / 9,393 / 246 events against our 35,291 / 9,439 / 244. At 13 TeV (first 20 runs) it gives 33,636 / 8,993 / 221 against 34,146 / 9,032 / 217. The integrated cross sections agree within 2.5% at low and middle α. At high α the 13 TeV values differ by 11% on about 220 events. The small differences were not traced.
 - Beam energy was read from the logs of all 400 runs of the 14 TeV sample. For 13.6 TeV, one run was checked.
-- Simulation and HEPData bin edges are identical. The plotting code reproduces the look of the existing PDFs from the old tables.
+- Simulation and HEPData bin edges are identical. The plotting code reproduces the look of the archived 14 TeV PDFs from the old tables.
 
 ## 10. Open items
 
-1. Approve the 13 TeV draft figures and replace the three PDFs in this repository.
-2. Decide how to justify the 20% uncertainty, and whether it should be decorrelated across α given the 22% middle/low offset.
-3. Correct stored metadata that describes the pre-Run-3 QCD samples as 13 TeV. The card metadata also records as "unexplained" that the Run 3 cross sections are lower than the earlier AK4 ones; 13.6 versus 14 TeV explains the direction.
+1. Decide how to justify the 20% uncertainty, and whether it should be decorrelated across α given the 22% middle/low offset.
+2. Correct stored metadata that describes the pre-Run-3 QCD samples as 13 TeV. The card metadata also records as "unexplained" that the Run 3 cross sections are lower than the earlier AK4 ones; 13.6 versus 14 TeV explains the direction.
 
 ## Appendix: per-bin simulation/data (bins with CMS events)
 
