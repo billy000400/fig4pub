@@ -953,3 +953,9 @@ numbers: assignment only 1.436 -> 1.109 and 1.868 -> 1.562; with classification
 not change in any branch. At 500 GeV the original-attention arm is far worse than
 both the baseline and the pairwise arm (2.97 pb against 1.19 and 0.673), and that
 point is included in every geometric mean quoted here.
+
+## Octet working-point optimization study, 2026-12-30
+
+[`octet_final_optimization/`](octet_final_optimization/OCTET_FINAL_OPTIMIZATION.md) — extended working-point scan and MC statistical validation for
+both attention architectures. Its working points are reference configurations, **not final
+publication choices**. No existing figure or result in this repository was replaced.
