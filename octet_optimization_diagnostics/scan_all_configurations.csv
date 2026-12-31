@@ -1,0 +1,1053 @@
+architecture,dR_max,DP_min,PS_min,status,J_combine_pb,J_approx_pb,min_signal_Neff,min_QCD_Neff,min_QCD_Neff_alpha
+original,1.2,0.3,none,approximate likelihood,,0.1319999,49,22.99184,0.35-0.50
+original,1.2,0.5,none,Combine,0.1153188,0.1153003,43,9.640485,0.35-0.50
+original,1.2,0.6,none,Combine,0.1122048,0.1122123,31,1,0.35-0.50
+original,1.2,0.7,none,empty QCD category,,,25,0,0.35-0.50
+original,1.2,0.8,none,empty QCD category,,,11,0,0.35-0.50
+original,1.4,none,none,approximate likelihood,,0.1867594,102,879.707,0.35-0.50
+original,1.4,0.3,none,Combine,0.1224702,0.1224805,93,55.74017,0.35-0.50
+original,1.4,0.5,none,Combine,0.1058399,0.1058621,75,28.77679,0.35-0.50
+original,1.4,0.6,none,Combine,0.1002643,0.1002423,53,9.002512,0.35-0.50
+original,1.4,0.7,none,Combine,0.09588587,0.0958817,33,5.66324,0.35-0.50
+original,1.4,0.8,none,empty QCD category,,,13,0,0.35-0.50
+original,1.6,none,none,approximate likelihood,,0.1854628,132,1312.279,0.35-0.50
+original,1.6,0.3,none,Combine,0.1234066,0.1234037,118,127.9222,0.35-0.50
+original,1.6,0.5,none,Combine,0.106405,0.1063289,96,40.12674,0.35-0.50
+original,1.6,0.6,none,Combine,0.1008185,0.1009087,67,17.40124,0.35-0.50
+original,1.6,0.7,none,Combine,0.09931571,0.09930843,39,5.337555,0.35-0.50
+original,1.6,0.8,none,Combine,0.1106952,0.1107346,14,1.323997,0.35-0.50
+original,1.8,none,none,approximate likelihood,,0.2000618,165,129.4373,0.35-0.50
+original,1.8,0.3,none,Combine,0.1377192,0.1377082,149,94.02943,0.35-0.50
+original,1.8,0.5,none,Combine,0.12175,0.1217632,120,77.18192,0.35-0.50
+original,1.8,0.6,none,Combine,0.1181984,0.1181079,79,70.71772,0.35-0.50
+original,1.8,0.7,none,Combine,0.1118546,0.1118634,46,50.51849,0.35-0.50
+original,1.8,0.8,none,Combine,0.1268286,0.1268828,16,22.17196,0.35-0.50
+original,2,none,none,approximate likelihood,,0.2305827,209,874.7929,0.35-0.50
+original,2,0.3,none,Combine,0.1609367,0.1608965,187,762.9853,0.35-0.50
+original,2,0.5,none,Combine,0.1453269,0.1452561,150,625.5478,0.35-0.50
+original,2,0.6,none,Combine,0.1403264,0.1404109,99,468.1256,0.35-0.50
+original,2,0.7,none,Combine,0.1320028,0.1321136,58,314.5214,0.35-0.50
+original,2,0.8,none,Combine,0.1399374,0.1399547,19,152.9842,0.35-0.50
+original,2.2,none,none,approximate likelihood,,0.2791909,278,3016.1,0.35-0.50
+original,2.2,0.3,none,approximate likelihood,,0.1930596,254,3280.542,0.35-0.50
+original,2.2,0.5,none,approximate likelihood,,0.1751984,203,2490.837,0.35-0.50
+original,2.2,0.6,none,Combine,0.168665,0.1686846,133,1839.013,0.35-0.50
+original,2.2,0.7,none,Combine,0.1573479,0.1572772,75,1104.598,0.35-0.50
+original,2.2,0.8,none,Combine,0.1685591,0.168605,24,442.2678,0.35-0.50
+original,2.5,0.3,none,approximate likelihood,,0.2441655,477,8962.626,0.35-0.50
+original,2.5,0.5,none,approximate likelihood,,0.2199425,371,6047.406,0.35-0.50
+original,2.5,0.6,none,approximate likelihood,,0.2041792,244,4260.613,0.15-0.25
+original,2.5,0.7,none,Combine,0.192544,0.1926168,132,1864.696,0.25-0.35
+original,2.5,0.8,none,approximate likelihood,,0.1956256,40,336.3012,0.25-0.35
+original,3,0.7,none,Combine,0.2319922,0.2319065,393,1437.254,0.15-0.25
+pairwise,1.2,0.3,none,approximate likelihood,,0.1206194,47,12.56671,0.35-0.50
+pairwise,1.2,0.5,none,Combine,0.1095602,0.1095118,36,1.999972,0.35-0.50
+pairwise,1.2,0.6,none,Combine,0.1055866,0.1055685,32,1,0.35-0.50
+pairwise,1.2,0.7,none,empty QCD category,,,26,0,0.35-0.50
+pairwise,1.2,0.8,none,empty QCD category,,,14,0,0.35-0.50
+pairwise,1.4,none,none,approximate likelihood,,0.1551457,113,752.5808,0.35-0.50
+pairwise,1.4,0.3,none,Combine,0.1028295,0.1028329,97,25.66187,0.35-0.50
+pairwise,1.4,0.5,none,Combine,0.09187402,0.09189149,73,4.7907,0.35-0.50
+pairwise,1.4,0.6,none,Combine,0.08796929,0.08796379,62,3.040706,0.35-0.50
+pairwise,1.4,0.7,none,Combine,0.08353159,0.08350935,42,3.766398,0.35-0.50
+pairwise,1.4,0.8,none,empty QCD category,,,21,0,0.35-0.50
+pairwise,1.6,none,none,approximate likelihood,,0.1342266,144,873.6842,0.35-0.50
+pairwise,1.6,0.3,none,Combine,0.09087063,0.09084971,123,26.38332,0.35-0.50
+pairwise,1.6,0.5,none,Combine,0.08062258,0.08061015,93,8.098171,0.35-0.50
+pairwise,1.6,0.6,none,Combine,0.07699206,0.07698027,76,3.827528,0.35-0.50
+pairwise,1.6,0.7,none,Combine,0.07371928,0.07375827,50,2.339167,0.35-0.50
+pairwise,1.6,0.8,none,Combine,0.07500619,0.07497303,25,1.081935,0.35-0.50
+pairwise,1.8,none,none,approximate likelihood,,0.160472,175,51.83096,0.35-0.50
+pairwise,1.8,0.3,none,Combine,0.1049382,0.1049644,151,36.83574,0.35-0.50
+pairwise,1.8,0.5,none,Combine,0.09449525,0.09449705,107,32.60243,0.35-0.50
+pairwise,1.8,0.6,none,Combine,0.08865759,0.08870905,87,29.31625,0.35-0.50
+pairwise,1.8,0.7,none,Combine,0.0855436,0.08551369,55,21.36268,0.35-0.50
+pairwise,1.8,0.8,none,Combine,0.08182656,0.08179275,27,59.45311,0.35-0.50
+pairwise,2,none,none,approximate likelihood,,0.2027244,203,913.1905,0.35-0.50
+pairwise,2,0.3,none,Combine,0.1294573,0.129437,174,795.2437,0.35-0.50
+pairwise,2,0.5,none,Combine,0.1153451,0.1153063,126,623.6576,0.35-0.50
+pairwise,2,0.6,none,Combine,0.1091117,0.1091159,100,533.0859,0.35-0.50
+pairwise,2,0.7,none,Combine,0.1002781,0.1002795,62,150.2389,0.15-0.25
+pairwise,2,0.8,none,Combine,0.09224513,0.09224988,30,267.969,0.35-0.50
+pairwise,2.2,none,none,approximate likelihood,,0.2411061,260,3690.394,0.35-0.50
+pairwise,2.2,0.3,none,approximate likelihood,,0.1548271,226,2368.828,0.35-0.50
+pairwise,2.2,0.5,none,approximate likelihood,,0.1344082,167,1766.676,0.35-0.50
+pairwise,2.2,0.6,none,Combine,0.1239141,0.1238779,132,746.3095,0.15-0.25
+pairwise,2.2,0.7,none,Combine,0.1161283,0.1161739,85,189.5299,0.15-0.25
+pairwise,2.2,0.8,none,Combine,0.1001759,0.1002357,40,339.3329,0.15-0.25
+pairwise,2.5,0.3,none,approximate likelihood,,0.2160961,394,3911.252,0.15-0.25
+pairwise,2.5,0.5,none,approximate likelihood,,0.1807731,300,2370.141,0.15-0.25
+pairwise,2.5,0.6,none,approximate likelihood,,0.1647943,234,985.4924,0.15-0.25
+pairwise,2.5,0.7,none,Combine,0.1419877,0.1420129,154,249.0155,0.15-0.25
+pairwise,2.5,0.8,none,approximate likelihood,,0.117503,75,372.188,0.15-0.25
+pairwise,3,0.7,none,Combine,0.2126174,0.212659,554,329.3149,0.15-0.25
+original,1.6,none,0.98,approximate likelihood,,0.06417104,85,3.946237,0.35-0.50
+original,1.6,none,0.99,approximate likelihood,,0.05656634,69,2.406383,0.35-0.50
+original,1.6,none,0.995,approximate likelihood,,0.04985957,52,2.085945,0.35-0.50
+original,1.6,none,0.998,approximate likelihood,,0.04806108,32,2.052824,0.35-0.50
+original,1.6,none,0.999,approximate likelihood,,0.04804783,17,2.019964,0.35-0.50
+original,1.6,none,0.9995,approximate likelihood,,0.04675347,8,1.020013,0.35-0.50
+original,1.6,none,0.9998,empty QCD category,,,4,0,0.35-0.50
+original,1.6,none,0.9999,empty QCD category,,,3,0,0.35-0.50
+original,1.6,none,0.99995,empty QCD category,,,2,0,0.35-0.50
+original,1.6,none,0.99998,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.3,0.98,approximate likelihood,,0.06459736,83,3.85917,0.35-0.50
+original,1.6,0.3,0.99,approximate likelihood,,0.05700468,67,2.406383,0.35-0.50
+original,1.6,0.3,0.995,approximate likelihood,,0.05001486,51,2.085945,0.35-0.50
+original,1.6,0.3,0.998,approximate likelihood,,0.04812607,32,2.052824,0.35-0.50
+original,1.6,0.3,0.999,approximate likelihood,,0.04805792,17,2.019964,0.35-0.50
+original,1.6,0.3,0.9995,approximate likelihood,,0.04686115,8,1.020013,0.35-0.50
+original,1.6,0.3,0.9998,empty QCD category,,,4,0,0.35-0.50
+original,1.6,0.3,0.9999,empty QCD category,,,3,0,0.35-0.50
+original,1.6,0.3,0.99995,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.3,0.99998,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.5,0.98,approximate likelihood,,0.06515719,69,3.85917,0.35-0.50
+original,1.6,0.5,0.99,approximate likelihood,,0.05716197,57,2.406383,0.35-0.50
+original,1.6,0.5,0.995,approximate likelihood,,0.05072952,45,2.085945,0.35-0.50
+original,1.6,0.5,0.998,approximate likelihood,,0.04873737,27,2.052824,0.35-0.50
+original,1.6,0.5,0.999,approximate likelihood,,0.04760294,17,2.019964,0.35-0.50
+original,1.6,0.5,0.9995,approximate likelihood,,0.04665624,8,1.020013,0.35-0.50
+original,1.6,0.5,0.9998,empty QCD category,,,4,0,0.35-0.50
+original,1.6,0.5,0.9999,empty QCD category,,,3,0,0.35-0.50
+original,1.6,0.5,0.99995,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.5,0.99998,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.6,0.98,approximate likelihood,,0.06794846,53,2.962034,0.35-0.50
+original,1.6,0.6,0.99,approximate likelihood,,0.05988747,44,2.406383,0.35-0.50
+original,1.6,0.6,0.995,approximate likelihood,,0.052241,36,2.085945,0.35-0.50
+original,1.6,0.6,0.998,approximate likelihood,,0.05021739,22,2.052824,0.35-0.50
+original,1.6,0.6,0.999,approximate likelihood,,0.0480943,14,2.019964,0.35-0.50
+original,1.6,0.6,0.9995,approximate likelihood,,0.04520915,7,1.020013,0.35-0.50
+original,1.6,0.6,0.9998,empty QCD category,,,3,0,0.35-0.50
+original,1.6,0.6,0.9999,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.6,0.99995,empty QCD category,,,1,0,0.35-0.50
+original,1.6,0.6,0.99998,empty QCD category,,,1,0,0.35-0.50
+original,1.6,0.7,0.95,Combine,0.0816219,0.08159445,34,2.927287,0.35-0.50
+original,1.6,0.7,0.98,Combine,0.07292956,0.07294184,30,2.053072,0.35-0.50
+original,1.6,0.7,0.99,Combine,0.06332624,0.06332765,27,2.053072,0.35-0.50
+original,1.6,0.7,0.995,Combine,0.05343644,0.05345042,23,2.019964,0.35-0.50
+original,1.6,0.7,0.998,approximate likelihood,,0.05117117,16,2.019964,0.35-0.50
+original,1.6,0.7,0.999,approximate likelihood,,0.04774013,11,2.019964,0.35-0.50
+original,1.6,0.7,0.9995,approximate likelihood,,0.04936896,5,1.020013,0.35-0.50
+original,1.6,0.7,0.9998,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.7,0.9999,empty QCD category,,,1,0,0.35-0.50
+original,1.6,0.7,0.99995,empty QCD category,,,0,0,0.35-0.50
+original,1.6,0.7,0.99998,empty QCD category,,,0,0,0.35-0.50
+original,1.6,0.8,0.98,approximate likelihood,,0.08560387,13,1.020013,0.35-0.50
+original,1.6,0.8,0.99,approximate likelihood,,0.07354149,13,1.020013,0.35-0.50
+original,1.6,0.8,0.995,approximate likelihood,,0.06477305,11,1.020013,0.35-0.50
+original,1.6,0.8,0.998,approximate likelihood,,0.06266147,10,1.020013,0.35-0.50
+original,1.6,0.8,0.999,approximate likelihood,,0.05986887,8,1.020013,0.35-0.50
+original,1.6,0.8,0.9995,approximate likelihood,,0.06452113,4,1.020013,0.35-0.50
+original,1.6,0.8,0.9998,empty QCD category,,,2,0,0.35-0.50
+original,1.6,0.8,0.9999,empty QCD category,,,1,0,0.35-0.50
+original,1.6,0.8,0.99995,empty QCD category,,,0,0,0.35-0.50
+original,1.6,0.8,0.99998,empty QCD category,,,0,0,0.35-0.50
+original,1.8,none,0.98,approximate likelihood,,0.06327975,111,47.99962,0.35-0.50
+original,1.8,none,0.99,approximate likelihood,,0.05563862,90,33.94896,0.35-0.50
+original,1.8,none,0.995,approximate likelihood,,0.05087527,68,26.38241,0.35-0.50
+original,1.8,none,0.998,approximate likelihood,,0.04622282,43,16.58922,0.35-0.50
+original,1.8,none,0.999,approximate likelihood,,0.03941303,21,8.330455,0.35-0.50
+original,1.8,none,0.9995,approximate likelihood,,0.03870802,12,7.276987,0.35-0.50
+original,1.8,none,0.9998,approximate likelihood,,0.04257056,7,3.179297,0.35-0.50
+original,1.8,none,0.9999,approximate likelihood,,0.04059693,5,1.374836,0.35-0.50
+original,1.8,none,0.99995,approximate likelihood,,0.0384953,2,1.092362,0.35-0.50
+original,1.8,none,0.99998,approximate likelihood,,0.03818809,2,1.222752,0.35-0.50
+original,1.8,0.3,0.98,approximate likelihood,,0.06380806,109,47.99706,0.35-0.50
+original,1.8,0.3,0.99,approximate likelihood,,0.05624662,88,33.94849,0.35-0.50
+original,1.8,0.3,0.995,Combine,0.05111918,0.05110073,67,26.38193,0.35-0.50
+original,1.8,0.3,0.998,approximate likelihood,,0.04626691,43,16.58873,0.35-0.50
+original,1.8,0.3,0.999,approximate likelihood,,0.03941182,21,8.329878,0.35-0.50
+original,1.8,0.3,0.9995,approximate likelihood,,0.03880498,12,7.275762,0.35-0.50
+original,1.8,0.3,0.9998,approximate likelihood,,0.04255325,7,3.179297,0.35-0.50
+original,1.8,0.3,0.9999,approximate likelihood,,0.04055469,5,1.374836,0.35-0.50
+original,1.8,0.3,0.99995,approximate likelihood,,0.03849732,2,1.092362,0.35-0.50
+original,1.8,0.3,0.99998,approximate likelihood,,0.03818809,2,1.222752,0.35-0.50
+original,1.8,0.5,0.98,approximate likelihood,,0.06499979,90,44.41865,0.35-0.50
+original,1.8,0.5,0.99,approximate likelihood,,0.05698923,73,31.21632,0.35-0.50
+original,1.8,0.5,0.995,Combine,0.05214207,0.0521392,58,25.30642,0.35-0.50
+original,1.8,0.5,0.998,approximate likelihood,,0.04658753,36,16.2204,0.35-0.50
+original,1.8,0.5,0.999,approximate likelihood,,0.03936497,21,8.086863,0.35-0.50
+original,1.8,0.5,0.9995,approximate likelihood,,0.03895257,12,6.803064,0.35-0.50
+original,1.8,0.5,0.9998,approximate likelihood,,0.04260838,7,2.826102,0.35-0.50
+original,1.8,0.5,0.9999,approximate likelihood,,0.04088112,5,1.374836,0.35-0.50
+original,1.8,0.5,0.99995,approximate likelihood,,0.03961471,2,1.092362,0.35-0.50
+original,1.8,0.5,0.99998,approximate likelihood,,0.03950933,2,1.222752,0.35-0.50
+original,1.8,0.6,0.98,approximate likelihood,,0.06841963,64,41.25629,0.35-0.50
+original,1.8,0.6,0.99,approximate likelihood,,0.0596149,53,28.41879,0.35-0.50
+original,1.8,0.6,0.995,approximate likelihood,,0.05362885,45,22.80589,0.35-0.50
+original,1.8,0.6,0.998,approximate likelihood,,0.04874355,29,15.22729,0.35-0.50
+original,1.8,0.6,0.999,approximate likelihood,,0.04044222,18,7.555776,0.35-0.50
+original,1.8,0.6,0.9995,approximate likelihood,,0.0390334,11,6.230057,0.35-0.50
+original,1.8,0.6,0.9998,approximate likelihood,,0.04405827,6,2.826102,0.35-0.50
+original,1.8,0.6,0.9999,approximate likelihood,,0.04131628,4,1.374836,0.35-0.50
+original,1.8,0.6,0.99995,approximate likelihood,,0.04566202,1,1.092362,0.35-0.50
+original,1.8,0.6,0.99998,approximate likelihood,,0.04836598,1,1.222752,0.35-0.50
+original,1.8,0.7,0.98,approximate likelihood,,0.07204018,36,33.22652,0.35-0.50
+original,1.8,0.7,0.99,Combine,0.06192223,0.06187714,33,23.33479,0.35-0.50
+original,1.8,0.7,0.995,Combine,0.05378617,0.05376883,29,18.70862,0.35-0.50
+original,1.8,0.7,0.998,approximate likelihood,,0.04965197,21,12.70165,0.35-0.50
+original,1.8,0.7,0.999,approximate likelihood,,0.04021452,13,6.553447,0.35-0.50
+original,1.8,0.7,0.9995,approximate likelihood,,0.04207009,7,5.836748,0.35-0.50
+original,1.8,0.7,0.9998,approximate likelihood,,0.04539619,3,2.726515,0.35-0.50
+original,1.8,0.7,0.9999,approximate likelihood,,0.04332243,2,1.320222,0.35-0.50
+original,1.8,0.7,0.99995,no signal at some mass,,,0,1.019567,0.35-0.50
+original,1.8,0.7,0.99998,empty QCD category,,,0,0,0.35-0.50
+original,1.8,0.8,0.98,approximate likelihood,,0.08253227,15,15.90818,0.35-0.50
+original,1.8,0.8,0.99,approximate likelihood,,0.06759397,15,18.48432,0.35-0.50
+original,1.8,0.8,0.995,approximate likelihood,,0.05445299,13,13.60737,0.35-0.50
+original,1.8,0.8,0.998,approximate likelihood,,0.05308884,12,8.416502,0.35-0.50
+original,1.8,0.8,0.999,approximate likelihood,,0.04529148,9,3.701759,0.35-0.50
+original,1.8,0.8,0.9995,approximate likelihood,,0.04440085,5,2.814844,0.35-0.50
+original,1.8,0.8,0.9998,approximate likelihood,,0.0541438,3,1.756667,0.35-0.50
+original,1.8,0.8,0.9999,approximate likelihood,,0.05625818,2,1.318879,0.35-0.50
+original,1.8,0.8,0.99995,no signal at some mass,,,0,1.012229,0.35-0.50
+original,1.8,0.8,0.99998,empty QCD category,,,0,0,0.35-0.50
+original,2,none,0.98,approximate likelihood,,0.07469646,141,233.6529,0.35-0.50
+original,2,none,0.99,approximate likelihood,,0.06229013,113,213.6972,0.35-0.50
+original,2,none,0.995,approximate likelihood,,0.05439872,86,134.7144,0.35-0.50
+original,2,none,0.998,approximate likelihood,,0.04458259,57,77.42249,0.35-0.50
+original,2,none,0.999,approximate likelihood,,0.03945805,31,34.87652,0.35-0.50
+original,2,none,0.9995,approximate likelihood,,0.0343552,17,16.51564,0.35-0.50
+original,2,none,0.9998,approximate likelihood,,0.02809241,9,11.4457,0.35-0.50
+original,2,none,0.9999,approximate likelihood,,0.02744933,5,5.351005,0.35-0.50
+original,2,none,0.99995,approximate likelihood,,0.02772284,2,4.285811,0.35-0.50
+original,2,none,0.99998,approximate likelihood,,0.02627825,2,1.349456,0.35-0.50
+original,2,0.3,0.9,Combine,0.09273506,0.09273611,176,384.3848,0.35-0.50
+original,2,0.3,0.98,approximate likelihood,,0.07521343,138,233.6403,0.35-0.50
+original,2,0.3,0.99,Combine,0.06278078,0.0627484,111,213.697,0.35-0.50
+original,2,0.3,0.995,approximate likelihood,,0.05457578,85,134.7142,0.35-0.50
+original,2,0.3,0.998,approximate likelihood,,0.04459078,57,77.42227,0.35-0.50
+original,2,0.3,0.999,approximate likelihood,,0.03942131,31,34.87634,0.35-0.50
+original,2,0.3,0.9995,approximate likelihood,,0.03439204,17,16.51547,0.35-0.50
+original,2,0.3,0.9998,approximate likelihood,,0.02815453,9,11.4457,0.35-0.50
+original,2,0.3,0.9999,approximate likelihood,,0.02757085,5,5.351005,0.35-0.50
+original,2,0.3,0.99995,approximate likelihood,,0.02784496,2,4.285811,0.35-0.50
+original,2,0.3,0.99998,approximate likelihood,,0.02627825,2,1.349456,0.35-0.50
+original,2,0.5,0.98,approximate likelihood,,0.0761072,114,213.4466,0.35-0.50
+original,2,0.5,0.99,approximate likelihood,,0.06331048,92,202.0363,0.35-0.50
+original,2,0.5,0.995,approximate likelihood,,0.05531786,72,131.9993,0.35-0.50
+original,2,0.5,0.998,approximate likelihood,,0.0455858,48,72.59525,0.35-0.50
+original,2,0.5,0.999,approximate likelihood,,0.03977321,30,32.89467,0.35-0.50
+original,2,0.5,0.9995,approximate likelihood,,0.03443719,17,16.18306,0.35-0.50
+original,2,0.5,0.9998,approximate likelihood,,0.02724278,9,10.62717,0.35-0.50
+original,2,0.5,0.9999,approximate likelihood,,0.02732774,5,5.205178,0.35-0.50
+original,2,0.5,0.99995,approximate likelihood,,0.02868074,2,4.285811,0.35-0.50
+original,2,0.5,0.99998,approximate likelihood,,0.02799246,2,1.349456,0.35-0.50
+original,2,0.6,0.98,approximate likelihood,,0.07992804,80,174.7861,0.35-0.50
+original,2,0.6,0.99,Combine,0.06668521,0.06668167,66,169.5981,0.35-0.50
+original,2,0.6,0.995,Combine,0.05578375,0.0557897,55,111.9198,0.35-0.50
+original,2,0.6,0.998,approximate likelihood,,0.04551846,37,61.91238,0.35-0.50
+original,2,0.6,0.999,approximate likelihood,,0.04061398,24,25.85697,0.35-0.50
+original,2,0.6,0.9995,approximate likelihood,,0.03494362,16,12.27445,0.35-0.50
+original,2,0.6,0.9998,approximate likelihood,,0.02724826,8,8.361303,0.35-0.50
+original,2,0.6,0.9999,approximate likelihood,,0.0283536,4,4.005308,0.35-0.50
+original,2,0.6,0.99995,approximate likelihood,,0.03075357,1,3.861519,0.35-0.50
+original,2,0.6,0.99998,approximate likelihood,,0.03370291,1,1.114649,0.35-0.50
+original,2,0.7,0.95,Combine,0.0844025,0.08440234,51,283.3604,0.35-0.50
+original,2,0.7,0.98,Combine,0.08347597,0.08344181,45,178.6109,0.35-0.50
+original,2,0.7,0.99,Combine,0.06946677,0.06943795,40,112.8464,0.35-0.50
+original,2,0.7,0.995,Combine,0.0576761,0.05764878,34,68.41062,0.35-0.50
+original,2,0.7,0.998,Combine,0.04761224,0.04761668,25,37.30759,0.35-0.50
+original,2,0.7,0.999,approximate likelihood,,0.04208131,16,16.47259,0.35-0.50
+original,2,0.7,0.9995,approximate likelihood,,0.03575807,9,7.120264,0.35-0.50
+original,2,0.7,0.9998,approximate likelihood,,0.03335814,3,5.573847,0.35-0.50
+original,2,0.7,0.9999,approximate likelihood,,0.03019606,2,3.775069,0.35-0.50
+original,2,0.7,0.99995,no signal at some mass,,,0,3.561491,0.35-0.50
+original,2,0.7,0.99998,no signal at some mass,,,0,1.102378,0.35-0.50
+original,2,0.8,0.98,approximate likelihood,,0.09272678,17,41.12401,0.25-0.35
+original,2,0.8,0.99,Combine,0.07658684,0.07660009,17,45.81786,0.35-0.50
+original,2,0.8,0.995,Combine,0.06558613,0.06560125,14,25.44632,0.35-0.50
+original,2,0.8,0.998,approximate likelihood,,0.05234209,13,13.01998,0.35-0.50
+original,2,0.8,0.999,approximate likelihood,,0.04114983,10,4.987603,0.35-0.50
+original,2,0.8,0.9995,approximate likelihood,,0.03085111,6,9.238434,0.35-0.50
+original,2,0.8,0.9998,approximate likelihood,,0.04017795,3,3.833664,0.35-0.50
+original,2,0.8,0.9999,approximate likelihood,,0.04660301,2,2.939873,0.35-0.50
+original,2,0.8,0.99995,no signal at some mass,,,0,2.554329,0.25-0.35
+original,2,0.8,0.99998,no signal at some mass,,,0,1,0.35-0.50
+original,2.2,none,0.98,approximate likelihood,,0.0893738,187,813.6653,0.35-0.50
+original,2.2,none,0.99,approximate likelihood,,0.07445738,147,527.5527,0.35-0.50
+original,2.2,none,0.995,approximate likelihood,,0.06400763,115,413.636,0.35-0.50
+original,2.2,none,0.998,approximate likelihood,,0.04557224,74,313.9576,0.35-0.50
+original,2.2,none,0.999,approximate likelihood,,0.04145674,39,171.236,0.35-0.50
+original,2.2,none,0.9995,approximate likelihood,,0.03670097,24,79.14324,0.35-0.50
+original,2.2,none,0.9998,approximate likelihood,,0.02867999,13,28.82087,0.35-0.50
+original,2.2,none,0.9999,approximate likelihood,,0.02870233,8,23.24499,0.35-0.50
+original,2.2,none,0.99995,Combine,0.02710764,0.02712733,4,10.20477,0.35-0.50
+original,2.2,none,0.99998,Combine,0.02568683,0.02568691,2,5.170006,0.35-0.50
+original,2.2,0.3,0.98,approximate likelihood,,0.08989991,184,812.7003,0.35-0.50
+original,2.2,0.3,0.99,approximate likelihood,,0.0748194,145,526.6039,0.35-0.50
+original,2.2,0.3,0.995,Combine,0.06414663,0.06414775,114,412.6177,0.35-0.50
+original,2.2,0.3,0.998,approximate likelihood,,0.04548741,74,312.4457,0.35-0.50
+original,2.2,0.3,0.999,approximate likelihood,,0.04149592,39,171.2358,0.35-0.50
+original,2.2,0.3,0.9995,approximate likelihood,,0.03673935,24,79.14304,0.35-0.50
+original,2.2,0.3,0.9998,approximate likelihood,,0.02867698,13,28.82087,0.35-0.50
+original,2.2,0.3,0.9999,approximate likelihood,,0.02872531,8,23.24499,0.35-0.50
+original,2.2,0.3,0.99995,approximate likelihood,,0.02716912,4,10.20477,0.35-0.50
+original,2.2,0.3,0.99998,approximate likelihood,,0.02568691,2,5.170006,0.35-0.50
+original,2.2,0.5,0.98,approximate likelihood,,0.09181637,152,747.2504,0.35-0.50
+original,2.2,0.5,0.99,approximate likelihood,,0.07631085,119,482.8335,0.35-0.50
+original,2.2,0.5,0.995,approximate likelihood,,0.06570635,96,405.272,0.35-0.50
+original,2.2,0.5,0.998,approximate likelihood,,0.04635846,62,282.8944,0.35-0.50
+original,2.2,0.5,0.999,approximate likelihood,,0.04193378,38,152.757,0.35-0.50
+original,2.2,0.5,0.9995,approximate likelihood,,0.03732532,24,73.38924,0.35-0.50
+original,2.2,0.5,0.9998,approximate likelihood,,0.02898655,13,26.20199,0.35-0.50
+original,2.2,0.5,0.9999,approximate likelihood,,0.02900392,8,22.42325,0.35-0.50
+original,2.2,0.5,0.99995,approximate likelihood,,0.02797508,4,10.07119,0.35-0.50
+original,2.2,0.5,0.99998,approximate likelihood,,0.02702454,2,5.154828,0.35-0.50
+original,2.2,0.6,0.98,approximate likelihood,,0.09522475,108,596.13,0.35-0.50
+original,2.2,0.6,0.99,approximate likelihood,,0.07961927,88,394.1214,0.35-0.50
+original,2.2,0.6,0.995,approximate likelihood,,0.06666563,74,364.1651,0.35-0.50
+original,2.2,0.6,0.998,approximate likelihood,,0.04774222,49,217.3651,0.35-0.50
+original,2.2,0.6,0.999,approximate likelihood,,0.0437629,31,114.0499,0.35-0.50
+original,2.2,0.6,0.9995,approximate likelihood,,0.03839324,22,55.95046,0.35-0.50
+original,2.2,0.6,0.9998,approximate likelihood,,0.02776858,11,17.70166,0.35-0.50
+original,2.2,0.6,0.9999,approximate likelihood,,0.02928088,6,17.66067,0.35-0.50
+original,2.2,0.6,0.99995,approximate likelihood,,0.02937888,3,7.66792,0.35-0.50
+original,2.2,0.6,0.99998,approximate likelihood,,0.03157044,1,3.837839,0.35-0.50
+original,2.2,0.7,0.98,approximate likelihood,,0.09862585,61,368.8965,0.35-0.50
+original,2.2,0.7,0.99,approximate likelihood,,0.08244424,51,259.6824,0.35-0.50
+original,2.2,0.7,0.995,approximate likelihood,,0.06597934,43,199.203,0.35-0.50
+original,2.2,0.7,0.998,approximate likelihood,,0.0501522,32,129.5372,0.35-0.50
+original,2.2,0.7,0.999,approximate likelihood,,0.04594789,21,61.73097,0.25-0.35
+original,2.2,0.7,0.9995,approximate likelihood,,0.04058503,13,31.90641,0.35-0.50
+original,2.2,0.7,0.9998,approximate likelihood,,0.03196698,5,10.08289,0.35-0.50
+original,2.2,0.7,0.9999,approximate likelihood,,0.03323015,3,12.02975,0.35-0.50
+original,2.2,0.7,0.99995,approximate likelihood,,0.04019201,1,6.713721,0.35-0.50
+original,2.2,0.7,0.99998,no signal at some mass,,,0,3.423426,0.25-0.35
+original,2.2,0.8,0.98,approximate likelihood,,0.1096613,22,69.63553,0.25-0.35
+original,2.2,0.8,0.99,approximate likelihood,,0.09088508,20,81.39844,0.35-0.50
+original,2.2,0.8,0.995,approximate likelihood,,0.0720197,17,97.64384,0.25-0.35
+original,2.2,0.8,0.998,approximate likelihood,,0.05423623,15,35.86855,0.25-0.35
+original,2.2,0.8,0.999,approximate likelihood,,0.04841212,12,11.84369,0.25-0.35
+original,2.2,0.8,0.9995,approximate likelihood,,0.04093461,8,22.54502,0.35-0.50
+original,2.2,0.8,0.9998,approximate likelihood,,0.02864501,4,3.978502,0.35-0.50
+original,2.2,0.8,0.9999,approximate likelihood,,0.03342123,3,3.234369,0.35-0.50
+original,2.2,0.8,0.99995,approximate likelihood,,0.04217344,1,1.836438,0.35-0.50
+original,2.2,0.8,0.99998,no signal at some mass,,,0,1.316472,0.35-0.50
+original,2.5,none,0.98,approximate likelihood,,0.1076169,346,1793.955,0.35-0.50
+original,2.5,none,0.99,approximate likelihood,,0.08396568,284,1323.283,0.35-0.50
+original,2.5,none,0.995,Combine,0.06968607,0.06968712,231,543.8725,0.15-0.25
+original,2.5,none,0.998,approximate likelihood,,0.04888211,156,566.0187,0.15-0.25
+original,2.5,none,0.999,Combine,0.04179138,0.04178695,94,351.2195,0.35-0.50
+original,2.5,none,0.9995,approximate likelihood,,0.03434529,65,142.9225,0.25-0.35
+original,2.5,none,0.9998,Combine,0.02857245,0.02858157,37,84.18074,0.25-0.35
+original,2.5,none,0.9999,Combine,0.02846086,0.02844278,23,35.66982,0.15-0.25
+original,2.5,none,0.99995,Combine,0.0237318,0.02372235,13,19.34585,0.15-0.25
+original,2.5,none,0.99998,Combine,0.02149468,0.02149565,7,13.47037,0.15-0.25
+original,2.5,0.3,0.98,approximate likelihood,,0.1081458,343,1789.301,0.35-0.50
+original,2.5,0.3,0.99,Combine,0.0843818,0.08439717,282,1319.96,0.35-0.50
+original,2.5,0.3,0.995,Combine,0.0698985,0.06992159,230,536.412,0.15-0.25
+original,2.5,0.3,0.998,Combine,0.04901137,0.04898398,156,559.8656,0.15-0.25
+original,2.5,0.3,0.999,approximate likelihood,,0.04181986,94,350.3372,0.35-0.50
+original,2.5,0.3,0.9995,approximate likelihood,,0.03439023,65,142.1637,0.25-0.35
+original,2.5,0.3,0.9998,Combine,0.02859906,0.02860483,37,83.54328,0.25-0.35
+original,2.5,0.3,0.9999,approximate likelihood,,0.02845634,23,35.56904,0.15-0.25
+original,2.5,0.3,0.99995,Combine,0.02374196,0.02373439,13,19.34585,0.15-0.25
+original,2.5,0.3,0.99998,Combine,0.0215021,0.02150609,7,13.47037,0.15-0.25
+original,2.5,0.5,0.98,approximate likelihood,,0.1092965,278,1424.134,0.35-0.50
+original,2.5,0.5,0.99,approximate likelihood,,0.08523849,227,1063.418,0.35-0.50
+original,2.5,0.5,0.995,Combine,0.07058683,0.07056983,187,588.6401,0.25-0.35
+original,2.5,0.5,0.998,approximate likelihood,,0.05018796,124,429.3298,0.15-0.25
+original,2.5,0.5,0.999,approximate likelihood,,0.04225818,79,296.5661,0.25-0.35
+original,2.5,0.5,0.9995,approximate likelihood,,0.03431976,55,114.7569,0.25-0.35
+original,2.5,0.5,0.9998,Combine,0.0285961,0.02859119,32,73.99553,0.25-0.35
+original,2.5,0.5,0.9999,approximate likelihood,,0.02925579,20,31.50157,0.15-0.25
+original,2.5,0.5,0.99995,approximate likelihood,,0.02524321,11,16.86561,0.15-0.25
+original,2.5,0.5,0.99998,Combine,0.02284747,0.02285226,6,12.12601,0.25-0.35
+original,2.5,0.6,0.98,approximate likelihood,,0.1120284,191,1173.088,0.25-0.35
+original,2.5,0.6,0.99,approximate likelihood,,0.08810895,159,930.2977,0.25-0.35
+original,2.5,0.6,0.995,approximate likelihood,,0.0722734,131,354.2806,0.25-0.35
+original,2.5,0.6,0.998,approximate likelihood,,0.05133661,84,364.9022,0.25-0.35
+original,2.5,0.6,0.999,approximate likelihood,,0.04388672,59,191.3886,0.25-0.35
+original,2.5,0.6,0.9995,approximate likelihood,,0.03495249,44,75.04764,0.25-0.35
+original,2.5,0.6,0.9998,approximate likelihood,,0.02835931,24,54.75675,0.15-0.25
+original,2.5,0.6,0.9999,approximate likelihood,,0.03071043,13,26.52376,0.15-0.25
+original,2.5,0.6,0.99995,approximate likelihood,,0.02833116,7,13.49676,0.15-0.25
+original,2.5,0.6,0.99998,Combine,0.02391741,0.02392134,3,7.057848,0.25-0.35
+original,2.5,0.7,0.95,Combine,0.1214346,0.1214749,117,767.1972,0.25-0.35
+original,2.5,0.7,0.98,Combine,0.1171149,0.1171402,104,372.5733,0.25-0.35
+original,2.5,0.7,0.99,Combine,0.09196221,0.09194898,88,335.3086,0.25-0.35
+original,2.5,0.7,0.995,Combine,0.07457281,0.07457373,72,121.3921,0.25-0.35
+original,2.5,0.7,0.998,approximate likelihood,,0.05541132,52,183.5033,0.25-0.35
+original,2.5,0.7,0.999,approximate likelihood,,0.0450156,38,95.05962,0.25-0.35
+original,2.5,0.7,0.9995,approximate likelihood,,0.03753157,25,89.67421,0.25-0.35
+original,2.5,0.7,0.9998,approximate likelihood,,0.03202589,9,24.87898,0.25-0.35
+original,2.5,0.7,0.9999,approximate likelihood,,0.03103502,6,16.52981,0.15-0.25
+original,2.5,0.7,0.99995,approximate likelihood,,0.03226292,3,8.232222,0.15-0.25
+original,2.5,0.7,0.99998,approximate likelihood,,0.03649895,1,3.866719,0.25-0.35
+original,2.5,0.8,0.98,approximate likelihood,,0.1250734,33,59.81031,0.25-0.35
+original,2.5,0.8,0.99,approximate likelihood,,0.09948928,30,184.5321,0.15-0.25
+original,2.5,0.8,0.995,approximate likelihood,,0.08148568,25,126.3038,0.25-0.35
+original,2.5,0.8,0.998,approximate likelihood,,0.06181385,21,42.07225,0.15-0.25
+original,2.5,0.8,0.999,approximate likelihood,,0.04760086,16,15.82577,0.25-0.35
+original,2.5,0.8,0.9995,approximate likelihood,,0.0399818,11,27.05683,0.15-0.25
+original,2.5,0.8,0.9998,approximate likelihood,,0.03231178,6,14.46471,0.15-0.25
+original,2.5,0.8,0.9999,approximate likelihood,,0.03422892,4,7.501634,0.15-0.25
+original,2.5,0.8,0.99995,approximate likelihood,,0.03210457,2,4.501757,0.15-0.25
+original,2.5,0.8,0.99998,no signal at some mass,,,0,3.440658,0.15-0.25
+original,3,none,0.98,approximate likelihood,,0.1348881,1205,2030.603,0.15-0.25
+original,3,none,0.99,approximate likelihood,,0.109948,1035,1221.602,0.15-0.25
+original,3,none,0.995,approximate likelihood,,0.08663588,853,726.286,0.15-0.25
+original,3,none,0.998,Combine,0.05537757,0.05541569,601,617.7297,0.15-0.25
+original,3,none,0.999,Combine,0.04553216,0.04552861,423,381.9148,0.25-0.35
+original,3,none,0.9995,Combine,0.03515609,0.03514579,301,160.7695,0.25-0.35
+original,3,none,0.9998,Combine,0.02811332,0.02812204,178,58.71403,0.25-0.35
+original,3,none,0.9999,Combine,0.02667552,0.02668254,118,39.53927,0.15-0.25
+original,3,none,0.99995,Combine,0.02454103,0.02454342,65,19.83139,0.15-0.25
+original,3,none,0.99998,Combine,0.0258594,0.02584784,39,13.92066,0.15-0.25
+original,3,0.3,0.98,approximate likelihood,,0.1353473,1194,1949.638,0.15-0.25
+original,3,0.3,0.99,approximate likelihood,,0.1102885,1026,1189.192,0.15-0.25
+original,3,0.3,0.995,Combine,0.08683779,0.08683314,849,712.06,0.15-0.25
+original,3,0.3,0.998,Combine,0.05554402,0.0555353,601,609.5629,0.15-0.25
+original,3,0.3,0.999,Combine,0.04556104,0.04557842,423,376.2094,0.25-0.35
+original,3,0.3,0.9995,Combine,0.03521571,0.03521487,301,159.6424,0.25-0.35
+original,3,0.3,0.9998,Combine,0.02812136,0.02813422,178,58.17359,0.25-0.35
+original,3,0.3,0.9999,Combine,0.02671337,0.02671746,118,39.43399,0.15-0.25
+original,3,0.3,0.99995,Combine,0.02453275,0.02454181,65,19.83139,0.15-0.25
+original,3,0.3,0.99998,Combine,0.02584869,0.02583122,39,13.92066,0.15-0.25
+original,3,0.5,0.98,approximate likelihood,,0.135608,947,1586.649,0.15-0.25
+original,3,0.5,0.99,approximate likelihood,,0.1113417,807,1190.928,0.15-0.25
+original,3,0.5,0.995,Combine,0.08860729,0.08860591,676,937.1732,0.25-0.35
+original,3,0.5,0.998,approximate likelihood,,0.0564687,473,457.8269,0.15-0.25
+original,3,0.5,0.999,Combine,0.04571785,0.04572977,333,283.9137,0.25-0.35
+original,3,0.5,0.9995,Combine,0.0355765,0.03558054,239,131.1634,0.25-0.35
+original,3,0.5,0.9998,Combine,0.02837803,0.02838896,146,43.71276,0.25-0.35
+original,3,0.5,0.9999,Combine,0.02716818,0.02716461,93,34.65129,0.15-0.25
+original,3,0.5,0.99995,Combine,0.02552284,0.02551526,50,17.29339,0.15-0.25
+original,3,0.5,0.99998,Combine,0.02530767,0.02532593,28,13.46964,0.15-0.25
+original,3,0.6,0.98,approximate likelihood,,0.1371762,641,1049.651,0.15-0.25
+original,3,0.6,0.99,approximate likelihood,,0.1154971,546,620.8697,0.15-0.25
+original,3,0.6,0.995,approximate likelihood,,0.09116335,455,513.5126,0.25-0.35
+original,3,0.6,0.998,Combine,0.05634944,0.05635546,314,405.6376,0.15-0.25
+original,3,0.6,0.999,Combine,0.04643689,0.04644268,225,200.8876,0.25-0.35
+original,3,0.6,0.9995,approximate likelihood,,0.03711094,167,89.86774,0.25-0.35
+original,3,0.6,0.9998,approximate likelihood,,0.02977106,104,27.64054,0.25-0.35
+original,3,0.6,0.9999,approximate likelihood,,0.02859282,66,28.81663,0.15-0.25
+original,3,0.6,0.99995,approximate likelihood,,0.02659354,37,13.58599,0.15-0.25
+original,3,0.6,0.99998,Combine,0.02478986,0.02479199,20,10.40871,0.25-0.35
+original,3,0.7,0.98,approximate likelihood,,0.1295344,330,750.2757,0.25-0.35
+original,3,0.7,0.99,approximate likelihood,,0.1098615,285,581.5533,0.25-0.35
+original,3,0.7,0.995,Combine,0.08663379,0.0866753,234,214.8807,0.25-0.35
+original,3,0.7,0.998,approximate likelihood,,0.06200989,178,197.8737,0.25-0.35
+original,3,0.7,0.999,approximate likelihood,,0.04811744,125,82.90172,0.25-0.35
+original,3,0.7,0.9995,Combine,0.03864717,0.03864374,88,37.87543,0.25-0.35
+original,3,0.7,0.9998,approximate likelihood,,0.03195523,49,7.498194,0.25-0.35
+original,3,0.7,0.9999,approximate likelihood,,0.02857107,34,17.4296,0.15-0.25
+original,3,0.7,0.99995,approximate likelihood,,0.02891678,18,8.306721,0.15-0.25
+original,3,0.7,0.99998,approximate likelihood,,0.03106666,6,4.445756,0.25-0.35
+original,3,0.8,0.98,approximate likelihood,,0.1336397,113,97.91854,0.25-0.35
+original,3,0.8,0.99,approximate likelihood,,0.1066362,99,190.9688,0.15-0.25
+original,3,0.8,0.995,approximate likelihood,,0.08658436,81,139.3355,0.25-0.35
+original,3,0.8,0.998,approximate likelihood,,0.06634829,67,42.49384,0.15-0.25
+original,3,0.8,0.999,approximate likelihood,,0.05102189,48,16.604,0.25-0.35
+original,3,0.8,0.9995,approximate likelihood,,0.04022102,35,6.28127,0.25-0.35
+original,3,0.8,0.9998,approximate likelihood,,0.03644042,23,2.084812,0.25-0.35
+original,3,0.8,0.9999,approximate likelihood,,0.03301907,15,7.572717,0.15-0.25
+original,3,0.8,0.99995,approximate likelihood,,0.03575682,8,4.559181,0.15-0.25
+original,3,0.8,0.99998,approximate likelihood,,0.03740016,2,3.440658,0.15-0.25
+original,3.5,none,0.98,approximate likelihood,,0.1811553,2680,1852.621,0.15-0.25
+original,3.5,none,0.99,approximate likelihood,,0.1468383,2323,1065.128,0.15-0.25
+original,3.5,none,0.995,approximate likelihood,,0.1044488,1944,799.3752,0.15-0.25
+original,3.5,none,0.998,Combine,0.07209236,0.07209786,1397,554.0065,0.25-0.35
+original,3.5,none,0.999,Combine,0.05246772,0.05244383,1007,454.7843,0.15-0.25
+original,3.5,none,0.9995,Combine,0.04281057,0.04282472,717,211.6304,0.25-0.35
+original,3.5,none,0.9998,Combine,0.03337829,0.03336821,417,73.27742,0.25-0.35
+original,3.5,none,0.9999,Combine,0.02871069,0.02871689,271,39.86963,0.15-0.25
+original,3.5,none,0.99995,Combine,0.02723419,0.0272342,165,19.85404,0.15-0.25
+original,3.5,none,0.99998,approximate likelihood,,0.02762818,99,13.97975,0.15-0.25
+original,3.5,0.3,0.98,approximate likelihood,,0.181714,2658,1770.591,0.15-0.25
+original,3.5,0.3,0.99,approximate likelihood,,0.1480416,2306,1032.726,0.15-0.25
+original,3.5,0.3,0.995,Combine,0.104892,0.1049144,1934,786.4327,0.15-0.25
+original,3.5,0.3,0.998,Combine,0.07225468,0.07224179,1395,547.9741,0.25-0.35
+original,3.5,0.3,0.999,Combine,0.05243218,0.05242594,1006,449.6153,0.15-0.25
+original,3.5,0.3,0.9995,Combine,0.04272666,0.04275118,716,209.7354,0.25-0.35
+original,3.5,0.3,0.9998,approximate likelihood,,0.03337113,417,72.57282,0.25-0.35
+original,3.5,0.3,0.9999,approximate likelihood,,0.02872405,271,39.75754,0.15-0.25
+original,3.5,0.3,0.99995,Combine,0.02719802,0.02719361,165,19.84923,0.15-0.25
+original,3.5,0.3,0.99998,approximate likelihood,,0.02762842,99,13.96715,0.15-0.25
+original,3.5,0.5,0.98,approximate likelihood,,0.1766928,2028,1341.951,0.15-0.25
+original,3.5,0.5,0.99,approximate likelihood,,0.1408611,1756,975.9613,0.15-0.25
+original,3.5,0.5,0.995,Combine,0.1050808,0.1050375,1470,847.2525,0.25-0.35
+original,3.5,0.5,0.998,Combine,0.0725807,0.07255558,1058,369.4016,0.25-0.35
+original,3.5,0.5,0.999,Combine,0.05105241,0.05105471,757,360.4406,0.25-0.35
+original,3.5,0.5,0.9995,Combine,0.04219015,0.04218838,553,162.5303,0.25-0.35
+original,3.5,0.5,0.9998,Combine,0.03343135,0.03342883,331,52.08331,0.25-0.35
+original,3.5,0.5,0.9999,approximate likelihood,,0.02880356,215,34.93787,0.15-0.25
+original,3.5,0.5,0.99995,Combine,0.02760862,0.02762045,130,17.29339,0.15-0.25
+original,3.5,0.5,0.99998,approximate likelihood,,0.02704512,77,13.46964,0.15-0.25
+original,3.5,0.6,0.98,approximate likelihood,,0.1760071,1355,936.0891,0.15-0.25
+original,3.5,0.6,0.99,approximate likelihood,,0.1423375,1173,460.4489,0.15-0.25
+original,3.5,0.6,0.995,approximate likelihood,,0.1051243,987,603.6848,0.25-0.35
+original,3.5,0.6,0.998,Combine,0.07043006,0.07037811,704,418.1008,0.15-0.25
+original,3.5,0.6,0.999,Combine,0.05255726,0.05256094,512,237.7368,0.25-0.35
+original,3.5,0.6,0.9995,Combine,0.04407749,0.04405962,381,107.1729,0.25-0.35
+original,3.5,0.6,0.9998,approximate likelihood,,0.03562928,236,31.61352,0.25-0.35
+original,3.5,0.6,0.9999,approximate likelihood,,0.03143225,151,29.13805,0.15-0.25
+original,3.5,0.6,0.99995,approximate likelihood,,0.02954653,92,13.58599,0.15-0.25
+original,3.5,0.6,0.99998,Combine,0.02694759,0.02694288,57,10.66916,0.15-0.25
+original,3.5,0.7,0.98,approximate likelihood,,0.15747,681,803.9478,0.25-0.35
+original,3.5,0.7,0.99,approximate likelihood,,0.1241725,598,476.9807,0.25-0.35
+original,3.5,0.7,0.995,approximate likelihood,,0.09805168,504,204.7146,0.25-0.35
+original,3.5,0.7,0.998,approximate likelihood,,0.07000359,379,195.6957,0.25-0.35
+original,3.5,0.7,0.999,Combine,0.05011181,0.05010046,279,86.8404,0.25-0.35
+original,3.5,0.7,0.9995,Combine,0.04191254,0.04194332,212,42.11252,0.25-0.35
+original,3.5,0.7,0.9998,Combine,0.03740606,0.03740049,128,7.949912,0.25-0.35
+original,3.5,0.7,0.9999,approximate likelihood,,0.03188571,82,17.65797,0.15-0.25
+original,3.5,0.7,0.99995,approximate likelihood,,0.03238053,50,8.306721,0.15-0.25
+original,3.5,0.7,0.99998,approximate likelihood,,0.03501507,27,5.257379,0.25-0.35
+original,3.5,0.8,0.98,approximate likelihood,,0.1456773,227,114.6557,0.25-0.35
+original,3.5,0.8,0.99,approximate likelihood,,0.1155789,199,172.7049,0.15-0.25
+original,3.5,0.8,0.995,approximate likelihood,,0.09513275,164,144.2899,0.15-0.25
+original,3.5,0.8,0.998,approximate likelihood,,0.07383218,130,42.54547,0.15-0.25
+original,3.5,0.8,0.999,approximate likelihood,,0.05644352,98,19.43607,0.25-0.35
+original,3.5,0.8,0.9995,Combine,0.04522618,0.04521884,75,7.186685,0.25-0.35
+original,3.5,0.8,0.9998,approximate likelihood,,0.03942182,52,2.106546,0.25-0.35
+original,3.5,0.8,0.9999,approximate likelihood,,0.03665493,31,7.572717,0.15-0.25
+original,3.5,0.8,0.99995,approximate likelihood,,0.0403567,19,4.559181,0.15-0.25
+original,3.5,0.8,0.99998,approximate likelihood,,0.04348454,11,3.440658,0.15-0.25
+original,none,none,0.98,approximate likelihood,,0.3247455,3402,1821.435,0.15-0.25
+original,none,none,0.99,approximate likelihood,,0.2345217,2940,978.7785,0.15-0.25
+original,none,none,0.995,approximate likelihood,,0.1583741,2434,799.6733,0.15-0.25
+original,none,none,0.998,Combine,0.09498572,0.095045,1712,582.7688,0.15-0.25
+original,none,none,0.999,Combine,0.06832071,0.06833709,1219,452.4,0.25-0.35
+original,none,none,0.9995,Combine,0.05113209,0.05110922,845,176.3183,0.25-0.35
+original,none,none,0.9998,approximate likelihood,,0.03627822,481,57.97717,0.25-0.35
+original,none,none,0.9999,approximate likelihood,,0.03010244,306,39.86963,0.15-0.25
+original,none,none,0.99995,approximate likelihood,,0.0278211,184,19.85404,0.15-0.25
+original,none,none,0.99998,approximate likelihood,,0.02809782,107,13.97975,0.15-0.25
+original,none,0.3,0.98,approximate likelihood,,0.3253668,3375,1741.12,0.15-0.25
+original,none,0.3,0.99,approximate likelihood,,0.2364445,2918,948.8935,0.15-0.25
+original,none,0.3,0.995,approximate likelihood,,0.1588805,2420,786.6864,0.15-0.25
+original,none,0.3,0.998,Combine,0.09527208,0.09525724,1708,588.1784,0.25-0.35
+original,none,0.3,0.999,Combine,0.06829153,0.068286,1217,446.2284,0.25-0.35
+original,none,0.3,0.9995,Combine,0.05106702,0.05109715,844,174.806,0.25-0.35
+original,none,0.3,0.9998,approximate likelihood,,0.03621322,481,57.46635,0.25-0.35
+original,none,0.3,0.9999,approximate likelihood,,0.03009902,306,39.75754,0.15-0.25
+original,none,0.3,0.99995,Combine,0.02779335,0.02778814,184,19.84923,0.15-0.25
+original,none,0.3,0.99998,approximate likelihood,,0.02806564,107,13.96715,0.15-0.25
+original,none,0.5,0.98,approximate likelihood,,0.2939649,2483,1362.214,0.15-0.25
+original,none,0.5,0.99,approximate likelihood,,0.2137742,2147,988.2948,0.15-0.25
+original,none,0.5,0.995,Combine,0.1558097,0.1558209,1778,820.276,0.25-0.35
+original,none,0.5,0.998,approximate likelihood,,0.09287127,1250,397.53,0.25-0.35
+original,none,0.5,0.999,approximate likelihood,,0.06387787,885,337.8308,0.25-0.35
+original,none,0.5,0.9995,Combine,0.05052826,0.05051896,629,127.3841,0.25-0.35
+original,none,0.5,0.9998,approximate likelihood,,0.03645301,368,41.58395,0.25-0.35
+original,none,0.5,0.9999,approximate likelihood,,0.03001331,234,34.93787,0.15-0.25
+original,none,0.5,0.99995,approximate likelihood,,0.02800703,140,17.29339,0.15-0.25
+original,none,0.5,0.99998,approximate likelihood,,0.0275459,78,13.46964,0.15-0.25
+original,none,0.6,0.98,approximate likelihood,,0.2687074,1593,941.9391,0.15-0.25
+original,none,0.6,0.99,approximate likelihood,,0.1958568,1375,463.7169,0.15-0.25
+original,none,0.6,0.995,Combine,0.1436268,0.1437382,1147,567.9592,0.25-0.35
+original,none,0.6,0.998,Combine,0.08680794,0.08685403,808,418.7936,0.15-0.25
+original,none,0.6,0.999,Combine,0.06420295,0.06423366,587,235.2399,0.25-0.35
+original,none,0.6,0.9995,approximate likelihood,,0.05209658,422,111.4086,0.25-0.35
+original,none,0.6,0.9998,approximate likelihood,,0.03796063,256,33.31364,0.25-0.35
+original,none,0.6,0.9999,approximate likelihood,,0.03275943,160,29.13805,0.15-0.25
+original,none,0.6,0.99995,approximate likelihood,,0.03054927,97,13.58599,0.15-0.25
+original,none,0.6,0.99998,approximate likelihood,,0.0274808,57,10.66916,0.15-0.25
+original,none,0.7,0.95,Combine,0.2642357,0.2642346,852,1558.955,0.15-0.25
+original,none,0.7,0.98,Combine,0.2154985,0.2153847,766,805.9269,0.25-0.35
+original,none,0.7,0.99,Combine,0.1542269,0.1542317,669,436.5561,0.25-0.35
+original,none,0.7,0.995,Combine,0.1229733,0.1230383,562,174.0799,0.25-0.35
+original,none,0.7,0.998,approximate likelihood,,0.08421834,420,198.878,0.25-0.35
+original,none,0.7,0.999,approximate likelihood,,0.06005349,309,82.43914,0.25-0.35
+original,none,0.7,0.9995,Combine,0.04726557,0.04726996,226,43.56873,0.25-0.35
+original,none,0.7,0.9998,approximate likelihood,,0.04026027,136,7.956238,0.25-0.35
+original,none,0.7,0.9999,approximate likelihood,,0.03312756,86,17.65797,0.15-0.25
+original,none,0.7,0.99995,approximate likelihood,,0.03318701,52,8.306721,0.15-0.25
+original,none,0.7,0.99998,approximate likelihood,,0.03559968,27,5.257379,0.25-0.35
+original,none,0.8,0.98,approximate likelihood,,0.174685,248,118.1955,0.25-0.35
+original,none,0.8,0.99,approximate likelihood,,0.1333215,214,172.7049,0.15-0.25
+original,none,0.8,0.995,approximate likelihood,,0.10636,176,144.2899,0.15-0.25
+original,none,0.8,0.998,approximate likelihood,,0.08245326,140,42.54547,0.15-0.25
+original,none,0.8,0.999,approximate likelihood,,0.06183332,106,19.45419,0.25-0.35
+original,none,0.8,0.9995,approximate likelihood,,0.04839624,79,7.186685,0.25-0.35
+original,none,0.8,0.9998,approximate likelihood,,0.04211869,53,2.106546,0.25-0.35
+original,none,0.8,0.9999,approximate likelihood,,0.03691313,32,7.572717,0.15-0.25
+original,none,0.8,0.99995,approximate likelihood,,0.04052491,19,4.559181,0.15-0.25
+original,none,0.8,0.99998,approximate likelihood,,0.04339619,11,3.440658,0.15-0.25
+pairwise,1.6,none,0.98,approximate likelihood,,0.05729061,15,2.120163,0.35-0.50
+pairwise,1.6,none,0.99,approximate likelihood,,0.06003458,5,2.858308,0.35-0.50
+pairwise,1.6,none,0.995,approximate likelihood,,0.08602723,1,2.858308,0.35-0.50
+pairwise,1.6,none,0.998,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,none,0.999,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,none,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.3,0.98,approximate likelihood,,0.05720048,15,2.050097,0.35-0.50
+pairwise,1.6,0.3,0.99,approximate likelihood,,0.06002303,5,2.858308,0.35-0.50
+pairwise,1.6,0.3,0.995,approximate likelihood,,0.08602723,1,2.858308,0.35-0.50
+pairwise,1.6,0.3,0.998,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.3,0.999,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.3,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.5,0.98,approximate likelihood,,0.0572235,15,2.050097,0.35-0.50
+pairwise,1.6,0.5,0.99,approximate likelihood,,0.06027426,5,2.858308,0.35-0.50
+pairwise,1.6,0.5,0.995,approximate likelihood,,0.08325918,1,2.858308,0.35-0.50
+pairwise,1.6,0.5,0.998,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.5,0.999,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.5,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.6,0.98,approximate likelihood,,0.05748412,15,1.206092,0.35-0.50
+pairwise,1.6,0.6,0.99,approximate likelihood,,0.06100971,5,2.858308,0.35-0.50
+pairwise,1.6,0.6,0.995,approximate likelihood,,0.08132049,1,2.858308,0.35-0.50
+pairwise,1.6,0.6,0.998,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.6,0.999,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.6,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.7,0.95,Combine,0.07173476,0.07171858,20,1.505343,0.35-0.50
+pairwise,1.6,0.7,0.98,Combine,0.06017431,0.0601768,13,1.146891,0.35-0.50
+pairwise,1.6,0.7,0.99,Combine,0.05991129,0.05991314,4,1.876691,0.35-0.50
+pairwise,1.6,0.7,0.995,Combine,0.0922393,0.0922866,1,1.876691,0.35-0.50
+pairwise,1.6,0.7,0.998,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.7,0.999,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.7,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.8,0.98,empty QCD category,,,8,0,0.35-0.50
+pairwise,1.6,0.8,0.99,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.8,0.995,empty QCD category,,,1,0,0.35-0.50
+pairwise,1.6,0.8,0.998,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.8,0.999,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.8,0.9995,empty QCD category,,,0,0,0.35-0.50
+pairwise,1.6,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.6,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,none,0.98,approximate likelihood,,0.05395021,18,11.43209,0.35-0.50
+pairwise,1.8,none,0.99,approximate likelihood,,0.05573141,7,11.34505,0.35-0.50
+pairwise,1.8,none,0.995,approximate likelihood,,0.06292264,2,5.714856,0.35-0.50
+pairwise,1.8,none,0.998,approximate likelihood,,0.08114782,1,4.203667,0.35-0.50
+pairwise,1.8,none,0.999,approximate likelihood,,0.0740631,1,5.003956,0.35-0.50
+pairwise,1.8,none,0.9995,no signal at some mass,,,0,1.131548,0.25-0.35
+pairwise,1.8,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.3,0.98,approximate likelihood,,0.05392968,18,11.43123,0.35-0.50
+pairwise,1.8,0.3,0.99,approximate likelihood,,0.05570071,7,11.34396,0.35-0.50
+pairwise,1.8,0.3,0.995,Combine,0.06290252,0.06290833,2,5.714856,0.35-0.50
+pairwise,1.8,0.3,0.998,approximate likelihood,,0.08114782,1,4.203667,0.35-0.50
+pairwise,1.8,0.3,0.999,approximate likelihood,,0.0740631,1,5.003956,0.35-0.50
+pairwise,1.8,0.3,0.9995,no signal at some mass,,,0,1.131548,0.25-0.35
+pairwise,1.8,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.5,0.98,approximate likelihood,,0.05352996,18,11.11314,0.35-0.50
+pairwise,1.8,0.5,0.99,approximate likelihood,,0.05556591,7,11.34396,0.35-0.50
+pairwise,1.8,0.5,0.995,Combine,0.06177732,0.06175818,2,5.714856,0.35-0.50
+pairwise,1.8,0.5,0.998,approximate likelihood,,0.08187148,1,4.203667,0.35-0.50
+pairwise,1.8,0.5,0.999,approximate likelihood,,0.07544042,1,5.003956,0.35-0.50
+pairwise,1.8,0.5,0.9995,no signal at some mass,,,0,1.131548,0.25-0.35
+pairwise,1.8,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.6,0.98,approximate likelihood,,0.05286572,18,10.67703,0.35-0.50
+pairwise,1.8,0.6,0.99,approximate likelihood,,0.05322089,7,10.12374,0.35-0.50
+pairwise,1.8,0.6,0.995,approximate likelihood,,0.05766391,2,4.699746,0.35-0.50
+pairwise,1.8,0.6,0.998,approximate likelihood,,0.06721309,1,4.041343,0.35-0.50
+pairwise,1.8,0.6,0.999,approximate likelihood,,0.07488848,1,4.053074,0.35-0.50
+pairwise,1.8,0.6,0.9995,no signal at some mass,,,0,1,0.35-0.50
+pairwise,1.8,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.7,0.98,approximate likelihood,,0.05250074,16,18.57335,0.35-0.50
+pairwise,1.8,0.7,0.99,Combine,0.05030728,0.05031059,6,8.67481,0.35-0.50
+pairwise,1.8,0.7,0.995,Combine,0.05638984,0.05639663,2,3.826876,0.35-0.50
+pairwise,1.8,0.7,0.998,no signal at some mass,,,0,2.439916,0.35-0.50
+pairwise,1.8,0.7,0.999,no signal at some mass,,,0,3.041697,0.35-0.50
+pairwise,1.8,0.7,0.9995,no signal at some mass,,,0,1,0.35-0.50
+pairwise,1.8,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.8,0.98,approximate likelihood,,0.04928526,9,11.48021,0.35-0.50
+pairwise,1.8,0.8,0.99,approximate likelihood,,0.05161713,2,5.138805,0.35-0.50
+pairwise,1.8,0.8,0.995,approximate likelihood,,0.06566268,2,3.033265,0.35-0.50
+pairwise,1.8,0.8,0.998,no signal at some mass,,,0,2.097182,0.35-0.50
+pairwise,1.8,0.8,0.999,no signal at some mass,,,0,2.705456,0.25-0.35
+pairwise,1.8,0.8,0.9995,no signal at some mass,,,0,1,0.35-0.50
+pairwise,1.8,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,1.8,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,none,0.98,approximate likelihood,,0.06179655,24,116.8066,0.35-0.50
+pairwise,2,none,0.99,approximate likelihood,,0.0579643,11,51.58532,0.35-0.50
+pairwise,2,none,0.995,approximate likelihood,,0.06125729,4,24.26381,0.35-0.50
+pairwise,2,none,0.998,approximate likelihood,,0.0472371,2,9.800253,0.35-0.50
+pairwise,2,none,0.999,approximate likelihood,,0.043445,1,2.122494,0.35-0.50
+pairwise,2,none,0.9995,no signal at some mass,,,0,1.138759,0.25-0.35
+pairwise,2,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.3,0.9,Combine,0.08035741,0.08030823,84,302.5994,0.35-0.50
+pairwise,2,0.3,0.98,approximate likelihood,,0.0617725,24,116.5501,0.35-0.50
+pairwise,2,0.3,0.99,Combine,0.05796911,0.05793135,11,51.58466,0.35-0.50
+pairwise,2,0.3,0.995,approximate likelihood,,0.06123854,4,24.26381,0.35-0.50
+pairwise,2,0.3,0.998,approximate likelihood,,0.0472371,2,9.800253,0.35-0.50
+pairwise,2,0.3,0.999,approximate likelihood,,0.043445,1,2.122494,0.35-0.50
+pairwise,2,0.3,0.9995,no signal at some mass,,,0,1.138759,0.25-0.35
+pairwise,2,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.5,0.98,approximate likelihood,,0.06192425,24,110.311,0.35-0.50
+pairwise,2,0.5,0.99,approximate likelihood,,0.0576334,11,49.28743,0.35-0.50
+pairwise,2,0.5,0.995,approximate likelihood,,0.05951461,4,23.16179,0.35-0.50
+pairwise,2,0.5,0.998,approximate likelihood,,0.04781954,2,9.349312,0.35-0.50
+pairwise,2,0.5,0.999,approximate likelihood,,0.04564645,1,2.122494,0.35-0.50
+pairwise,2,0.5,0.9995,no signal at some mass,,,0,1.138759,0.25-0.35
+pairwise,2,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.6,0.98,approximate likelihood,,0.06202833,22,102.0027,0.35-0.50
+pairwise,2,0.6,0.99,Combine,0.05661535,0.05663218,10,45.26805,0.35-0.50
+pairwise,2,0.6,0.995,Combine,0.05632405,0.05631037,4,20.35799,0.35-0.50
+pairwise,2,0.6,0.998,approximate likelihood,,0.04558121,2,8.779112,0.35-0.50
+pairwise,2,0.6,0.999,approximate likelihood,,0.04810397,1,2.105088,0.35-0.50
+pairwise,2,0.6,0.9995,no signal at some mass,,,0,1.138759,0.25-0.35
+pairwise,2,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.7,0.95,Combine,0.07324369,0.07324522,30,180.3214,0.35-0.50
+pairwise,2,0.7,0.98,Combine,0.06168362,0.06167586,18,75.21421,0.35-0.50
+pairwise,2,0.7,0.99,Combine,0.05312901,0.05311485,7,30.92165,0.35-0.50
+pairwise,2,0.7,0.995,Combine,0.04969386,0.04967456,3,12.75601,0.35-0.50
+pairwise,2,0.7,0.998,Combine,0.04665655,0.04667849,1,7.335875,0.35-0.50
+pairwise,2,0.7,0.999,no signal at some mass,,,0,2.077654,0.35-0.50
+pairwise,2,0.7,0.9995,no signal at some mass,,,0,1.10064,0.25-0.35
+pairwise,2,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.8,0.98,approximate likelihood,,0.05432692,10,58.41484,0.35-0.50
+pairwise,2,0.8,0.99,Combine,0.0536888,0.05368118,2,35.68424,0.35-0.50
+pairwise,2,0.8,0.995,Combine,0.04930218,0.04928957,2,13.49084,0.35-0.50
+pairwise,2,0.8,0.998,no signal at some mass,,,0,7.365076,0.15-0.25
+pairwise,2,0.8,0.999,no signal at some mass,,,0,2.755585,0.25-0.35
+pairwise,2,0.8,0.9995,no signal at some mass,,,0,1,0.35-0.50
+pairwise,2,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,none,0.98,approximate likelihood,,0.06685951,36,359.4466,0.35-0.50
+pairwise,2.2,none,0.99,approximate likelihood,,0.06022735,16,130.2866,0.35-0.50
+pairwise,2.2,none,0.995,approximate likelihood,,0.0577323,7,82.21028,0.35-0.50
+pairwise,2.2,none,0.998,approximate likelihood,,0.04942751,3,16.47265,0.15-0.25
+pairwise,2.2,none,0.999,approximate likelihood,,0.02976741,2,8.143423,0.35-0.50
+pairwise,2.2,none,0.9995,no signal at some mass,,,0,2.440476,0.25-0.35
+pairwise,2.2,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.3,0.98,approximate likelihood,,0.0667263,36,358.0161,0.35-0.50
+pairwise,2.2,0.3,0.99,approximate likelihood,,0.0602047,16,129.854,0.35-0.50
+pairwise,2.2,0.3,0.995,Combine,0.05769521,0.05770705,7,82.21028,0.35-0.50
+pairwise,2.2,0.3,0.998,approximate likelihood,,0.04944156,3,16.47265,0.15-0.25
+pairwise,2.2,0.3,0.999,approximate likelihood,,0.02976741,2,8.143423,0.35-0.50
+pairwise,2.2,0.3,0.9995,no signal at some mass,,,0,2.440476,0.25-0.35
+pairwise,2.2,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.5,0.98,approximate likelihood,,0.06668487,35,324.7595,0.35-0.50
+pairwise,2.2,0.5,0.99,approximate likelihood,,0.06024711,16,118.2185,0.35-0.50
+pairwise,2.2,0.5,0.995,approximate likelihood,,0.05755456,7,76.10772,0.35-0.50
+pairwise,2.2,0.5,0.998,approximate likelihood,,0.04858202,3,15.6706,0.15-0.25
+pairwise,2.2,0.5,0.999,approximate likelihood,,0.03159116,2,7.551421,0.35-0.50
+pairwise,2.2,0.5,0.9995,no signal at some mass,,,0,2.440476,0.25-0.35
+pairwise,2.2,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.6,0.98,approximate likelihood,,0.06753132,31,262.6771,0.15-0.25
+pairwise,2.2,0.6,0.99,approximate likelihood,,0.05950836,15,98.68883,0.35-0.50
+pairwise,2.2,0.6,0.995,approximate likelihood,,0.05690081,7,63.71831,0.35-0.50
+pairwise,2.2,0.6,0.998,approximate likelihood,,0.04493436,3,17.97113,0.35-0.50
+pairwise,2.2,0.6,0.999,approximate likelihood,,0.03457376,2,6.142635,0.35-0.50
+pairwise,2.2,0.6,0.9995,no signal at some mass,,,0,1.461344,0.25-0.35
+pairwise,2.2,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.7,0.98,approximate likelihood,,0.06880764,26,132.6839,0.15-0.25
+pairwise,2.2,0.7,0.99,approximate likelihood,,0.06005428,12,64.47843,0.35-0.50
+pairwise,2.2,0.7,0.995,approximate likelihood,,0.05530334,6,41.92019,0.35-0.50
+pairwise,2.2,0.7,0.998,approximate likelihood,,0.04043603,2,8.459534,0.35-0.50
+pairwise,2.2,0.7,0.999,no signal at some mass,,,0,3.592574,0.35-0.50
+pairwise,2.2,0.7,0.9995,no signal at some mass,,,0,1.214898,0.25-0.35
+pairwise,2.2,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.8,0.98,approximate likelihood,,0.06543563,14,49.83855,0.15-0.25
+pairwise,2.2,0.8,0.99,approximate likelihood,,0.06202183,4,20.35381,0.35-0.50
+pairwise,2.2,0.8,0.995,approximate likelihood,,0.05961569,3,25.52524,0.35-0.50
+pairwise,2.2,0.8,0.998,approximate likelihood,,0.05708002,1,7.445894,0.15-0.25
+pairwise,2.2,0.8,0.999,no signal at some mass,,,0,3.736364,0.25-0.35
+pairwise,2.2,0.8,0.9995,no signal at some mass,,,0,1.463325,0.15-0.25
+pairwise,2.2,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.2,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,none,0.98,approximate likelihood,,0.0819288,88,187.0986,0.15-0.25
+pairwise,2.5,none,0.99,approximate likelihood,,0.06713612,50,202.426,0.15-0.25
+pairwise,2.5,none,0.995,Combine,0.05561815,0.05564811,29,69.44099,0.15-0.25
+pairwise,2.5,none,0.998,approximate likelihood,,0.04621776,14,19.18308,0.15-0.25
+pairwise,2.5,none,0.999,Combine,0.03296648,0.03294939,6,8.639342,0.15-0.25
+pairwise,2.5,none,0.9995,no signal at some mass,,,0,4.713046,0.25-0.35
+pairwise,2.5,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.3,0.98,approximate likelihood,,0.08179275,88,186.5185,0.15-0.25
+pairwise,2.5,0.3,0.99,Combine,0.06696582,0.06695842,50,202.2615,0.15-0.25
+pairwise,2.5,0.3,0.995,Combine,0.05536893,0.05536699,29,69.44099,0.15-0.25
+pairwise,2.5,0.3,0.998,Combine,0.04589603,0.04589567,14,19.18308,0.15-0.25
+pairwise,2.5,0.3,0.999,approximate likelihood,,0.03297015,6,8.639342,0.15-0.25
+pairwise,2.5,0.3,0.9995,no signal at some mass,,,0,4.713046,0.25-0.35
+pairwise,2.5,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.5,0.98,approximate likelihood,,0.0807739,80,158.7854,0.15-0.25
+pairwise,2.5,0.5,0.99,approximate likelihood,,0.06738734,46,214.928,0.15-0.25
+pairwise,2.5,0.5,0.995,Combine,0.05549005,0.05544502,28,103.5267,0.15-0.25
+pairwise,2.5,0.5,0.998,approximate likelihood,,0.04552782,14,18.25202,0.15-0.25
+pairwise,2.5,0.5,0.999,approximate likelihood,,0.03134426,6,8.226035,0.15-0.25
+pairwise,2.5,0.5,0.9995,no signal at some mass,,,0,4.302988,0.25-0.35
+pairwise,2.5,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.6,0.98,approximate likelihood,,0.08126573,66,102.2048,0.15-0.25
+pairwise,2.5,0.6,0.99,approximate likelihood,,0.06586632,39,235.9968,0.15-0.25
+pairwise,2.5,0.6,0.995,approximate likelihood,,0.05594045,24,95.91587,0.15-0.25
+pairwise,2.5,0.6,0.998,approximate likelihood,,0.04544486,11,28.87439,0.15-0.25
+pairwise,2.5,0.6,0.999,approximate likelihood,,0.03169662,5,6.349737,0.15-0.25
+pairwise,2.5,0.6,0.9995,no signal at some mass,,,0,3.008526,0.25-0.35
+pairwise,2.5,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.7,0.95,Combine,0.09601973,0.09598155,86,253.6299,0.25-0.35
+pairwise,2.5,0.7,0.98,Combine,0.07892897,0.07893243,50,59.85777,0.15-0.25
+pairwise,2.5,0.7,0.99,Combine,0.06383905,0.06379885,26,143.4313,0.15-0.25
+pairwise,2.5,0.7,0.995,Combine,0.05583435,0.05585171,16,48.2313,0.15-0.25
+pairwise,2.5,0.7,0.998,approximate likelihood,,0.04222714,7,21.51758,0.15-0.25
+pairwise,2.5,0.7,0.999,approximate likelihood,,0.03349952,3,5.568293,0.15-0.25
+pairwise,2.5,0.7,0.9995,no signal at some mass,,,0,2.096358,0.15-0.25
+pairwise,2.5,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.8,0.98,approximate likelihood,,0.06954007,26,53.88832,0.15-0.25
+pairwise,2.5,0.8,0.99,approximate likelihood,,0.06610151,9,80.10564,0.15-0.25
+pairwise,2.5,0.8,0.995,approximate likelihood,,0.05757823,6,29.26486,0.15-0.25
+pairwise,2.5,0.8,0.998,approximate likelihood,,0.04629261,2,7.746457,0.15-0.25
+pairwise,2.5,0.8,0.999,approximate likelihood,,0.04566881,2,4.178811,0.15-0.25
+pairwise,2.5,0.8,0.9995,no signal at some mass,,,0,1.463325,0.15-0.25
+pairwise,2.5,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,2.5,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,none,0.98,approximate likelihood,,0.08519563,478,171.2975,0.15-0.25
+pairwise,3,none,0.99,approximate likelihood,,0.06955163,299,214.3011,0.15-0.25
+pairwise,3,none,0.995,approximate likelihood,,0.05944385,184,62.62637,0.15-0.25
+pairwise,3,none,0.998,Combine,0.04298544,0.04298553,79,24.11998,0.15-0.25
+pairwise,3,none,0.999,Combine,0.02982389,0.02981458,38,11.24546,0.15-0.25
+pairwise,3,none,0.9995,Combine,0.02203778,0.02204182,8,5.01288,0.15-0.25
+pairwise,3,none,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.3,0.98,approximate likelihood,,0.08532727,471,170.7948,0.15-0.25
+pairwise,3,0.3,0.99,approximate likelihood,,0.06959697,295,214.1723,0.15-0.25
+pairwise,3,0.3,0.995,Combine,0.05938623,0.05937889,182,62.62637,0.15-0.25
+pairwise,3,0.3,0.998,Combine,0.04284456,0.04284177,78,24.11998,0.15-0.25
+pairwise,3,0.3,0.999,Combine,0.02991509,0.02992876,37,11.24546,0.15-0.25
+pairwise,3,0.3,0.9995,Combine,0.02214426,0.02213418,8,5.01288,0.15-0.25
+pairwise,3,0.3,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.5,0.98,approximate likelihood,,0.08535787,412,155.5293,0.15-0.25
+pairwise,3,0.5,0.99,approximate likelihood,,0.06972157,261,220.6465,0.15-0.25
+pairwise,3,0.5,0.995,Combine,0.05840551,0.05838717,165,76.64233,0.15-0.25
+pairwise,3,0.5,0.998,approximate likelihood,,0.04379028,67,23.14454,0.15-0.25
+pairwise,3,0.5,0.999,Combine,0.03103114,0.03103543,32,10.80267,0.15-0.25
+pairwise,3,0.5,0.9995,Combine,0.02028855,0.02028903,7,5.006075,0.25-0.35
+pairwise,3,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.6,0.98,approximate likelihood,,0.08471521,325,133.8424,0.15-0.25
+pairwise,3,0.6,0.99,approximate likelihood,,0.06900926,198,264.6859,0.15-0.25
+pairwise,3,0.6,0.995,approximate likelihood,,0.06002959,121,109.2043,0.15-0.25
+pairwise,3,0.6,0.998,Combine,0.04382307,0.04382439,45,30.22432,0.15-0.25
+pairwise,3,0.6,0.999,Combine,0.03065463,0.03062981,21,7.256229,0.15-0.25
+pairwise,3,0.6,0.9995,approximate likelihood,,0.02328039,3,3.482917,0.25-0.35
+pairwise,3,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.7,0.98,approximate likelihood,,0.08187327,221,73.81723,0.15-0.25
+pairwise,3,0.7,0.99,approximate likelihood,,0.0658934,127,158.8768,0.15-0.25
+pairwise,3,0.7,0.995,Combine,0.05742698,0.05742105,79,57.30899,0.15-0.25
+pairwise,3,0.7,0.998,approximate likelihood,,0.04440415,30,16.87421,0.15-0.25
+pairwise,3,0.7,0.999,approximate likelihood,,0.0328056,13,7.163463,0.15-0.25
+pairwise,3,0.7,0.9995,Combine,0.0223462,0.02234515,2,2.096358,0.15-0.25
+pairwise,3,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.8,0.98,approximate likelihood,,0.07233822,100,58.35846,0.15-0.25
+pairwise,3,0.8,0.99,approximate likelihood,,0.06871471,50,82.98718,0.15-0.25
+pairwise,3,0.8,0.995,approximate likelihood,,0.0610834,30,31.20334,0.15-0.25
+pairwise,3,0.8,0.998,approximate likelihood,,0.04396434,8,7.746457,0.15-0.25
+pairwise,3,0.8,0.999,approximate likelihood,,0.03233185,3,4.178811,0.15-0.25
+pairwise,3,0.8,0.9995,no signal at some mass,,,0,1.463325,0.15-0.25
+pairwise,3,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,none,0.98,approximate likelihood,,0.0960563,1189,168.7761,0.15-0.25
+pairwise,3.5,none,0.99,approximate likelihood,,0.07797342,789,228.6754,0.15-0.25
+pairwise,3.5,none,0.995,approximate likelihood,,0.06075462,501,65.23971,0.15-0.25
+pairwise,3.5,none,0.998,Combine,0.04205126,0.04205022,220,25.87012,0.15-0.25
+pairwise,3.5,none,0.999,Combine,0.03118349,0.03118128,102,5.461247,0.15-0.25
+pairwise,3.5,none,0.9995,Combine,0.02200416,0.02200349,35,5.442174,0.15-0.25
+pairwise,3.5,none,0.9998,empty QCD category,,,2,0,0.15-0.25
+pairwise,3.5,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.3,0.98,approximate likelihood,,0.09622955,1175,168.3436,0.15-0.25
+pairwise,3.5,0.3,0.99,approximate likelihood,,0.07802186,780,228.5499,0.15-0.25
+pairwise,3.5,0.3,0.995,Combine,0.05968001,0.05970205,495,65.23971,0.15-0.25
+pairwise,3.5,0.3,0.998,Combine,0.04201889,0.04202816,216,25.87012,0.15-0.25
+pairwise,3.5,0.3,0.999,Combine,0.03109538,0.03109045,99,5.461247,0.15-0.25
+pairwise,3.5,0.3,0.9995,Combine,0.02206998,0.02206874,34,5.442174,0.15-0.25
+pairwise,3.5,0.3,0.9998,empty QCD category,,,1,0,0.15-0.25
+pairwise,3.5,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.5,0.98,approximate likelihood,,0.09514857,1005,146.26,0.15-0.25
+pairwise,3.5,0.5,0.99,approximate likelihood,,0.07846124,668,240.3122,0.15-0.25
+pairwise,3.5,0.5,0.995,Combine,0.058885,0.05887953,428,84.25195,0.15-0.25
+pairwise,3.5,0.5,0.998,Combine,0.04218676,0.04219354,183,24.99247,0.15-0.25
+pairwise,3.5,0.5,0.999,Combine,0.03161412,0.03161687,85,5.325342,0.15-0.25
+pairwise,3.5,0.5,0.9995,Combine,0.02050129,0.02050293,27,5.442174,0.15-0.25
+pairwise,3.5,0.5,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.6,0.98,approximate likelihood,,0.09263963,780,107.1863,0.15-0.25
+pairwise,3.5,0.6,0.99,approximate likelihood,,0.0768064,500,276.8614,0.15-0.25
+pairwise,3.5,0.6,0.995,approximate likelihood,,0.0594787,310,116.5345,0.15-0.25
+pairwise,3.5,0.6,0.998,Combine,0.04214841,0.0421432,125,31.5522,0.15-0.25
+pairwise,3.5,0.6,0.999,Combine,0.030781,0.03079462,61,7.55993,0.15-0.25
+pairwise,3.5,0.6,0.9995,Combine,0.02121561,0.02121063,19,4.02343,0.15-0.25
+pairwise,3.5,0.6,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.7,0.98,approximate likelihood,,0.08774478,503,76.97842,0.15-0.25
+pairwise,3.5,0.7,0.99,approximate likelihood,,0.07019674,313,164.6796,0.15-0.25
+pairwise,3.5,0.7,0.995,approximate likelihood,,0.05892255,195,59.0356,0.15-0.25
+pairwise,3.5,0.7,0.998,approximate likelihood,,0.04258174,73,17.86237,0.15-0.25
+pairwise,3.5,0.7,0.999,Combine,0.03309318,0.03306922,32,7.163463,0.15-0.25
+pairwise,3.5,0.7,0.9995,Combine,0.01655936,0.01656317,10,2.096358,0.15-0.25
+pairwise,3.5,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.8,0.98,approximate likelihood,,0.07732546,248,60.64543,0.15-0.25
+pairwise,3.5,0.8,0.99,approximate likelihood,,0.06737968,147,84.12359,0.15-0.25
+pairwise,3.5,0.8,0.995,approximate likelihood,,0.06365253,92,31.20334,0.15-0.25
+pairwise,3.5,0.8,0.998,approximate likelihood,,0.04817219,29,7.746457,0.15-0.25
+pairwise,3.5,0.8,0.999,approximate likelihood,,0.03335187,11,4.178811,0.15-0.25
+pairwise,3.5,0.8,0.9995,Combine,0.02498603,0.02499034,4,1.463325,0.15-0.25
+pairwise,3.5,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,3.5,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,none,0.98,approximate likelihood,,0.1145253,1417,170.2202,0.15-0.25
+pairwise,none,none,0.99,approximate likelihood,,0.08994474,935,229.0279,0.15-0.25
+pairwise,none,none,0.995,approximate likelihood,,0.06901016,586,65.34151,0.15-0.25
+pairwise,none,none,0.998,Combine,0.04522665,0.0452054,250,25.87012,0.15-0.25
+pairwise,none,none,0.999,Combine,0.03123545,0.03124844,114,5.461247,0.15-0.25
+pairwise,none,none,0.9995,Combine,0.0224109,0.02240308,41,5.442174,0.15-0.25
+pairwise,none,none,0.9998,empty QCD category,,,4,0,0.15-0.25
+pairwise,none,none,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,none,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,none,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.3,0.98,approximate likelihood,,0.1143716,1399,169.786,0.15-0.25
+pairwise,none,0.3,0.99,approximate likelihood,,0.08946297,923,228.9023,0.15-0.25
+pairwise,none,0.3,0.995,approximate likelihood,,0.06741653,578,65.34151,0.15-0.25
+pairwise,none,0.3,0.998,Combine,0.045241,0.04524535,245,25.87012,0.15-0.25
+pairwise,none,0.3,0.999,Combine,0.03123705,0.03124011,110,5.461247,0.15-0.25
+pairwise,none,0.3,0.9995,Combine,0.02232128,0.02233078,40,5.442174,0.15-0.25
+pairwise,none,0.3,0.9998,empty QCD category,,,3,0,0.15-0.25
+pairwise,none,0.3,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.3,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.3,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.5,0.98,approximate likelihood,,0.112489,1172,147.6846,0.15-0.25
+pairwise,none,0.5,0.99,approximate likelihood,,0.08622046,773,240.6254,0.15-0.25
+pairwise,none,0.5,0.995,Combine,0.06432318,0.0643059,485,84.42865,0.15-0.25
+pairwise,none,0.5,0.998,approximate likelihood,,0.04437542,203,24.99247,0.15-0.25
+pairwise,none,0.5,0.999,approximate likelihood,,0.03345721,91,5.325342,0.15-0.25
+pairwise,none,0.5,0.9995,Combine,0.02121793,0.02121508,30,5.442174,0.15-0.25
+pairwise,none,0.5,0.9998,empty QCD category,,,2,0,0.15-0.25
+pairwise,none,0.5,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.5,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.5,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.6,0.98,approximate likelihood,,0.1078581,886,107.7175,0.15-0.25
+pairwise,none,0.6,0.99,approximate likelihood,,0.08412631,564,277.3967,0.15-0.25
+pairwise,none,0.6,0.995,Combine,0.06423724,0.0642213,342,110.9748,0.25-0.35
+pairwise,none,0.6,0.998,Combine,0.04394122,0.04392493,135,31.5522,0.15-0.25
+pairwise,none,0.6,0.999,Combine,0.03244795,0.032429,63,7.55993,0.15-0.25
+pairwise,none,0.6,0.9995,approximate likelihood,,0.02269747,20,4.02343,0.15-0.25
+pairwise,none,0.6,0.9998,empty QCD category,,,1,0,0.15-0.25
+pairwise,none,0.6,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.6,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.6,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.7,0.95,Combine,0.1304291,0.1304451,840,252.8748,0.15-0.25
+pairwise,none,0.7,0.98,Combine,0.09951735,0.09950538,555,76.97842,0.15-0.25
+pairwise,none,0.7,0.99,Combine,0.07703703,0.07703112,342,164.6796,0.15-0.25
+pairwise,none,0.7,0.995,Combine,0.06234677,0.06231902,209,59.0356,0.15-0.25
+pairwise,none,0.7,0.998,approximate likelihood,,0.04637773,77,17.86237,0.15-0.25
+pairwise,none,0.7,0.999,approximate likelihood,,0.03331688,32,7.163463,0.15-0.25
+pairwise,none,0.7,0.9995,Combine,0.01718812,0.01718832,10,2.096358,0.15-0.25
+pairwise,none,0.7,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.7,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.7,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.7,0.99998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.8,0.98,approximate likelihood,,0.08353784,265,60.64543,0.15-0.25
+pairwise,none,0.8,0.99,approximate likelihood,,0.07198223,157,84.12359,0.15-0.25
+pairwise,none,0.8,0.995,approximate likelihood,,0.06720545,97,31.20334,0.15-0.25
+pairwise,none,0.8,0.998,approximate likelihood,,0.0512666,29,7.746457,0.15-0.25
+pairwise,none,0.8,0.999,approximate likelihood,,0.03472485,11,4.178811,0.15-0.25
+pairwise,none,0.8,0.9995,approximate likelihood,,0.02544572,4,1.463325,0.15-0.25
+pairwise,none,0.8,0.9998,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.8,0.9999,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.8,0.99995,empty QCD category,,,0,0,0.15-0.25
+pairwise,none,0.8,0.99998,empty QCD category,,,0,0,0.15-0.25

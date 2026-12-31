@@ -1,0 +1,5 @@
+branch,architecture,cartesian_product,not_evaluated,evaluated_at_event_level,empty_QCD_category,valid_templates,zero_signal_at_some_mass,approximate_likelihood,combine_nominal,combine_frozen,fail_signal_Neff_25,pass_signal_fail_QCD_Neff_25,fail_QCD_Neff_25_total,pass_both,pass_both_with_combine
+assignment_only,original,48,7,41,3,38,0,38,26,26,4,7,9,27,16
+assignment_only,pairwise,48,7,41,3,38,0,38,26,26,0,11,11,27,16
+classification,original,576,91,485,26,459,9,450,111,111,166,68,210,225,80
+classification,pairwise,576,91,485,213,272,34,238,77,77,159,29,159,84,27

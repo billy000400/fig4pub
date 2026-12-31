@@ -1,0 +1,41 @@
+criterion,branch,architecture,optimum,J_pb,axis,direction,neighbour,status,J_neighbour_pb,J_ratio,min_signal_Neff,min_QCD_Neff,QCD_yield,eligible_signal,eligible_both
+signal-only,assignment_only,original,1.4/0.7,0.09588587,dR,-1,1.2/0.7,empty QCD category,,,25,0,7181.001,False,False
+signal-only,assignment_only,original,1.4/0.7,0.09588587,dR,1,1.6/0.7,Combine,0.09931571,1.03577,39,5.337555,35606.37,True,False
+signal-only,assignment_only,original,1.4/0.7,0.09588587,DP,-1,1.4/0.6,Combine,0.1002643,1.045663,53,9.002512,32714.91,True,False
+signal-only,assignment_only,original,1.4/0.7,0.09588587,DP,1,1.4/0.8,empty QCD category,,,13,0,7028.03,False,False
+signal-only,assignment_only,pairwise,1.6/0.7,0.07371928,dR,-1,1.4/0.7,Combine,0.08353159,1.133104,42,3.766398,5895.974,True,False
+signal-only,assignment_only,pairwise,1.6/0.7,0.07371928,dR,1,1.8/0.7,Combine,0.0855436,1.160397,55,21.36268,34283.95,True,False
+signal-only,assignment_only,pairwise,1.6/0.7,0.07371928,DP,-1,1.6/0.6,Combine,0.07699206,1.044395,76,3.827528,25484.68,True,False
+signal-only,assignment_only,pairwise,1.6/0.7,0.07371928,DP,1,1.6/0.8,Combine,0.07500619,1.017457,25,1.081935,6802.02,True,False
+signal-only,classification,original,3/0.3/0.99995,0.02453275,dR,-1,2.5/0.3/0.99995,Combine,0.02374196,0.9677658,13,19.34585,473.0337,False,False
+signal-only,classification,original,3/0.3/0.99995,0.02453275,dR,1,3.5/0.3/0.99995,Combine,0.02719802,1.108641,165,19.84923,5541.673,True,False
+signal-only,classification,original,3/0.3/0.99995,0.02453275,DP,-1,3/none/0.99995,Combine,0.02454103,1.000337,65,19.83139,2603.117,True,False
+signal-only,classification,original,3/0.3/0.99995,0.02453275,DP,1,3/0.5/0.99995,Combine,0.02552284,1.040358,50,17.29339,2053.974,True,False
+signal-only,classification,original,3/0.3/0.99995,0.02453275,PS,-1,3/0.3/0.9999,Combine,0.02671337,1.088886,118,39.43399,5005.197,True,True
+signal-only,classification,original,3/0.3/0.99995,0.02453275,PS,1,3/0.3/0.99998,Combine,0.02584869,1.05364,39,13.92066,924.1373,True,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,dR,-1,3/0.5/0.9995,Combine,0.02028855,0.9896229,7,5.006075,197.4611,False,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,dR,1,none/0.5/0.9995,Combine,0.02121793,1.034956,30,5.442174,575.0478,True,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,DP,-1,3.5/0.3/0.9995,Combine,0.02206998,1.076516,34,5.442174,658.9043,True,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,DP,1,3.5/0.6/0.9995,Combine,0.02121561,1.034842,19,4.02343,350.6048,False,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,PS,-1,3.5/0.5/0.999,Combine,0.03161412,1.542055,85,5.325342,2920.904,True,False
+signal-only,classification,pairwise,3.5/0.5/0.9995,0.02050129,PS,1,3.5/0.5/0.9998,empty QCD category,,,0,0,52.04453,False,False
+signal+QCD,assignment_only,original,1.4/0.5,0.1058399,dR,-1,1.2/0.5,Combine,0.1153188,1.089559,43,9.640485,17731.08,True,False
+signal+QCD,assignment_only,original,1.4/0.5,0.1058399,dR,1,1.6/0.5,Combine,0.106405,1.00534,96,40.12674,108370.8,True,True
+signal+QCD,assignment_only,original,1.4/0.5,0.1058399,DP,-1,1.4/0.3,Combine,0.1224702,1.157127,93,55.74017,84264.03,True,True
+signal+QCD,assignment_only,original,1.4/0.5,0.1058399,DP,1,1.4/0.6,Combine,0.1002643,0.9473208,53,9.002512,32714.91,True,False
+signal+QCD,assignment_only,pairwise,1.8/0.8,0.08182656,dR,-1,1.6/0.8,Combine,0.07500619,0.9166485,25,1.081935,6802.02,True,False
+signal+QCD,assignment_only,pairwise,1.8/0.8,0.08182656,dR,1,2/0.8,Combine,0.09224513,1.127325,30,267.969,33703.99,True,True
+signal+QCD,assignment_only,pairwise,1.8/0.8,0.08182656,DP,-1,1.8/0.7,Combine,0.0855436,1.045426,55,21.36268,34283.95,True,False
+signal+QCD,assignment_only,pairwise,1.8/0.8,0.08182656,DP,1,,edge of the tested axis,,,,,,,
+signal+QCD,classification,original,3/none/0.9999,0.02667552,dR,-1,2.5/none/0.9999,Combine,0.02846086,1.066928,23,35.66982,943.8794,False,False
+signal+QCD,classification,original,3/none/0.9999,0.02667552,dR,1,3.5/none/0.9999,Combine,0.02871069,1.076294,271,39.86963,11854.98,True,True
+signal+QCD,classification,original,3/none/0.9999,0.02667552,DP,-1,,edge of the tested axis,,,,,,,
+signal+QCD,classification,original,3/none/0.9999,0.02667552,DP,1,3/0.3/0.9999,Combine,0.02671337,1.001419,118,39.43399,5005.197,True,True
+signal+QCD,classification,original,3/none/0.9999,0.02667552,PS,-1,3/none/0.9998,Combine,0.02811332,1.0539,178,58.71403,10811.34,True,True
+signal+QCD,classification,original,3/none/0.9999,0.02667552,PS,1,3/none/0.99995,Combine,0.02454103,0.9199829,65,19.83139,2603.117,True,False
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,dR,-1,3/0.3/0.998,Combine,0.04284456,1.01965,78,24.11998,5451.617,True,False
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,dR,1,none/0.3/0.998,Combine,0.045241,1.076682,245,25.87012,15501.27,True,True
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,DP,-1,3.5/none/0.998,Combine,0.04205126,1.00077,220,25.87012,13633.29,True,True
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,DP,1,3.5/0.5/0.998,Combine,0.04218676,1.003995,183,24.99247,11419.8,True,False
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,PS,-1,3.5/0.3/0.995,Combine,0.05968001,1.420314,495,65.23971,55816.34,True,True
+signal+QCD,classification,pairwise,3.5/0.3/0.998,0.04201889,PS,1,3.5/0.3/0.999,Combine,0.03109538,0.7400332,99,5.461247,3441.045,True,False

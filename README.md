@@ -959,3 +959,9 @@ point is included in every geometric mean quoted here.
 [`octet_final_optimization/`](octet_final_optimization/OCTET_FINAL_OPTIMIZATION.md) — extended working-point scan and MC statistical validation for
 both attention architectures. Its working points are reference configurations, **not final
 publication choices**. No existing figure or result in this repository was replaced.
+
+## Octet optimization diagnostics, 2026-12-30
+
+[`octet_optimization_diagnostics/`](octet_optimization_diagnostics/OCTET_OPTIMIZATION_DIAGNOSTICS.md) — why the architecture ranking with event classification
+depends on the QCD statistics requirement: score distributions, scan coverage, bin-level
+templates, the Combine statistical model, and signal mispairing. It selects no final working point.
