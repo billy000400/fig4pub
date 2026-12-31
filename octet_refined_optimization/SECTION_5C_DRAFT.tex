@@ -1,0 +1,30 @@
+% Draft for Section 5.C and an appendix paragraph. Separate from the manuscript.
+% Numbers: octet_refined_optimization/refined_nominal_working_points.csv, limit_ratios_by_mass.csv, robustness_summary.csv
+
+\subsection{Expected sensitivity}
+
+We quantify the search sensitivity by the median expected 95\% confidence level upper limit on the signal cross section, computed with the asymptotic $\mathrm{CL}_s$ method for an integrated luminosity of $355~\mathrm{fb}^{-1}$ at $\sqrt{s}=13.6~\mathrm{TeV}$. Each strategy uses a single working point for all resonance masses. The working point minimizes
+\begin{equation}
+  J=\exp\!\left[\frac{1}{11}\sum_{m}\ln\sigma_{95}^{\mathrm{exp}}(m)\right],
+\end{equation}
+the geometric mean of the expected limits at the eleven masses between 500 and 1500~GeV. We require at least 25 effective simulated signal events at every mass, summed over the fitted $\alpha$ categories. The original and pairwise-attention networks are optimized separately, with and without the event classifier, over the same set of candidate selections. The reference selection based on geometric pairing is not used in the optimization.
+
+The finite size of the simulated samples enters the likelihood through a statistical uncertainty in every bin, for both signal and background. These uncertainties are kept in all nominal results.
+
+With jet assignment alone, the pairwise-attention network improves the average limit by a factor of 1.87 with respect to the reference selection, and the original network by a factor of 1.44. If the simulation uncertainties are neglected, the factors are 1.56 and 1.11. The original network is less sensitive than the reference selection at 500 and 600~GeV.
+
+The average limit of the pairwise-attention network is a factor of 1.30 better than that of the original network. The difference is largest at 500 and 600~GeV; averaged over 700--1500~GeV it is a factor of 1.10. At 500~GeV the comparison is limited by the number of simulated signal events, and we do not interpret its size at that mass.
+
+Adding the event classifier improves the average limit of the original network by a further factor of 3.9. The improvement is at least a factor of 2.4 in all the tests described in Appendix~\ref{app:octet-robustness}. The classifier also improves the nominal limit of the pairwise-attention network, by a factor of 4.3, but this value depends on regions of the background simulation with very few or no selected events. We therefore draw no conclusion on the relative performance of the two architectures when the classifier is used.
+
+The gain from the classifier should not be read as improved resonance reconstruction. The classifier requirement favors events in which the jets are not paired correctly, and at 500~GeV none of the selected simulated signal events is paired correctly. At low mass the classifier acts as an event-level discriminant between signal and multijet production, while the assignment-only selection retains a majority of correctly paired events.
+
+% ---------------------------------------------------------------------------
+\section{Robustness of the expected limits}
+\label{app:octet-robustness}
+
+The selected working points were held fixed and the expected limits were recomputed under several changes: removing the simulation uncertainties, removing one $\alpha$ category at a time, merging bins until the background uncertainty is at most 50\%, and adding an estimate of the multijet background from intervals of generated $\hat{p}_{\mathrm T}$ in which no simulated event passes the selection. The tests use the same simulated events and are not independent.
+
+The improvement of the pairwise-attention network over the reference selection with jet assignment alone stays between 1.4 and 2.5. Its advantage over the original network stays between 1.1 and 1.4. At 500~GeV a single simulated signal event in a bin with almost no background changes the limit of the pairwise-attention network by a factor of 2.9.
+
+With the classifier, no simulated event with $\hat{p}_{\mathrm T}$ below 300~GeV (original network) or 400~GeV (pairwise attention) passes the selection. The bin-by-bin uncertainties do not account for such intervals. We estimate their contribution by extrapolating the classifier acceptance in $\hat{p}_{\mathrm T}$ from looser requirements; the extrapolation describes the populated intervals. The average limit changes by 1\% for the original network and by 22\% for the pairwise-attention network. When the simulation uncertainties are neglected as well, the ratio of the average limits of the two networks changes from 1.19 to 1.01. The ordering of the two architectures with the classifier is therefore not established with the present background sample.

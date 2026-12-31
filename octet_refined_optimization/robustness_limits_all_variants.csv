@@ -1,0 +1,1493 @@
+method,variant,mc_statistics,mass_GeV,median_limit_pb,minus1sigma_pb,plus1sigma_pb
+CMS baseline,bins_qcd_neff4,frozen,500,0.5125019,0.3673285,0.720873
+CMS baseline,bins_qcd_neff4,frozen,600,0.4089425,0.2940772,0.5670586
+CMS baseline,bins_qcd_neff4,frozen,700,0.2386847,0.1722102,0.3319226
+CMS baseline,bins_qcd_neff4,frozen,800,0.1386594,0.1000423,0.193377
+CMS baseline,bins_qcd_neff4,frozen,900,0.08957858,0.06441741,0.1245709
+CMS baseline,bins_qcd_neff4,frozen,1000,0.0680239,0.04891709,0.09459623
+CMS baseline,bins_qcd_neff4,frozen,1100,0.04741786,0.03409895,0.06612981
+CMS baseline,bins_qcd_neff4,frozen,1200,0.03648191,0.02623474,0.05087834
+CMS baseline,bins_qcd_neff4,frozen,1300,0.02677158,0.01925188,0.03722942
+CMS baseline,bins_qcd_neff4,frozen,1400,0.02029268,0.01459279,0.02830054
+CMS baseline,bins_qcd_neff4,frozen,1500,0.01667249,0.0120495,0.02331821
+CMS baseline,bins_qcd_neff4,profiled,500,1.190813,0.7721679,1.798382
+CMS baseline,bins_qcd_neff4,profiled,600,0.831689,0.5961013,1.183095
+CMS baseline,bins_qcd_neff4,profiled,700,0.450626,0.3202569,0.6392285
+CMS baseline,bins_qcd_neff4,profiled,800,0.2773189,0.1970887,0.3933864
+CMS baseline,bins_qcd_neff4,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,bins_qcd_neff4,profiled,1000,0.121419,0.08673633,0.1717531
+CMS baseline,bins_qcd_neff4,profiled,1100,0.07886849,0.05671561,0.1109345
+CMS baseline,bins_qcd_neff4,profiled,1200,0.06030684,0.04336762,0.08458578
+CMS baseline,bins_qcd_neff4,profiled,1300,0.04178978,0.03005171,0.05844737
+CMS baseline,bins_qcd_neff4,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,bins_qcd_neff4,profiled,1500,0.02304952,0.01649228,0.03223716
+CMS baseline,bound95_100-200,frozen,500,0.5024528,0.3601259,0.7067383
+CMS baseline,bound95_100-200,frozen,600,0.4538054,0.3263388,0.6292676
+CMS baseline,bound95_100-200,frozen,700,0.2326674,0.1678687,0.3244822
+CMS baseline,bound95_100-200,frozen,800,0.1341318,0.09645634,0.1859933
+CMS baseline,bound95_100-200,frozen,900,0.08701919,0.06257691,0.1213586
+CMS baseline,bound95_100-200,frozen,1000,0.06631721,0.04768978,0.09222284
+CMS baseline,bound95_100-200,frozen,1100,0.04632919,0.03331607,0.06461153
+CMS baseline,bound95_100-200,frozen,1200,0.03573738,0.02569933,0.04984001
+CMS baseline,bound95_100-200,frozen,1300,0.02624921,0.01893871,0.03660762
+CMS baseline,bound95_100-200,frozen,1400,0.02015224,0.0144918,0.02810469
+CMS baseline,bound95_100-200,frozen,1500,0.01659566,0.01193421,0.02314461
+CMS baseline,bound95_100-200,profiled,500,1.200862,0.7757523,1.808772
+CMS baseline,bound95_100-200,profiled,600,0.838591,0.5959811,1.18957
+CMS baseline,bound95_100-200,profiled,700,0.450626,0.3202569,0.6392285
+CMS baseline,bound95_100-200,profiled,800,0.2773189,0.1970887,0.3933864
+CMS baseline,bound95_100-200,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,bound95_100-200,profiled,1000,0.121419,0.08658441,0.1717531
+CMS baseline,bound95_100-200,profiled,1100,0.07911041,0.05670127,0.1109595
+CMS baseline,bound95_100-200,profiled,1200,0.06030684,0.04336762,0.08458578
+CMS baseline,bound95_100-200,profiled,1300,0.04192038,0.03014562,0.05863001
+CMS baseline,bound95_100-200,profiled,1400,0.02977196,0.0214095,0.04163918
+CMS baseline,bound95_100-200,profiled,1500,0.02312635,0.01654726,0.03234462
+CMS baseline,boundsim95_100-200,profiled,500,1.170715,0.7591355,1.76803
+CMS baseline,boundsim95_100-200,profiled,600,0.838591,0.5959811,1.18957
+CMS baseline,boundsim95_100-200,profiled,700,0.4466144,0.3174059,0.633538
+CMS baseline,boundsim95_100-200,profiled,800,0.275055,0.1954798,0.3901751
+CMS baseline,boundsim95_100-200,profiled,900,0.1648246,0.1175371,0.2338094
+CMS baseline,boundsim95_100-200,profiled,1000,0.1204438,0.08632635,0.1708536
+CMS baseline,boundsim95_100-200,profiled,1100,0.07838463,0.05608539,0.1099415
+CMS baseline,boundsim95_100-200,profiled,1200,0.05981048,0.04301069,0.08388961
+CMS baseline,boundsim95_100-200,profiled,1300,0.0415286,0.02986389,0.05791654
+CMS baseline,boundsim95_100-200,profiled,1400,0.02949109,0.02120752,0.04136391
+CMS baseline,boundsim95_100-200,profiled,1500,0.02289586,0.01646478,0.03211351
+CMS baseline,fill_carried_slope,frozen,500,0.5150141,0.3660171,0.7223538
+CMS baseline,fill_carried_slope,frozen,600,0.407217,0.2938057,0.5646659
+CMS baseline,fill_carried_slope,frozen,700,0.2400218,0.1731749,0.3337821
+CMS baseline,fill_carried_slope,frozen,800,0.1403573,0.1012673,0.1957449
+CMS baseline,fill_carried_slope,frozen,900,0.09009045,0.06478551,0.1252827
+CMS baseline,fill_carried_slope,frozen,1000,0.06826771,0.04909242,0.0952074
+CMS baseline,fill_carried_slope,frozen,1100,0.04741786,0.03421183,0.06612981
+CMS baseline,fill_carried_slope,frozen,1200,0.03648191,0.02623474,0.05087834
+CMS baseline,fill_carried_slope,frozen,1300,0.02677158,0.01925188,0.03722942
+CMS baseline,fill_carried_slope,frozen,1400,0.02029268,0.01459279,0.02830054
+CMS baseline,fill_carried_slope,frozen,1500,0.01667249,0.01198946,0.02331821
+CMS baseline,fill_carried_slope,profiled,500,1.246083,0.8019225,1.891785
+CMS baseline,fill_carried_slope,profiled,600,0.8800029,0.6275338,1.251822
+CMS baseline,fill_carried_slope,profiled,700,0.4693463,0.3352801,0.6676547
+CMS baseline,fill_carried_slope,profiled,800,0.2841104,0.2029558,0.4030203
+CMS baseline,fill_carried_slope,profiled,900,0.1694315,0.1210343,0.2403444
+CMS baseline,fill_carried_slope,profiled,1000,0.1233695,0.08797533,0.1750039
+CMS baseline,fill_carried_slope,profiled,1100,0.08032005,0.05756826,0.1126561
+CMS baseline,fill_carried_slope,profiled,1200,0.06154772,0.04425996,0.0860809
+CMS baseline,fill_carried_slope,profiled,1300,0.04257334,0.03061518,0.05954326
+CMS baseline,fill_carried_slope,profiled,1400,0.03019326,0.02171246,0.04210807
+CMS baseline,fill_carried_slope,profiled,1500,0.02343368,0.01676716,0.03277445
+CMS baseline,fillsim_carried_slope,profiled,500,1.190813,0.7692607,1.798382
+CMS baseline,fillsim_carried_slope,profiled,600,0.831689,0.593081,1.17978
+CMS baseline,fillsim_carried_slope,profiled,700,0.4492888,0.3209519,0.6373316
+CMS baseline,fillsim_carried_slope,profiled,800,0.276187,0.1969501,0.3928816
+CMS baseline,fillsim_carried_slope,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,fillsim_carried_slope,profiled,1000,0.121419,0.08673633,0.1717531
+CMS baseline,fillsim_carried_slope,profiled,1100,0.07886849,0.0564316,0.1106202
+CMS baseline,fillsim_carried_slope,profiled,1200,0.06030684,0.04336762,0.0843454
+CMS baseline,fillsim_carried_slope,profiled,1300,0.04178978,0.03005171,0.05844737
+CMS baseline,fillsim_carried_slope,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,fillsim_carried_slope,profiled,1500,0.02297269,0.01652003,0.03222128
+CMS baseline,no_signal_mcstat,profiled,500,0.8039245,0.5655293,1.153212
+CMS baseline,no_signal_mcstat,profiled,600,0.8144341,0.5876114,1.129332
+CMS baseline,no_signal_mcstat,profiled,700,0.4399286,0.317407,0.6100253
+CMS baseline,no_signal_mcstat,profiled,800,0.2705274,0.1951846,0.3772824
+CMS baseline,no_signal_mcstat,profiled,900,0.1627771,0.1170556,0.2270119
+CMS baseline,no_signal_mcstat,profiled,1000,0.1194685,0.08591173,0.1666129
+CMS baseline,no_signal_mcstat,profiled,1100,0.0781427,0.05619368,0.1089792
+CMS baseline,no_signal_mcstat,profiled,1200,0.05981048,0.04315306,0.08341279
+CMS baseline,no_signal_mcstat,profiled,1300,0.04165919,0.0299578,0.05793261
+CMS baseline,no_signal_mcstat,profiled,1400,0.02963152,0.02130851,0.04120655
+CMS baseline,no_signal_mcstat,profiled,1500,0.02297269,0.01652003,0.03203814
+CMS baseline,noevent_300-400_0_2,profiled,500,1.190813,0.7692607,1.793635
+CMS baseline,noevent_300-400_0_2,profiled,600,0.831689,0.593081,1.17978
+CMS baseline,noevent_300-400_0_2,profiled,700,0.4492888,0.3209519,0.6391225
+CMS baseline,noevent_300-400_0_2,profiled,800,0.276187,0.1969501,0.3917807
+CMS baseline,noevent_300-400_0_2,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,noevent_300-400_0_2,profiled,1000,0.121419,0.08673633,0.1717531
+CMS baseline,noevent_300-400_0_2,profiled,1100,0.07886849,0.0564316,0.1109345
+CMS baseline,noevent_300-400_0_2,profiled,1200,0.06030684,0.04336762,0.08458578
+CMS baseline,noevent_300-400_0_2,profiled,1300,0.04178978,0.03005171,0.05844737
+CMS baseline,noevent_300-400_0_2,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,noevent_300-400_0_2,profiled,1500,0.02297269,0.01652003,0.03222128
+CMS baseline,noevent_300-400_1_6,profiled,500,1.190813,0.7692607,1.798382
+CMS baseline,noevent_300-400_1_6,profiled,600,0.831689,0.593081,1.17978
+CMS baseline,noevent_300-400_1_6,profiled,700,0.4492888,0.3209519,0.6391225
+CMS baseline,noevent_300-400_1_6,profiled,800,0.2773189,0.1970887,0.3933864
+CMS baseline,noevent_300-400_1_6,profiled,900,0.1632889,0.116442,0.2309801
+CMS baseline,noevent_300-400_1_6,profiled,1000,0.1204438,0.08588895,0.1703735
+CMS baseline,noevent_300-400_1_6,profiled,1100,0.07862656,0.05654163,0.1105943
+CMS baseline,noevent_300-400_1_6,profiled,1200,0.06030684,0.04336762,0.0843454
+CMS baseline,noevent_300-400_1_6,profiled,1300,0.04178978,0.03005171,0.05828079
+CMS baseline,noevent_300-400_1_6,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,noevent_300-400_1_6,profiled,1500,0.02297269,0.01652003,0.03222128
+CMS baseline,noevent_400-500_1_9,profiled,500,1.190813,0.7692607,1.798382
+CMS baseline,noevent_400-500_1_9,profiled,600,0.831689,0.5961013,1.17978
+CMS baseline,noevent_400-500_1_9,profiled,700,0.4492888,0.3203897,0.6391225
+CMS baseline,noevent_400-500_1_9,profiled,800,0.2773189,0.1970887,0.3933864
+CMS baseline,noevent_400-500_1_9,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,noevent_400-500_1_9,profiled,1000,0.1209314,0.08623668,0.1710633
+CMS baseline,noevent_400-500_1_9,profiled,1100,0.07790078,0.05573918,0.1092629
+CMS baseline,noevent_400-500_1_9,profiled,1200,0.06005866,0.04318916,0.0842377
+CMS baseline,noevent_400-500_1_9,profiled,1300,0.04178978,0.03005171,0.05828079
+CMS baseline,noevent_400-500_1_9,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,noevent_400-500_1_9,profiled,1500,0.02297269,0.01652003,0.03222128
+CMS baseline,nominal,frozen,500,0.5125019,0.3673285,0.720873
+CMS baseline,nominal,frozen,600,0.4089425,0.2940772,0.5670586
+CMS baseline,nominal,frozen,700,0.2386847,0.1722102,0.3319226
+CMS baseline,nominal,frozen,800,0.1386594,0.1000423,0.193377
+CMS baseline,nominal,frozen,900,0.08957858,0.06441741,0.1245709
+CMS baseline,nominal,frozen,1000,0.0680239,0.04891709,0.09459623
+CMS baseline,nominal,frozen,1100,0.04741786,0.03409895,0.06612981
+CMS baseline,nominal,frozen,1200,0.03648191,0.02623474,0.05087834
+CMS baseline,nominal,frozen,1300,0.02677158,0.01925188,0.03722942
+CMS baseline,nominal,frozen,1400,0.02029268,0.01459279,0.02830054
+CMS baseline,nominal,frozen,1500,0.01667249,0.0120495,0.02331821
+CMS baseline,nominal,profiled,500,1.190813,0.7721679,1.798382
+CMS baseline,nominal,profiled,600,0.831689,0.5961013,1.183095
+CMS baseline,nominal,profiled,700,0.450626,0.3202569,0.6392285
+CMS baseline,nominal,profiled,800,0.2773189,0.1970887,0.3933864
+CMS baseline,nominal,profiled,900,0.1658483,0.1182672,0.2352616
+CMS baseline,nominal,profiled,1000,0.121419,0.08673633,0.1717531
+CMS baseline,nominal,profiled,1100,0.07886849,0.05671561,0.1109345
+CMS baseline,nominal,profiled,1200,0.06030684,0.04336762,0.08458578
+CMS baseline,nominal,profiled,1300,0.04178978,0.03005171,0.05844737
+CMS baseline,nominal,profiled,1400,0.02963152,0.02130851,0.04156088
+CMS baseline,nominal,profiled,1500,0.02304952,0.01649228,0.03223716
+CMS baseline,qcd_mcstat_1e-4,profiled,500,0.5702839,0.3934625,0.8271529
+CMS baseline,qcd_mcstat_1e-4,profiled,600,0.4123935,0.2965589,0.5784192
+CMS baseline,qcd_mcstat_1e-4,profiled,700,0.2400218,0.1726036,0.3366523
+CMS baseline,qcd_mcstat_1e-4,profiled,800,0.1397914,0.1005262,0.1949556
+CMS baseline,qcd_mcstat_1e-4,profiled,900,0.08983452,0.06460146,0.1256429
+CMS baseline,qcd_mcstat_1e-4,profiled,1000,0.06826771,0.04909242,0.09547952
+CMS baseline,qcd_mcstat_1e-4,profiled,1100,0.04753883,0.03418594,0.06648801
+CMS baseline,qcd_mcstat_1e-4,profiled,1200,0.036606,0.02632397,0.0510514
+CMS baseline,qcd_mcstat_1e-4,profiled,1300,0.02677158,0.01925188,0.03733613
+CMS baseline,qcd_mcstat_1e-4,profiled,1400,0.02036289,0.01464329,0.02847963
+CMS baseline,qcd_mcstat_1e-4,profiled,1500,0.01674932,0.01204471,0.02342567
+CMS baseline,without_alpha_0p15_0p25,frozen,500,0.9923443,0.6822367,1.470963
+CMS baseline,without_alpha_0p15_0p25,frozen,600,0.7005513,0.5054454,0.9770017
+CMS baseline,without_alpha_0p15_0p25,frozen,700,0.4372543,0.3154775,0.606317
+CMS baseline,without_alpha_0p15_0p25,frozen,800,0.2026126,0.1461843,0.2817596
+CMS baseline,without_alpha_0p15_0p25,frozen,900,0.1218269,0.08789767,0.1694164
+CMS baseline,without_alpha_0p15_0p25,frozen,1000,0.08557846,0.06174457,0.1193493
+CMS baseline,without_alpha_0p15_0p25,frozen,1100,0.05636919,0.04067018,0.07861351
+CMS baseline,without_alpha_0p15_0p25,frozen,1200,0.04070091,0.02926868,0.05676223
+CMS baseline,without_alpha_0p15_0p25,frozen,1300,0.02859988,0.02056664,0.03988592
+CMS baseline,without_alpha_0p15_0p25,frozen,1400,0.02127571,0.01529971,0.0296715
+CMS baseline,without_alpha_0p15_0p25,frozen,1500,0.01759447,0.01265247,0.02453757
+CMS baseline,without_alpha_0p15_0p25,profiled,500,17.84712,8.02162,32.7864
+CMS baseline,without_alpha_0p15_0p25,profiled,600,3.078285,2.195138,4.329843
+CMS baseline,without_alpha_0p15_0p25,profiled,700,1.481583,1.068957,2.060337
+CMS baseline,without_alpha_0p15_0p25,profiled,800,0.7493269,0.5388531,1.050999
+CMS baseline,without_alpha_0p15_0p25,profiled,900,0.3736706,0.2696021,0.5211279
+CMS baseline,without_alpha_0p15_0p25,profiled,1000,0.2135804,0.1540975,0.2987145
+CMS baseline,without_alpha_0p15_0p25,profiled,1100,0.1190285,0.08587867,0.1659993
+CMS baseline,without_alpha_0p15_0p25,profiled,1200,0.077431,0.05568189,0.1079867
+CMS baseline,without_alpha_0p15_0p25,profiled,1300,0.04910299,0.03531076,0.06847993
+CMS baseline,without_alpha_0p15_0p25,profiled,1400,0.0332828,0.0239342,0.04654946
+CMS baseline,without_alpha_0p15_0p25,profiled,1500,0.02581547,0.01856432,0.03620852
+CMS baseline,without_alpha_0p25_0p35,frozen,500,0.7109707,0.5112706,0.9858649
+CMS baseline,without_alpha_0p25_0p35,frozen,600,0.5124723,0.3685271,0.7126605
+CMS baseline,without_alpha_0p25_0p35,frozen,700,0.3142347,0.2267193,0.4382375
+CMS baseline,without_alpha_0p25_0p35,frozen,800,0.1890296,0.1359342,0.2636241
+CMS baseline,without_alpha_0p25_0p35,frozen,900,0.129505,0.09312916,0.1806101
+CMS baseline,without_alpha_0p25_0p35,frozen,1000,0.09801293,0.07048269,0.1366906
+CMS baseline,without_alpha_0p25_0p35,frozen,1100,0.07765885,0.05584574,0.1083044
+CMS baseline,without_alpha_0p25_0p35,frozen,1200,0.05583966,0.04015521,0.07832017
+CMS baseline,without_alpha_0p25_0p35,frozen,1300,0.04283453,0.030803,0.05973781
+CMS baseline,without_alpha_0p25_0p35,frozen,1400,0.03384453,0.02433815,0.04747002
+CMS baseline,without_alpha_0p25_0p35,frozen,1500,0.02896557,0.02076066,0.04062683
+CMS baseline,without_alpha_0p25_0p35,profiled,500,1.477211,1.049844,2.107252
+CMS baseline,without_alpha_0p25_0p35,profiled,600,0.8938069,0.6352226,1.267896
+CMS baseline,without_alpha_0p25_0p35,profiled,700,0.4706835,0.3345116,0.6714331
+CMS baseline,without_alpha_0p25_0p35,profiled,800,0.2988252,0.2123731,0.4286584
+CMS baseline,without_alpha_0p25_0p35,profiled,900,0.1899066,0.1345075,0.2731739
+CMS baseline,without_alpha_0p25_0p35,profiled,1000,0.1575034,0.1105907,0.2290743
+CMS baseline,without_alpha_0p25_0p35,profiled,1100,0.1195124,0.08436039,0.1733435
+CMS baseline,without_alpha_0p25_0p35,profiled,1200,0.1017523,0.07206935,0.1451503
+CMS baseline,without_alpha_0p25_0p35,profiled,1300,0.07469924,0.05336181,0.1053679
+CMS baseline,without_alpha_0p25_0p35,profiled,1400,0.05561177,0.03965699,0.07844387
+CMS baseline,without_alpha_0p25_0p35,profiled,1500,0.04271845,0.03051616,0.06025704
+CMS baseline,without_alpha_0p35_0p50,frozen,500,0.5150141,0.3691291,0.7264596
+CMS baseline,without_alpha_0p35_0p50,frozen,600,0.4123935,0.2965589,0.5718439
+CMS baseline,without_alpha_0p35_0p50,frozen,700,0.2487134,0.1794459,0.3448775
+CMS baseline,without_alpha_0p35_0p50,frozen,800,0.1545062,0.1114757,0.2154772
+CMS baseline,without_alpha_0p35_0p50,frozen,900,0.09776862,0.070307,0.1359602
+CMS baseline,without_alpha_0p35_0p50,frozen,1000,0.07777643,0.05611543,0.1084684
+CMS baseline,without_alpha_0p35_0p50,frozen,1100,0.05225642,0.03757844,0.07287776
+CMS baseline,without_alpha_0p35_0p50,frozen,1200,0.04380311,0.03149953,0.06108862
+CMS baseline,without_alpha_0p35_0p50,frozen,1300,0.0319953,0.0230845,0.04462123
+CMS baseline,without_alpha_0p35_0p50,frozen,1400,0.02443547,0.01757194,0.03407816
+CMS baseline,without_alpha_0p35_0p50,frozen,1500,0.01951526,0.01403374,0.02721634
+CMS baseline,without_alpha_0p35_0p50,profiled,500,1.200862,0.7757523,1.808772
+CMS baseline,without_alpha_0p35_0p50,profiled,600,0.838591,0.5959811,1.18957
+CMS baseline,without_alpha_0p35_0p50,profiled,700,0.4519631,0.3228623,0.6429268
+CMS baseline,without_alpha_0p35_0p50,profiled,800,0.2795827,0.1993716,0.3988266
+CMS baseline,without_alpha_0p35_0p50,profiled,900,0.1684077,0.120303,0.2388922
+CMS baseline,without_alpha_0p35_0p50,profiled,1000,0.12532,0.08952304,0.1777708
+CMS baseline,without_alpha_0p35_0p50,profiled,1100,0.08128777,0.05826185,0.1146615
+CMS baseline,without_alpha_0p35_0p50,profiled,1200,0.06551854,0.04711544,0.09189567
+CMS baseline,without_alpha_0p35_0p50,profiled,1300,0.04675232,0.03362035,0.06557435
+CMS baseline,without_alpha_0p35_0p50,profiled,1400,0.03384453,0.02421628,0.04747002
+CMS baseline,without_alpha_0p35_0p50,profiled,1500,0.02596913,0.01858131,0.03642405
+original assignment only,bins_qcd_neff4,frozen,500,1.00993,0.7177507,1.42457
+original assignment only,bins_qcd_neff4,frozen,600,0.4607074,0.3313022,0.6461838
+original assignment only,bins_qcd_neff4,frozen,700,0.2319988,0.1668341,0.3244745
+original assignment only,bins_qcd_neff4,frozen,800,0.1284722,0.09238645,0.1791697
+original assignment only,bins_qcd_neff4,frozen,900,0.06884753,0.04950938,0.09683931
+original assignment only,bins_qcd_neff4,frozen,1000,0.04754359,0.03396302,0.0670632
+original assignment only,bins_qcd_neff4,frozen,1100,0.03036195,0.02150484,0.04331152
+original assignment only,bins_qcd_neff4,frozen,1200,0.02643077,0.01859301,0.03791438
+original assignment only,bins_qcd_neff4,frozen,1300,0.01998074,0.01386298,0.02913981
+original assignment only,bins_qcd_neff4,frozen,1400,0.01881812,0.01293746,0.02774429
+original assignment only,bins_qcd_neff4,frozen,1500,0.01544318,0.01048051,0.02283004
+original assignment only,bins_qcd_neff4,profiled,500,2.974521,1.812599,4.895284
+original assignment only,bins_qcd_neff4,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,bins_qcd_neff4,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,bins_qcd_neff4,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,bins_qcd_neff4,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,bins_qcd_neff4,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,bins_qcd_neff4,profiled,1100,0.03362797,0.02352973,0.04877478
+original assignment only,bins_qcd_neff4,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,bins_qcd_neff4,profiled,1300,0.02161315,0.01480628,0.03203742
+original assignment only,bins_qcd_neff4,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,bins_qcd_neff4,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,bound95_100-200,frozen,500,0.7938754,0.568999,1.113482
+original assignment only,bound95_100-200,frozen,600,0.3951386,0.2827276,0.5526425
+original assignment only,bound95_100-200,frozen,700,0.2112727,0.1519296,0.2963291
+original assignment only,bound95_100-200,frozen,800,0.1171531,0.08424668,0.1633838
+original assignment only,bound95_100-200,frozen,900,0.06577627,0.04714421,0.09225716
+original assignment only,bound95_100-200,frozen,1000,0.04608071,0.03291801,0.06499971
+original assignment only,bound95_100-200,frozen,1100,0.02975713,0.02107645,0.04244874
+original assignment only,bound95_100-200,frozen,1200,0.02593442,0.01824385,0.037099
+original assignment only,bound95_100-200,frozen,1300,0.01965426,0.01363646,0.02866367
+original assignment only,bound95_100-200,frozen,1400,0.01846704,0.01274117,0.02722668
+original assignment only,bound95_100-200,frozen,1500,0.01502061,0.01031292,0.02226521
+original assignment only,bound95_100-200,profiled,500,3.064962,1.867711,5.044128
+original assignment only,bound95_100-200,profiled,600,0.9386698,0.6184656,1.466232
+original assignment only,bound95_100-200,profiled,700,0.3730702,0.2610398,0.551519
+original assignment only,bound95_100-200,profiled,800,0.1946892,0.1383643,0.2785014
+original assignment only,bound95_100-200,profiled,900,0.08983452,0.06384479,0.1288657
+original assignment only,bound95_100-200,profiled,1000,0.05778374,0.0407879,0.08335021
+original assignment only,bound95_100-200,profiled,1100,0.03399087,0.02382929,0.04930113
+original assignment only,bound95_100-200,profiled,1200,0.02940889,0.02043401,0.04312423
+original assignment only,bound95_100-200,profiled,1300,0.02174375,0.01492892,0.032231
+original assignment only,bound95_100-200,profiled,1400,0.02029268,0.01377162,0.03072716
+original assignment only,bound95_100-200,profiled,1500,0.01697982,0.01139743,0.02591387
+original assignment only,bound95_200-300,frozen,500,0.9596849,0.6855561,1.353695
+original assignment only,bound95_200-300,frozen,600,0.4469034,0.3213755,0.6268225
+original assignment only,bound95_200-300,frozen,700,0.2279873,0.1639494,0.318864
+original assignment only,bound95_200-300,frozen,800,0.1262084,0.0907585,0.1765156
+original assignment only,bound95_200-300,frozen,900,0.06833566,0.04897861,0.09584693
+original assignment only,bound95_200-300,frozen,1000,0.04729977,0.03378885,0.06671928
+original assignment only,bound95_200-300,frozen,1100,0.03036195,0.02143164,0.0431905
+original assignment only,bound95_200-300,frozen,1200,0.02630669,0.01850572,0.03773638
+original assignment only,bound95_200-300,frozen,1300,0.01991544,0.01381768,0.02904458
+original assignment only,bound95_200-300,frozen,1400,0.01874791,0.01288919,0.02764077
+original assignment only,bound95_200-300,frozen,1500,0.01536635,0.01048933,0.02271646
+original assignment only,bound95_200-300,profiled,500,3.054913,1.861588,5.003235
+original assignment only,bound95_200-300,profiled,600,0.9352188,0.6161918,1.457114
+original assignment only,bound95_200-300,profiled,700,0.371733,0.2601042,0.5480605
+original assignment only,bound95_200-300,profiled,800,0.1935573,0.1375599,0.2768822
+original assignment only,bound95_200-300,profiled,900,0.08957858,0.0636629,0.1284986
+original assignment only,bound95_200-300,profiled,1000,0.05778374,0.0407879,0.08335021
+original assignment only,bound95_200-300,profiled,1100,0.0338699,0.02369901,0.04926069
+original assignment only,bound95_200-300,profiled,1200,0.02940889,0.02043401,0.04312423
+original assignment only,bound95_200-300,profiled,1300,0.02174375,0.01492892,0.032231
+original assignment only,bound95_200-300,profiled,1400,0.02029268,0.01380259,0.03072716
+original assignment only,bound95_200-300,profiled,1500,0.01697982,0.01139743,0.02584619
+original assignment only,boundsim95_100-200,profiled,500,2.120351,1.313831,3.47264
+original assignment only,boundsim95_100-200,profiled,600,0.6901984,0.4649908,1.058854
+original assignment only,boundsim95_100-200,profiled,700,0.2901657,0.2037394,0.4231762
+original assignment only,boundsim95_100-200,profiled,800,0.1465828,0.1041754,0.2091014
+original assignment only,boundsim95_100-200,profiled,900,0.07626976,0.05420441,0.1087993
+original assignment only,boundsim95_100-200,profiled,1000,0.05168841,0.03648538,0.07414592
+original assignment only,boundsim95_100-200,profiled,1100,0.03193448,0.02246465,0.0463185
+original assignment only,boundsim95_100-200,profiled,1200,0.02779574,0.01938102,0.04053717
+original assignment only,boundsim95_100-200,profiled,1300,0.02082959,0.01426949,0.03070988
+original assignment only,boundsim95_100-200,profiled,1400,0.01959051,0.0132951,0.02942967
+original assignment only,boundsim95_100-200,profiled,1500,0.01605783,0.01081826,0.02412274
+original assignment only,boundsim95_200-300,profiled,500,2.863981,1.738334,4.713365
+original assignment only,boundsim95_200-300,profiled,600,0.866199,0.5714037,1.346125
+original assignment only,boundsim95_200-300,profiled,700,0.3476639,0.2432629,0.5098029
+original assignment only,boundsim95_200-300,profiled,800,0.1794083,0.1275043,0.2573574
+original assignment only,boundsim95_200-300,profiled,900,0.08625137,0.06109033,0.1230381
+original assignment only,boundsim95_200-300,profiled,1000,0.05632086,0.0397553,0.08101558
+original assignment only,boundsim95_200-300,profiled,1100,0.03350701,0.02349008,0.04859933
+original assignment only,boundsim95_200-300,profiled,1200,0.02903663,0.02017535,0.04246261
+original assignment only,boundsim95_200-300,profiled,1300,0.02154786,0.01479442,0.03194063
+original assignment only,boundsim95_200-300,profiled,1400,0.02015224,0.0136265,0.03043419
+original assignment only,boundsim95_200-300,profiled,1500,0.01674932,0.01124272,0.02542858
+original assignment only,fill_carried_slope,frozen,500,1.004906,0.7178598,1.417482
+original assignment only,fill_carried_slope,frozen,600,0.4607074,0.3296431,0.6461838
+original assignment only,fill_carried_slope,frozen,700,0.2326674,0.1673149,0.3254096
+original assignment only,fill_carried_slope,frozen,800,0.1284722,0.09192381,0.1791697
+original assignment only,fill_carried_slope,frozen,900,0.06884753,0.0493455,0.09656489
+original assignment only,fill_carried_slope,frozen,1000,0.04754359,0.03396302,0.0670632
+original assignment only,fill_carried_slope,frozen,1100,0.03036195,0.02150484,0.04331152
+original assignment only,fill_carried_slope,frozen,1200,0.02643077,0.01859301,0.03780903
+original assignment only,fill_carried_slope,frozen,1300,0.01998074,0.01381481,0.02913981
+original assignment only,fill_carried_slope,frozen,1400,0.01881812,0.01293746,0.02774429
+original assignment only,fill_carried_slope,frozen,1500,0.01536635,0.01048933,0.02277771
+original assignment only,fill_carried_slope,profiled,500,3.024766,1.843217,4.977975
+original assignment only,fill_carried_slope,profiled,600,0.9214148,0.6055221,1.439279
+original assignment only,fill_carried_slope,profiled,700,0.3677215,0.2563995,0.5421462
+original assignment only,fill_carried_slope,profiled,800,0.1912934,0.135951,0.2736438
+original assignment only,fill_carried_slope,profiled,900,0.0890667,0.06329911,0.1277643
+original assignment only,fill_carried_slope,profiled,1000,0.05753993,0.0406158,0.08299852
+original assignment only,fill_carried_slope,profiled,1100,0.0338699,0.02374449,0.04912568
+original assignment only,fill_carried_slope,profiled,1200,0.02940889,0.02043401,0.04288978
+original assignment only,fill_carried_slope,profiled,1300,0.02174375,0.01484265,0.032231
+original assignment only,fill_carried_slope,profiled,1400,0.02029268,0.01372146,0.03072716
+original assignment only,fill_carried_slope,profiled,1500,0.01697982,0.01135546,0.02584619
+original assignment only,fillsim_carried_slope,profiled,500,2.964472,1.806475,4.878746
+original assignment only,fillsim_carried_slope,profiled,600,0.8903559,0.5873393,1.390764
+original assignment only,fillsim_carried_slope,profiled,700,0.355687,0.2488767,0.5244032
+original assignment only,fillsim_carried_slope,profiled,800,0.183936,0.1307221,0.2638523
+original assignment only,fillsim_carried_slope,profiled,900,0.08727513,0.06202585,0.1251943
+original assignment only,fillsim_carried_slope,profiled,1000,0.05680849,0.0400995,0.08171701
+original assignment only,fillsim_carried_slope,profiled,1100,0.03362797,0.02357488,0.04877478
+original assignment only,fillsim_carried_slope,profiled,1200,0.02916071,0.02026157,0.04264407
+original assignment only,fillsim_carried_slope,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,fillsim_carried_slope,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,fillsim_carried_slope,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,keep_zero_signal_categories,frozen,500,0.979783,0.6999133,1.382045
+original assignment only,keep_zero_signal_categories,frozen,600,0.4607074,0.3313022,0.6461838
+original assignment only,keep_zero_signal_categories,frozen,700,0.2319988,0.1668341,0.3244745
+original assignment only,keep_zero_signal_categories,frozen,800,0.1284722,0.09238645,0.1791697
+original assignment only,keep_zero_signal_categories,frozen,900,0.06884753,0.04950938,0.09683931
+original assignment only,keep_zero_signal_categories,frozen,1000,0.04754359,0.03396302,0.0670632
+original assignment only,keep_zero_signal_categories,frozen,1100,0.03036195,0.02150484,0.04331152
+original assignment only,keep_zero_signal_categories,frozen,1200,0.02643077,0.01859301,0.03791438
+original assignment only,keep_zero_signal_categories,frozen,1300,0.01998074,0.01381481,0.02913981
+original assignment only,keep_zero_signal_categories,frozen,1400,0.01881812,0.01293746,0.02774429
+original assignment only,keep_zero_signal_categories,frozen,1500,0.01544318,0.01048051,0.02283004
+original assignment only,keep_zero_signal_categories,profiled,500,2.753441,1.678046,4.487544
+original assignment only,keep_zero_signal_categories,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,keep_zero_signal_categories,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,keep_zero_signal_categories,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,keep_zero_signal_categories,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,keep_zero_signal_categories,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,keep_zero_signal_categories,profiled,1100,0.03362797,0.02352973,0.04877478
+original assignment only,keep_zero_signal_categories,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,keep_zero_signal_categories,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,keep_zero_signal_categories,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,keep_zero_signal_categories,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,no_signal_mcstat,profiled,500,1.401843,0.9895214,2.010914
+original assignment only,no_signal_mcstat,profiled,600,0.7040023,0.5029079,0.9930393
+original assignment only,no_signal_mcstat,profiled,700,0.3356294,0.2413566,0.4653993
+original assignment only,no_signal_mcstat,profiled,800,0.1794083,0.1294425,0.2487759
+original assignment only,no_signal_mcstat,profiled,900,0.08522762,0.06128856,0.1195394
+original assignment only,no_signal_mcstat,profiled,1000,0.05534561,0.03953644,0.07806844
+original assignment only,no_signal_mcstat,profiled,1100,0.03290219,0.02334722,0.04680404
+original assignment only,no_signal_mcstat,profiled,1200,0.02841618,0.02005818,0.04087568
+original assignment only,no_signal_mcstat,profiled,1300,0.02115608,0.01462744,0.03085392
+original assignment only,no_signal_mcstat,profiled,1400,0.01966073,0.01351675,0.02906495
+original assignment only,no_signal_mcstat,profiled,1500,0.01644199,0.01118345,0.02456877
+original assignment only,noevent_400-500_0_3,profiled,500,2.944373,1.794228,4.84567
+original assignment only,noevent_400-500_0_3,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,noevent_400-500_0_3,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,noevent_400-500_0_3,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,noevent_400-500_0_3,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,noevent_400-500_0_3,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,noevent_400-500_0_3,profiled,1100,0.03362797,0.02357488,0.04877478
+original assignment only,noevent_400-500_0_3,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,noevent_400-500_0_3,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,noevent_400-500_0_3,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,noevent_400-500_0_3,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,noevent_500-600_0_8,profiled,500,2.964472,1.806475,4.878746
+original assignment only,noevent_500-600_0_8,profiled,600,0.8903559,0.5873393,1.390764
+original assignment only,noevent_500-600_0_8,profiled,700,0.3516754,0.2473898,0.5184888
+original assignment only,noevent_500-600_0_8,profiled,800,0.1822381,0.1295154,0.2606903
+original assignment only,noevent_500-600_0_8,profiled,900,0.08753107,0.06199672,0.1252125
+original assignment only,noevent_500-600_0_8,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,noevent_500-600_0_8,profiled,1100,0.03362797,0.02352973,0.04877478
+original assignment only,noevent_500-600_0_8,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,noevent_500-600_0_8,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,noevent_500-600_0_8,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,noevent_500-600_0_8,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,noevent_700-800_1_11,profiled,500,2.974521,1.812599,4.895284
+original assignment only,noevent_700-800_1_11,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,noevent_700-800_1_11,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,noevent_700-800_1_11,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,noevent_700-800_1_11,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,noevent_700-800_1_11,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,noevent_700-800_1_11,profiled,1100,0.03338605,0.02340528,0.04842388
+original assignment only,noevent_700-800_1_11,profiled,1200,0.02891254,0.02008913,0.04239639
+original assignment only,noevent_700-800_1_11,profiled,1300,0.02122137,0.01453788,0.03145668
+original assignment only,noevent_700-800_1_11,profiled,1400,0.02015224,0.01367632,0.03051452
+original assignment only,noevent_700-800_1_11,profiled,1500,0.01682615,0.01125269,0.02547815
+original assignment only,nominal,frozen,500,1.00993,0.7177507,1.42457
+original assignment only,nominal,frozen,600,0.4607074,0.3313022,0.6461838
+original assignment only,nominal,frozen,700,0.2319988,0.1668341,0.3244745
+original assignment only,nominal,frozen,800,0.1284722,0.09238645,0.1791697
+original assignment only,nominal,frozen,900,0.06884753,0.04950938,0.09683931
+original assignment only,nominal,frozen,1000,0.04754359,0.03396302,0.0670632
+original assignment only,nominal,frozen,1100,0.03036195,0.02150484,0.04331152
+original assignment only,nominal,frozen,1200,0.02643077,0.01859301,0.03791438
+original assignment only,nominal,frozen,1300,0.01998074,0.01381481,0.02913981
+original assignment only,nominal,frozen,1400,0.01881812,0.01293746,0.02774429
+original assignment only,nominal,frozen,1500,0.01544318,0.01048051,0.02283004
+original assignment only,nominal,profiled,500,2.974521,1.812599,4.895284
+original assignment only,nominal,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,nominal,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,nominal,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,nominal,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,nominal,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,nominal,profiled,1100,0.03362797,0.02352973,0.04877478
+original assignment only,nominal,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,nominal,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,nominal,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,nominal,profiled,1500,0.01682615,0.01129429,0.02561229
+original assignment only,qcd_mcstat_1e-4,profiled,500,1.38677,0.8809509,2.392815
+original assignment only,qcd_mcstat_1e-4,profiled,600,0.5107468,0.3511384,0.7733726
+original assignment only,qcd_mcstat_1e-4,profiled,700,0.2420276,0.1708404,0.3529718
+original assignment only,qcd_mcstat_1e-4,profiled,800,0.131868,0.09339976,0.1881105
+original assignment only,qcd_mcstat_1e-4,profiled,900,0.07038317,0.04985117,0.1004021
+original assignment only,qcd_mcstat_1e-4,profiled,1000,0.04851884,0.03424807,0.06959924
+original assignment only,qcd_mcstat_1e-4,profiled,1100,0.03096677,0.0217839,0.04491491
+original assignment only,qcd_mcstat_1e-4,profiled,1200,0.02692713,0.01877536,0.03927039
+original assignment only,qcd_mcstat_1e-4,profiled,1300,0.02037252,0.01395637,0.03011721
+original assignment only,qcd_mcstat_1e-4,profiled,1400,0.01930964,0.01310449,0.02893077
+original assignment only,qcd_mcstat_1e-4,profiled,1500,0.01575051,0.01061121,0.02359828
+original assignment only,without_alpha_0p15_0p25,frozen,600,1.276867,0.9182158,1.785832
+original assignment only,without_alpha_0p15_0p25,frozen,700,0.8156731,0.5865637,1.137553
+original assignment only,without_alpha_0p15_0p25,frozen,800,0.4708761,0.3386147,0.6604463
+original assignment only,without_alpha_0p15_0p25,frozen,900,0.1341119,0.09580359,0.1891732
+original assignment only,without_alpha_0p15_0p25,frozen,1000,0.08314032,0.05939174,0.1172746
+original assignment only,without_alpha_0p15_0p25,frozen,1100,0.05153064,0.03637401,0.0739196
+original assignment only,without_alpha_0p15_0p25,frozen,1200,0.03834324,0.02688052,0.05530823
+original assignment only,without_alpha_0p15_0p25,frozen,1300,0.03160352,0.02195889,0.04609042
+original assignment only,without_alpha_0p15_0p25,frozen,1400,0.02555894,0.01728239,0.0383957
+original assignment only,without_alpha_0p15_0p25,frozen,1500,0.02143606,0.01433562,0.03245847
+original assignment only,without_alpha_0p15_0p25,profiled,600,3.4786,1.734841,7.000525
+original assignment only,without_alpha_0p15_0p25,profiled,700,1.401353,0.9020184,2.485009
+original assignment only,without_alpha_0p15_0p25,profiled,800,0.8104503,0.5279007,1.385477
+original assignment only,without_alpha_0p15_0p25,profiled,900,0.1847878,0.1272333,0.2827519
+original assignment only,without_alpha_0p15_0p25,profiled,1000,0.1077655,0.07566735,0.1580237
+original assignment only,without_alpha_0p15_0p25,profiled,1100,0.06024004,0.04170917,0.08977473
+original assignment only,without_alpha_0p15_0p25,profiled,1200,0.04355494,0.03005035,0.06525642
+original assignment only,without_alpha_0p15_0p25,profiled,1300,0.03512954,0.02401433,0.05277304
+original assignment only,without_alpha_0p15_0p25,profiled,1400,0.0278761,0.01845873,0.04354336
+original assignment only,without_alpha_0p15_0p25,profiled,1500,0.02366418,0.01549206,0.03715286
+original assignment only,without_alpha_0p25_0p35,frozen,500,1.00993,0.7177507,1.42457
+original assignment only,without_alpha_0p25_0p35,frozen,600,0.5038448,0.3611236,0.7066879
+original assignment only,without_alpha_0p25_0p35,frozen,700,0.2540621,0.1817853,0.3553324
+original assignment only,without_alpha_0p25_0p35,frozen,800,0.1363956,0.09775962,0.1902198
+original assignment only,without_alpha_0p25_0p35,frozen,900,0.08625137,0.06181945,0.1216629
+original assignment only,without_alpha_0p25_0p35,frozen,1000,0.0624162,0.0442083,0.08878832
+original assignment only,without_alpha_0p25_0p35,frozen,1100,0.04064388,0.02859137,0.05846479
+original assignment only,without_alpha_0p25_0p35,frozen,1200,0.04094909,0.0285099,0.05939349
+original assignment only,without_alpha_0p25_0p35,frozen,1300,0.02886107,0.01956014,0.04266604
+original assignment only,without_alpha_0p25_0p35,frozen,1400,0.0332828,0.02271941,0.04946813
+original assignment only,without_alpha_0p25_0p35,frozen,1500,0.02650695,0.0180941,0.03908023
+original assignment only,without_alpha_0p25_0p35,profiled,500,2.974521,1.812599,4.895284
+original assignment only,without_alpha_0p25_0p35,profiled,600,1.031847,0.6703476,1.632342
+original assignment only,without_alpha_0p25_0p35,profiled,700,0.3770817,0.2629261,0.5619585
+original assignment only,without_alpha_0p25_0p35,profiled,800,0.1924253,0.1367554,0.2767971
+original assignment only,without_alpha_0p25_0p35,profiled,900,0.1064705,0.07515453,0.1544273
+original assignment only,without_alpha_0p25_0p35,profiled,1000,0.07314398,0.05064363,0.107839
+original assignment only,without_alpha_0p25_0p35,profiled,1100,0.04463569,0.03079601,0.06669775
+original assignment only,without_alpha_0p25_0p35,profiled,1200,0.04578852,0.03107438,0.06933296
+original assignment only,without_alpha_0p25_0p35,profiled,1300,0.03147293,0.02097011,0.04803265
+original assignment only,without_alpha_0p25_0p35,profiled,1400,0.03735538,0.02464215,0.0583503
+original assignment only,without_alpha_0p25_0p35,profiled,1500,0.03057903,0.02037451,0.04691221
+original assignment only,without_alpha_0p35_0p50,frozen,500,1.00993,0.7177507,1.42457
+original assignment only,without_alpha_0p35_0p50,frozen,600,0.4607074,0.3313022,0.6461838
+original assignment only,without_alpha_0p35_0p50,frozen,700,0.2319988,0.1668341,0.3244745
+original assignment only,without_alpha_0p35_0p50,frozen,800,0.1284722,0.09238645,0.1791697
+original assignment only,without_alpha_0p35_0p50,frozen,900,0.06884753,0.04950938,0.09683931
+original assignment only,without_alpha_0p35_0p50,frozen,1000,0.04754359,0.03396302,0.0670632
+original assignment only,without_alpha_0p35_0p50,frozen,1100,0.03036195,0.02150484,0.04331152
+original assignment only,without_alpha_0p35_0p50,frozen,1200,0.02643077,0.01859301,0.03791438
+original assignment only,without_alpha_0p35_0p50,frozen,1300,0.01998074,0.01381481,0.02913981
+original assignment only,without_alpha_0p35_0p50,frozen,1400,0.01881812,0.01293746,0.02774429
+original assignment only,without_alpha_0p35_0p50,frozen,1500,0.01544318,0.01048051,0.02283004
+original assignment only,without_alpha_0p35_0p50,profiled,500,2.974521,1.812599,4.895284
+original assignment only,without_alpha_0p35_0p50,profiled,600,0.8938069,0.5896158,1.392592
+original assignment only,without_alpha_0p35_0p50,profiled,700,0.3570241,0.2498123,0.5249515
+original assignment only,without_alpha_0p35_0p50,profiled,800,0.1850679,0.1315265,0.2647383
+original assignment only,without_alpha_0p35_0p50,profiled,900,0.08753107,0.06220775,0.1252125
+original assignment only,without_alpha_0p35_0p50,profiled,1000,0.05680849,0.0400995,0.08194345
+original assignment only,without_alpha_0p35_0p50,profiled,1100,0.03362797,0.02352973,0.04877478
+original assignment only,without_alpha_0p35_0p50,profiled,1200,0.02916071,0.02026157,0.04276031
+original assignment only,without_alpha_0p35_0p50,profiled,1300,0.02161315,0.01483926,0.03203742
+original assignment only,without_alpha_0p35_0p50,profiled,1400,0.02022246,0.01367398,0.03054023
+original assignment only,without_alpha_0p35_0p50,profiled,1500,0.01682615,0.01129429,0.02561229
+pairwise assignment only,bins_qcd_neff4,frozen,500,0.3102646,0.2051924,0.472276
+pairwise assignment only,bins_qcd_neff4,frozen,600,0.2760793,0.1985331,0.3850253
+pairwise assignment only,bins_qcd_neff4,frozen,700,0.1791806,0.1288517,0.2498886
+pairwise assignment only,bins_qcd_neff4,frozen,800,0.09281693,0.06674616,0.1298142
+pairwise assignment only,bins_qcd_neff4,frozen,900,0.05860998,0.04214739,0.08173855
+pairwise assignment only,bins_qcd_neff4,frozen,1000,0.03949775,0.02840347,0.05539916
+pairwise assignment only,bins_qcd_neff4,frozen,1100,0.02685399,0.01924722,0.03766515
+pairwise assignment only,bins_qcd_neff4,frozen,1200,0.02233587,0.01595575,0.03150613
+pairwise assignment only,bins_qcd_neff4,frozen,1300,0.01782595,0.01266879,0.02514462
+pairwise assignment only,bins_qcd_neff4,frozen,1400,0.01467533,0.01042966,0.02081746
+pairwise assignment only,bins_qcd_neff4,frozen,1500,0.01229308,0.008677335,0.01753616
+pairwise assignment only,bins_qcd_neff4,profiled,500,0.8792924,0.4349234,1.769536
+pairwise assignment only,bins_qcd_neff4,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,bins_qcd_neff4,profiled,700,0.308886,0.2195233,0.4480154
+pairwise assignment only,bins_qcd_neff4,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,bins_qcd_neff4,profiled,900,0.08804294,0.06310353,0.1241901
+pairwise assignment only,bins_qcd_neff4,profiled,1000,0.05607705,0.04019243,0.07910018
+pairwise assignment only,bins_qcd_neff4,profiled,1100,0.03399087,0.02428156,0.04821722
+pairwise assignment only,bins_qcd_neff4,profiled,1200,0.0271753,0.01931331,0.03865743
+pairwise assignment only,bins_qcd_neff4,profiled,1300,0.02148256,0.01521572,0.03047375
+pairwise assignment only,bins_qcd_neff4,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,bins_qcd_neff4,profiled,1500,0.01406021,0.009890804,0.02028116
+pairwise assignment only,bound95_100-200,frozen,500,0.285142,0.164578,0.4942742
+pairwise assignment only,bound95_100-200,frozen,600,0.2407067,0.1730961,0.3366534
+pairwise assignment only,bound95_100-200,frozen,700,0.1437457,0.1028522,0.2004703
+pairwise assignment only,bound95_100-200,frozen,800,0.08206375,0.05901337,0.1151018
+pairwise assignment only,bound95_100-200,frozen,900,0.05349121,0.03846639,0.07481303
+pairwise assignment only,bound95_100-200,frozen,1000,0.0366939,0.02638718,0.0514665
+pairwise assignment only,bound95_100-200,frozen,1100,0.02552339,0.01829353,0.0359006
+pairwise assignment only,bound95_100-200,frozen,1200,0.02152929,0.01537957,0.03036841
+pairwise assignment only,bound95_100-200,frozen,1300,0.01678121,0.01180492,0.02393851
+pairwise assignment only,bound95_100-200,frozen,1400,0.01432424,0.01018014,0.02031943
+pairwise assignment only,bound95_100-200,frozen,1500,0.01190892,0.008406168,0.01698815
+pairwise assignment only,bound95_100-200,profiled,500,0.7235321,0.2932283,1.456076
+pairwise assignment only,bound95_100-200,profiled,600,0.5159233,0.3597356,0.7606459
+pairwise assignment only,bound95_100-200,profiled,700,0.3142347,0.2225669,0.4545207
+pairwise assignment only,bound95_100-200,profiled,800,0.1516764,0.1077954,0.2163674
+pairwise assignment only,bound95_100-200,profiled,900,0.09137015,0.06548826,0.1288833
+pairwise assignment only,bound95_100-200,profiled,1000,0.05802756,0.04159043,0.08185149
+pairwise assignment only,bound95_100-200,profiled,1100,0.03483761,0.02488644,0.04941836
+pairwise assignment only,bound95_100-200,profiled,1200,0.02767166,0.01966606,0.0393635
+pairwise assignment only,bound95_100-200,profiled,1300,0.02102548,0.01468922,0.03016061
+pairwise assignment only,bound95_100-200,profiled,1400,0.01720313,0.0121432,0.02454038
+pairwise assignment only,bound95_100-200,profiled,1500,0.01413704,0.00991077,0.02039199
+pairwise assignment only,bound95_200-300,frozen,500,0.2625316,0.1561986,0.4362443
+pairwise assignment only,bound95_200-300,frozen,600,0.2691774,0.1935698,0.3753997
+pairwise assignment only,bound95_200-300,frozen,700,0.170489,0.1226014,0.2377671
+pairwise assignment only,bound95_200-300,frozen,800,0.0905531,0.0651182,0.126648
+pairwise assignment only,bound95_200-300,frozen,900,0.05758623,0.04120382,0.08031081
+pairwise assignment only,bound95_200-300,frozen,1000,0.03888822,0.02796515,0.05454424
+pairwise assignment only,bound95_200-300,frozen,1100,0.02661207,0.01897718,0.03732583
+pairwise assignment only,bound95_200-300,frozen,1200,0.02221178,0.0158671,0.0313311
+pairwise assignment only,bound95_200-300,frozen,1300,0.01717299,0.01210411,0.02449738
+pairwise assignment only,bound95_200-300,frozen,1400,0.01460511,0.01037975,0.02071785
+pairwise assignment only,bound95_200-300,frozen,1500,0.01213942,0.008568868,0.01731696
+pairwise assignment only,bound95_200-300,profiled,500,0.7185075,0.291192,1.445964
+pairwise assignment only,bound95_200-300,profiled,600,0.5141978,0.3597878,0.7601515
+pairwise assignment only,bound95_200-300,profiled,700,0.3142347,0.2214066,0.4532681
+pairwise assignment only,bound95_200-300,profiled,800,0.1505445,0.106991,0.2153528
+pairwise assignment only,bound95_200-300,profiled,900,0.09085827,0.06479142,0.1281613
+pairwise assignment only,bound95_200-300,profiled,1000,0.05778374,0.04120583,0.08150758
+pairwise assignment only,bound95_200-300,profiled,1100,0.03471665,0.02467289,0.04910838
+pairwise assignment only,bound95_200-300,profiled,1200,0.02754757,0.01957787,0.03918698
+pairwise assignment only,bound95_200-300,profiled,1300,0.02096019,0.0146436,0.03006694
+pairwise assignment only,bound95_200-300,profiled,1400,0.01713292,0.01213495,0.02444022
+pairwise assignment only,bound95_200-300,profiled,1500,0.01409863,0.009883838,0.02033657
+pairwise assignment only,boundsim95_100-200,profiled,500,0.7034339,0.2914803,1.415629
+pairwise assignment only,boundsim95_100-200,profiled,600,0.4555309,0.3187382,0.671607
+pairwise assignment only,boundsim95_100-200,profiled,700,0.2507192,0.17758,0.3596513
+pairwise assignment only,boundsim95_100-200,profiled,800,0.118285,0.08406436,0.1682628
+pairwise assignment only,boundsim95_100-200,profiled,900,0.07038317,0.05019053,0.09927985
+pairwise assignment only,boundsim95_100-200,profiled,1000,0.04547117,0.03242569,0.06413993
+pairwise assignment only,boundsim95_100-200,profiled,1100,0.02939424,0.02099793,0.04157957
+pairwise assignment only,boundsim95_100-200,profiled,1200,0.02419719,0.01719678,0.03432455
+pairwise assignment only,boundsim95_100-200,profiled,1300,0.0188707,0.0132293,0.02706962
+pairwise assignment only,boundsim95_100-200,profiled,1400,0.0157988,0.01119001,0.02253709
+pairwise assignment only,boundsim95_100-200,profiled,1500,0.01294615,0.009107107,0.01862258
+pairwise assignment only,boundsim95_200-300,profiled,500,0.6783113,0.2891434,1.365071
+pairwise assignment only,boundsim95_200-300,profiled,600,0.5107468,0.3561262,0.753014
+pairwise assignment only,boundsim95_200-300,profiled,700,0.3048745,0.2159373,0.4397665
+pairwise assignment only,boundsim95_200-300,profiled,800,0.143753,0.1021643,0.2050647
+pairwise assignment only,boundsim95_200-300,profiled,900,0.08625137,0.06181945,0.1216629
+pairwise assignment only,boundsim95_200-300,profiled,1000,0.0551018,0.03949343,0.07772453
+pairwise assignment only,boundsim95_200-300,profiled,1100,0.03362797,0.02402233,0.0475684
+pairwise assignment only,boundsim95_200-300,profiled,1200,0.02692713,0.01913693,0.03819706
+pairwise assignment only,boundsim95_200-300,profiled,1300,0.02056841,0.01436989,0.02950494
+pairwise assignment only,boundsim95_200-300,profiled,1400,0.01692227,0.01194495,0.02413973
+pairwise assignment only,boundsim95_200-300,profiled,1500,0.01386813,0.009755684,0.02000409
+pairwise assignment only,fill_carried_slope,frozen,500,0.2801174,0.1777747,0.4442518
+pairwise assignment only,fill_carried_slope,frozen,600,0.2743539,0.1972923,0.3826189
+pairwise assignment only,fill_carried_slope,frozen,700,0.1771749,0.1274093,0.2470913
+pairwise assignment only,fill_carried_slope,frozen,800,0.09225097,0.06633917,0.1290226
+pairwise assignment only,fill_carried_slope,frozen,900,0.05835404,0.04196334,0.08138161
+pairwise assignment only,fill_carried_slope,frozen,1000,0.03937584,0.02831581,0.05522817
+pairwise assignment only,fill_carried_slope,frozen,1100,0.02673303,0.01916052,0.03760205
+pairwise assignment only,fill_carried_slope,frozen,1200,0.02233587,0.01595575,0.03150613
+pairwise assignment only,fill_carried_slope,frozen,1300,0.01723829,0.01215013,0.02459053
+pairwise assignment only,fill_carried_slope,frozen,1400,0.01467533,0.01039428,0.02081746
+pairwise assignment only,fill_carried_slope,frozen,1500,0.01225466,0.008650219,0.01748136
+pairwise assignment only,fill_carried_slope,profiled,500,0.8139736,0.3563122,1.638085
+pairwise assignment only,fill_carried_slope,profiled,600,0.5141978,0.3597878,0.7601515
+pairwise assignment only,fill_carried_slope,profiled,700,0.3128975,0.2216198,0.4525865
+pairwise assignment only,fill_carried_slope,profiled,800,0.1499786,0.1065888,0.2139454
+pairwise assignment only,fill_carried_slope,profiled,900,0.09009045,0.06457106,0.1270782
+pairwise assignment only,fill_carried_slope,profiled,1000,0.05729612,0.04106618,0.08081975
+pairwise assignment only,fill_carried_slope,profiled,1100,0.03447472,0.02462721,0.04890358
+pairwise assignment only,fill_carried_slope,profiled,1200,0.02742348,0.01959011,0.03911977
+pairwise assignment only,fill_carried_slope,profiled,1300,0.02089489,0.01467769,0.02997327
+pairwise assignment only,fill_carried_slope,profiled,1400,0.0170627,0.01214822,0.02447608
+pairwise assignment only,fill_carried_slope,profiled,1500,0.01413704,0.009944853,0.02039199
+pairwise assignment only,fillsim_carried_slope,profiled,500,0.7637283,0.3476376,1.536969
+pairwise assignment only,fillsim_carried_slope,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,fillsim_carried_slope,profiled,700,0.308886,0.2187786,0.4455529
+pairwise assignment only,fillsim_carried_slope,profiled,800,0.1460169,0.1037732,0.2088761
+pairwise assignment only,fillsim_carried_slope,profiled,900,0.087787,0.06260128,0.123829
+pairwise assignment only,fillsim_carried_slope,profiled,1000,0.05583324,0.04001768,0.07875627
+pairwise assignment only,fillsim_carried_slope,profiled,1100,0.03399087,0.02415708,0.04808173
+pairwise assignment only,fillsim_carried_slope,profiled,1200,0.0271753,0.01924779,0.03854911
+pairwise assignment only,fillsim_carried_slope,profiled,1300,0.02063371,0.01446525,0.02959861
+pairwise assignment only,fillsim_carried_slope,profiled,1400,0.01692227,0.01204823,0.02420718
+pairwise assignment only,fillsim_carried_slope,profiled,1500,0.01398338,0.009836756,0.02017033
+pairwise assignment only,keep_zero_signal_categories,frozen,500,0.2487141,0.1504368,0.4093185
+pairwise assignment only,keep_zero_signal_categories,frozen,600,0.2760793,0.1985331,0.3850253
+pairwise assignment only,keep_zero_signal_categories,frozen,700,0.1791806,0.1288517,0.2498886
+pairwise assignment only,keep_zero_signal_categories,frozen,800,0.09281693,0.06674616,0.1298142
+pairwise assignment only,keep_zero_signal_categories,frozen,900,0.05860998,0.04214739,0.08173855
+pairwise assignment only,keep_zero_signal_categories,frozen,1000,0.03949775,0.02840347,0.05539916
+pairwise assignment only,keep_zero_signal_categories,frozen,1100,0.02685399,0.01924722,0.03766515
+pairwise assignment only,keep_zero_signal_categories,frozen,1200,0.02233587,0.01595575,0.03150613
+pairwise assignment only,keep_zero_signal_categories,frozen,1300,0.01730358,0.01219615,0.02468367
+pairwise assignment only,keep_zero_signal_categories,frozen,1400,0.01467533,0.01042966,0.02081746
+pairwise assignment only,keep_zero_signal_categories,frozen,1500,0.01221625,0.008623102,0.01742656
+pairwise assignment only,keep_zero_signal_categories,profiled,500,0.6732868,0.2870016,1.354959
+pairwise assignment only,keep_zero_signal_categories,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,keep_zero_signal_categories,profiled,700,0.308886,0.2195233,0.4480154
+pairwise assignment only,keep_zero_signal_categories,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,keep_zero_signal_categories,profiled,900,0.08804294,0.06310353,0.1241901
+pairwise assignment only,keep_zero_signal_categories,profiled,1000,0.05607705,0.04019243,0.07910018
+pairwise assignment only,keep_zero_signal_categories,profiled,1100,0.03399087,0.02428156,0.04821722
+pairwise assignment only,keep_zero_signal_categories,profiled,1200,0.0271753,0.01931331,0.03865743
+pairwise assignment only,keep_zero_signal_categories,profiled,1300,0.020699,0.01454009,0.02969228
+pairwise assignment only,keep_zero_signal_categories,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,keep_zero_signal_categories,profiled,1500,0.01394496,0.009809732,0.02011492
+pairwise assignment only,no_signal_mcstat,profiled,500,0.2977033,0.1702836,0.5279149
+pairwise assignment only,no_signal_mcstat,profiled,600,0.4779624,0.3448482,0.6627647
+pairwise assignment only,no_signal_mcstat,profiled,700,0.2955143,0.213916,0.4097738
+pairwise assignment only,no_signal_mcstat,profiled,800,0.1420552,0.1024923,0.1975465
+pairwise assignment only,no_signal_mcstat,profiled,900,0.08650731,0.06241473,0.119955
+pairwise assignment only,no_signal_mcstat,profiled,1000,0.05534561,0.03979993,0.077186
+pairwise assignment only,no_signal_mcstat,profiled,1100,0.03362797,0.02406132,0.04716627
+pairwise assignment only,no_signal_mcstat,profiled,1200,0.02692713,0.01923554,0.03776773
+pairwise assignment only,no_signal_mcstat,profiled,1300,0.02050311,0.0143737,0.0291661
+pairwise assignment only,no_signal_mcstat,profiled,1400,0.01678183,0.01198819,0.02380561
+pairwise assignment only,no_signal_mcstat,profiled,1500,0.0137913,0.009734886,0.01978332
+pairwise assignment only,noevent_1000-1100_2_9,profiled,500,0.5828453,0.2259664,1.17295
+pairwise assignment only,noevent_1000-1100_2_9,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,noevent_1000-1100_2_9,profiled,700,0.308886,0.2195233,0.4480154
+pairwise assignment only,noevent_1000-1100_2_9,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,noevent_1000-1100_2_9,profiled,900,0.08804294,0.06310353,0.1241901
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1000,0.05607705,0.04019243,0.07910018
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1100,0.03399087,0.02428156,0.04821722
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1200,0.0271753,0.01931331,0.03865743
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1300,0.020699,0.01454009,0.02969228
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,noevent_1000-1100_2_9,profiled,1500,0.01371447,0.00958146,0.01989178
+pairwise assignment only,noevent_400-500_0_6,profiled,500,0.6732868,0.2870016,1.354959
+pairwise assignment only,noevent_400-500_0_6,profiled,600,0.4831389,0.3380557,0.7123105
+pairwise assignment only,noevent_400-500_0_6,profiled,700,0.3048745,0.2166723,0.4397665
+pairwise assignment only,noevent_400-500_0_6,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,noevent_400-500_0_6,profiled,900,0.08804294,0.0627838,0.1241901
+pairwise assignment only,noevent_400-500_0_6,profiled,1000,0.05607705,0.03998878,0.07910018
+pairwise assignment only,noevent_400-500_0_6,profiled,1100,0.03399087,0.02428156,0.04808173
+pairwise assignment only,noevent_400-500_0_6,profiled,1200,0.0271753,0.01931331,0.03854911
+pairwise assignment only,noevent_400-500_0_6,profiled,1300,0.020699,0.01454009,0.02969228
+pairwise assignment only,noevent_400-500_0_6,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,noevent_400-500_0_6,profiled,1500,0.01394496,0.009809732,0.02011492
+pairwise assignment only,nominal,frozen,500,0.2487141,0.1504368,0.4093185
+pairwise assignment only,nominal,frozen,600,0.2760793,0.1985331,0.3850253
+pairwise assignment only,nominal,frozen,700,0.1791806,0.1288517,0.2498886
+pairwise assignment only,nominal,frozen,800,0.09281693,0.06674616,0.1298142
+pairwise assignment only,nominal,frozen,900,0.05860998,0.04214739,0.08173855
+pairwise assignment only,nominal,frozen,1000,0.03949775,0.02840347,0.05539916
+pairwise assignment only,nominal,frozen,1100,0.02685399,0.01924722,0.03766515
+pairwise assignment only,nominal,frozen,1200,0.02233587,0.01595575,0.03150613
+pairwise assignment only,nominal,frozen,1300,0.01730358,0.01219615,0.02468367
+pairwise assignment only,nominal,frozen,1400,0.01467533,0.01042966,0.02081746
+pairwise assignment only,nominal,frozen,1500,0.01221625,0.008623102,0.01742656
+pairwise assignment only,nominal,profiled,500,0.6732868,0.2870016,1.354959
+pairwise assignment only,nominal,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,nominal,profiled,700,0.308886,0.2195233,0.4480154
+pairwise assignment only,nominal,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,nominal,profiled,900,0.08804294,0.06310353,0.1241901
+pairwise assignment only,nominal,profiled,1000,0.05607705,0.04019243,0.07910018
+pairwise assignment only,nominal,profiled,1100,0.03399087,0.02428156,0.04821722
+pairwise assignment only,nominal,profiled,1200,0.0271753,0.01931331,0.03865743
+pairwise assignment only,nominal,profiled,1300,0.020699,0.01454009,0.02969228
+pairwise assignment only,nominal,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,nominal,profiled,1500,0.01394496,0.009809732,0.02011492
+pairwise assignment only,qcd_mcstat_1e-4,profiled,500,0.4823547,0.2805983,0.7649896
+pairwise assignment only,qcd_mcstat_1e-4,profiled,600,0.2890206,0.2029353,0.4226582
+pairwise assignment only,qcd_mcstat_1e-4,profiled,700,0.1851979,0.1311724,0.2656624
+pairwise assignment only,qcd_mcstat_1e-4,profiled,800,0.0945148,0.06717104,0.1344492
+pairwise assignment only,qcd_mcstat_1e-4,profiled,900,0.05912186,0.04237476,0.08363074
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1000,0.03986347,0.02842681,0.05622991
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1100,0.02709592,0.01925689,0.0383285
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1200,0.022522,0.01600623,0.03194823
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1300,0.01743417,0.01222222,0.02500895
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1400,0.01481576,0.01045802,0.02113478
+pairwise assignment only,qcd_mcstat_1e-4,profiled,1500,0.01233149,0.008674722,0.01768927
+pairwise assignment only,without_alpha_0p15_0p25,frozen,500,0.3090085,0.1735721,0.562743
+pairwise assignment only,without_alpha_0p15_0p25,frozen,600,0.7074533,0.5121092,0.9866273
+pairwise assignment only,without_alpha_0p15_0p25,frozen,700,0.4011507,0.2894289,0.5594521
+pairwise assignment only,without_alpha_0p15_0p25,frozen,800,0.1986509,0.1428531,0.2770421
+pairwise assignment only,without_alpha_0p15_0p25,frozen,900,0.08932264,0.06423336,0.124927
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1000,0.05290748,0.03804663,0.07420752
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1100,0.03483761,0.02496937,0.0488629
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1200,0.02878845,0.02063371,0.0406079
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1300,0.01998074,0.01405567,0.02850266
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1400,0.01586901,0.01123974,0.02251074
+pairwise assignment only,without_alpha_0p15_0p25,frozen,1500,0.01348397,0.009517952,0.01934247
+pairwise assignment only,without_alpha_0p15_0p25,profiled,500,0.9848075,0.3226591,1.981881
+pairwise assignment only,without_alpha_0p15_0p25,profiled,600,1.829026,1.284248,2.696604
+pairwise assignment only,without_alpha_0p15_0p25,profiled,700,0.8103244,0.5661242,1.175313
+pairwise assignment only,without_alpha_0p15_0p25,profiled,800,0.3871145,0.2751197,0.5583936
+pairwise assignment only,without_alpha_0p15_0p25,profiled,900,0.1499801,0.1073131,0.2115563
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1000,0.07997075,0.05722028,0.1121662
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1100,0.04705497,0.03372599,0.06637398
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1200,0.03710235,0.02650427,0.05233519
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1300,0.02474739,0.0174428,0.03540095
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1400,0.01860747,0.01317935,0.02669202
+pairwise assignment only,without_alpha_0p15_0p25,profiled,1500,0.01559684,0.01087514,0.02249768
+pairwise assignment only,without_alpha_0p25_0p35,frozen,500,0.2700684,0.1592982,0.4573801
+pairwise assignment only,without_alpha_0p25_0p35,frozen,600,0.30455,0.2190069,0.424731
+pairwise assignment only,without_alpha_0p25_0p35,frozen,700,0.2012439,0.1447178,0.2814606
+pairwise assignment only,without_alpha_0p25_0p35,frozen,800,0.105551,0.07590341,0.1480448
+pairwise assignment only,without_alpha_0p25_0p35,frozen,900,0.07934102,0.05686656,0.1112829
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1000,0.06119713,0.04349239,0.08607843
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1100,0.04439376,0.03144333,0.063328
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1200,0.03735053,0.02636468,0.05357854
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1300,0.03591309,0.02448421,0.05309123
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1400,0.04479837,0.03140589,0.064798
+pairwise assignment only,without_alpha_0p25_0p35,frozen,1500,0.03196201,0.02212994,0.04661323
+pairwise assignment only,without_alpha_0p25_0p35,profiled,500,0.6984094,0.2893983,1.405517
+pairwise assignment only,without_alpha_0p25_0p35,profiled,600,0.5745901,0.400642,0.856302
+pairwise assignment only,without_alpha_0p25_0p35,profiled,700,0.3703958,0.2614519,0.5401834
+pairwise assignment only,without_alpha_0p25_0p35,profiled,800,0.1675232,0.1190577,0.241644
+pairwise assignment only,without_alpha_0p25_0p35,profiled,900,0.1100537,0.07821442,0.1583083
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1000,0.080946,0.05683611,0.1174059
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1100,0.05225642,0.03643661,0.07662709
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1200,0.0429345,0.02972711,0.06364229
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1300,0.04126741,0.02729205,0.06347405
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1400,0.05252222,0.0356442,0.07994784
+pairwise assignment only,without_alpha_0p25_0p35,profiled,1500,0.03795488,0.02557043,0.05792513
+pairwise assignment only,without_alpha_0p35_0p50,frozen,500,0.5351122,0.3860817,0.7462773
+pairwise assignment only,without_alpha_0p35_0p50,frozen,600,0.2760793,0.1985331,0.3850253
+pairwise assignment only,without_alpha_0p35_0p50,frozen,700,0.1791806,0.1288517,0.2498886
+pairwise assignment only,without_alpha_0p35_0p50,frozen,800,0.09281693,0.06674616,0.1298142
+pairwise assignment only,without_alpha_0p35_0p50,frozen,900,0.05860998,0.04214739,0.08173855
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1000,0.03949775,0.02840347,0.05539916
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1100,0.02685399,0.01924722,0.03766515
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1200,0.02233587,0.01595575,0.03150613
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1300,0.01789125,0.01271519,0.02523672
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1400,0.01467533,0.01042966,0.02081746
+pairwise assignment only,without_alpha_0p35_0p50,frozen,1500,0.01229308,0.008677335,0.01753616
+pairwise assignment only,without_alpha_0p35_0p50,profiled,500,1.929419,1.247987,3.029196
+pairwise assignment only,without_alpha_0p35_0p50,profiled,600,0.5124723,0.3585805,0.7555579
+pairwise assignment only,without_alpha_0p35_0p50,profiled,700,0.308886,0.2195233,0.4480154
+pairwise assignment only,without_alpha_0p35_0p50,profiled,800,0.1465828,0.1041754,0.2096857
+pairwise assignment only,without_alpha_0p35_0p50,profiled,900,0.08804294,0.06310353,0.1241901
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1000,0.05607705,0.04019243,0.07910018
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1100,0.03399087,0.02428156,0.04821722
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1200,0.0271753,0.01931331,0.03865743
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1300,0.02148256,0.01529505,0.03055938
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1400,0.01699248,0.01203548,0.02423989
+pairwise assignment only,without_alpha_0p35_0p50,profiled,1500,0.01409863,0.009917828,0.02033657
+original classification,bins_qcd_neff4,frozen,500,0.2210792,0.1552304,0.3162522
+original classification,bins_qcd_neff4,frozen,600,0.166079,0.11683,0.2382368
+original classification,bins_qcd_neff4,frozen,700,0.06852991,0.04879159,0.09721204
+original classification,bins_qcd_neff4,frozen,800,0.03721167,0.02658236,0.05234105
+original classification,bins_qcd_neff4,frozen,900,0.01983526,0.01426385,0.02766261
+original classification,bins_qcd_neff4,frozen,1000,0.01112398,0.007972956,0.01560239
+original classification,bins_qcd_neff4,frozen,1100,0.007590487,0.005458442,0.01064634
+original classification,bins_qcd_neff4,frozen,1200,0.005366812,0.003833812,0.007570223
+original classification,bins_qcd_neff4,frozen,1300,0.00395044,0.002807552,0.005588089
+original classification,bins_qcd_neff4,frozen,1400,0.002984217,0.002106474,0.00424511
+original classification,bins_qcd_neff4,frozen,1500,0.002487428,0.001755805,0.003548332
+original classification,bins_qcd_neff4,profiled,500,0.4044745,0.2530928,0.6785575
+original classification,bins_qcd_neff4,profiled,600,0.2674519,0.1788617,0.4049755
+original classification,bins_qcd_neff4,profiled,700,0.1106507,0.07730491,0.1609314
+original classification,bins_qcd_neff4,profiled,800,0.05914249,0.04160442,0.0846029
+original classification,bins_qcd_neff4,profiled,900,0.0392866,0.02867006,0.05400683
+original classification,bins_qcd_neff4,profiled,1000,0.02066317,0.01468518,0.0291467
+original classification,bins_qcd_neff4,profiled,1100,0.01439471,0.01038573,0.02001774
+original classification,bins_qcd_neff4,profiled,1200,0.008903324,0.006381331,0.01248772
+original classification,bins_qcd_neff4,profiled,1300,0.005876688,0.004212033,0.00826601
+original classification,bins_qcd_neff4,profiled,1400,0.004055025,0.002881879,0.005719865
+original classification,bins_qcd_neff4,profiled,1500,0.003255745,0.002313836,0.004618387
+original classification,bound95_100-200,frozen,500,0.162041,0.1074471,0.2460084
+original classification,bound95_100-200,frozen,600,0.1505495,0.1059057,0.2165602
+original classification,bound95_100-200,frozen,700,0.05666254,0.03985987,0.0812812
+original classification,bound95_100-200,frozen,800,0.03084465,0.02154927,0.04449189
+original classification,bound95_100-200,frozen,900,0.0196433,0.0140323,0.0277864
+original classification,bound95_100-200,frozen,1000,0.01002682,0.007077647,0.01430333
+original classification,bound95_100-200,frozen,1100,0.006894944,0.004866945,0.009780716
+original classification,bound95_100-200,frozen,1200,0.00473086,0.003327974,0.006748604
+original classification,bound95_100-200,frozen,1300,0.00347704,0.002437579,0.004973881
+original classification,bound95_100-200,frozen,1400,0.002685795,0.001882876,0.003863422
+original classification,bound95_100-200,frozen,1500,0.002295348,0.001609154,0.003310927
+original classification,bound95_100-200,profiled,500,0.3391556,0.1869765,0.639275
+original classification,bound95_100-200,profiled,600,0.3295697,0.2093605,0.537131
+original classification,bound95_100-200,profiled,700,0.1103164,0.07377547,0.1679206
+original classification,bound95_100-200,profiled,800,0.05489782,0.03644218,0.08422037
+original classification,bound95_100-200,profiled,900,0.04478929,0.03178224,0.06353515
+original classification,bound95_100-200,profiled,1000,0.02017555,0.01399814,0.02934349
+original classification,bound95_100-200,profiled,1100,0.01548338,0.01091322,0.02196371
+original classification,bound95_100-200,profiled,1200,0.009865007,0.006868295,0.0140725
+original classification,bound95_100-200,profiled,1300,0.006301116,0.004356631,0.009063932
+original classification,bound95_100-200,profiled,1400,0.004300784,0.003010864,0.006203669
+original classification,bound95_100-200,profiled,1500,0.003495844,0.002442333,0.005014714
+original classification,bound95_200-300,frozen,500,0.1645533,0.107727,0.2471988
+original classification,bound95_200-300,frozen,600,0.1540005,0.1087046,0.2196827
+original classification,bound95_200-300,frozen,700,0.05933687,0.04174116,0.08464444
+original classification,bound95_200-300,frozen,800,0.02971274,0.02083011,0.04238541
+original classification,bound95_200-300,frozen,900,0.01740384,0.01247395,0.02441045
+original classification,bound95_200-300,frozen,1000,0.009752531,0.006920344,0.0138343
+original classification,bound95_200-300,frozen,1100,0.006894944,0.004892616,0.009780716
+original classification,bound95_200-300,frozen,1200,0.004901482,0.003448,0.006991996
+original classification,bound95_200-300,frozen,1300,0.003591309,0.002517687,0.005151657
+original classification,bound95_200-300,frozen,1400,0.002764789,0.00193159,0.003966032
+original classification,bound95_200-300,frozen,1500,0.002352972,0.001643878,0.003375288
+original classification,bound95_200-300,profiled,500,0.3366434,0.1873277,0.6345396
+original classification,bound95_200-300,profiled,600,0.3295697,0.2093605,0.537131
+original classification,bound95_200-300,profiled,700,0.1099821,0.0735519,0.1674117
+original classification,bound95_200-300,profiled,800,0.05489782,0.03644218,0.08400155
+original classification,bound95_200-300,profiled,900,0.04440538,0.03150982,0.06299057
+original classification,bound95_200-300,profiled,1000,0.01993173,0.01382898,0.02898889
+original classification,bound95_200-300,profiled,1100,0.01518097,0.01064262,0.02147422
+original classification,bound95_200-300,profiled,1200,0.009616831,0.006732486,0.01371847
+original classification,bound95_200-300,profiled,1300,0.006170523,0.004281214,0.008876079
+original classification,bound95_200-300,profiled,1400,0.004248121,0.002957661,0.006093839
+original classification,bound95_200-300,profiled,1500,0.003457428,0.002415494,0.004959607
+original classification,boundsim95_100-200,profiled,500,0.2625316,0.1561986,0.4613594
+original classification,boundsim95_100-200,profiled,600,0.2286282,0.1528979,0.3534793
+original classification,boundsim95_100-200,profiled,700,0.08056443,0.05507334,0.1194216
+original classification,boundsim95_100-200,profiled,800,0.03989996,0.02733381,0.05914416
+original classification,boundsim95_100-200,profiled,900,0.02648966,0.01892304,0.03778768
+original classification,boundsim95_100-200,profiled,1000,0.0137145,0.009614545,0.01972782
+original classification,boundsim95_100-200,profiled,1100,0.009707356,0.006828744,0.01384761
+original classification,boundsim95_100-200,profiled,1200,0.006452583,0.004508026,0.009256093
+original classification,boundsim95_100-200,profiled,1300,0.004472813,0.003114098,0.006451812
+original classification,boundsim95_100-200,profiled,1400,0.003300193,0.002305643,0.004760366
+original classification,boundsim95_100-200,profiled,1500,0.002765943,0.001932395,0.003989736
+original classification,boundsim95_200-300,profiled,500,0.2700684,0.1599905,0.4702982
+original classification,boundsim95_200-300,profiled,600,0.2415694,0.1615525,0.3677101
+original classification,boundsim95_200-300,profiled,700,0.08591311,0.05885551,0.12735
+original classification,boundsim95_200-300,profiled,800,0.04103187,0.02810924,0.06016779
+original classification,boundsim95_200-300,profiled,900,0.02648966,0.01898609,0.03725974
+original classification,boundsim95_200-300,profiled,1000,0.01438498,0.01013902,0.02057761
+original classification,boundsim95_200-300,profiled,1100,0.01043314,0.007378466,0.01479977
+original classification,boundsim95_200-300,profiled,1200,0.006917914,0.004849802,0.0099236
+original classification,boundsim95_200-300,profiled,1300,0.004717675,0.003284577,0.006805013
+original classification,boundsim95_200-300,profiled,1400,0.003440627,0.002395461,0.00494922
+original classification,boundsim95_200-300,profiled,1500,0.002861982,0.001999492,0.004128269
+original classification,fill_carried_slope,frozen,500,0.1746024,0.1149238,0.2678627
+original classification,fill_carried_slope,frozen,600,0.1561574,0.1102271,0.2215146
+original classification,fill_carried_slope,frozen,700,0.06518699,0.04585648,0.09298967
+original classification,fill_carried_slope,frozen,800,0.03353295,0.02350826,0.04810229
+original classification,fill_carried_slope,frozen,900,0.01932338,0.01389575,0.02710278
+original classification,fill_carried_slope,frozen,1000,0.01069731,0.007590753,0.01513186
+original classification,fill_carried_slope,frozen,1100,0.007409041,0.005257417,0.01045091
+original classification,fill_carried_slope,frozen,1200,0.005211702,0.003666227,0.007392979
+original classification,fill_carried_slope,frozen,1300,0.003770875,0.00263448,0.005379178
+original classification,fill_carried_slope,frozen,1400,0.002870115,0.002012093,0.004128559
+original classification,fill_carried_slope,frozen,1500,0.0024202,0.001696681,0.003481372
+original classification,fill_carried_slope,profiled,500,0.3492047,0.1906623,0.669352
+original classification,fill_carried_slope,profiled,600,0.4003151,0.2816059,0.5726477
+original classification,fill_carried_slope,profiled,700,0.1450828,0.1032954,0.2075399
+original classification,fill_carried_slope,profiled,800,0.06338717,0.04207757,0.09623349
+original classification,fill_carried_slope,profiled,900,0.04990806,0.03606942,0.06860802
+original classification,fill_carried_slope,profiled,1000,0.02657565,0.01914423,0.03653322
+original classification,fill_carried_slope,profiled,1100,0.01747929,0.01250936,0.02423759
+original classification,fill_carried_slope,profiled,1200,0.0104234,0.007371581,0.01461977
+original classification,fill_carried_slope,profiled,1300,0.006692895,0.004701448,0.00952078
+original classification,fill_carried_slope,profiled,1400,0.004739639,0.003329377,0.006761126
+original classification,fill_carried_slope,profiled,1500,0.003659112,0.002561646,0.005248918
+original classification,fill_constant,frozen,500,0.1746024,0.1140713,0.2650788
+original classification,fill_constant,frozen,600,0.19153,0.1372765,0.2686382
+original classification,fill_constant,frozen,700,0.06953279,0.04908122,0.09918898
+original classification,fill_constant,frozen,800,0.03480635,0.02440098,0.04979023
+original classification,fill_constant,frozen,900,0.01938736,0.01394177,0.02719253
+original classification,fill_constant,frozen,1000,0.01130684,0.008077103,0.015949
+original classification,fill_constant,frozen,1100,0.007741692,0.005511892,0.01092014
+original classification,fill_constant,frozen,1200,0.005397834,0.003817426,0.00767853
+original classification,fill_constant,frozen,1300,0.003917792,0.002746567,0.005619989
+original classification,fill_constant,frozen,1400,0.00303688,0.002129004,0.00435634
+original classification,fill_constant,frozen,1500,0.002525844,0.001770742,0.003643405
+original classification,fill_constant,profiled,500,0.3554854,0.1931476,0.6927266
+original classification,fill_constant,profiled,600,0.5435312,0.3763317,0.7926831
+original classification,fill_constant,profiled,700,0.1651404,0.1161698,0.2368903
+original classification,fill_constant,profiled,800,0.06904674,0.0449811,0.1081284
+original classification,fill_constant,profiled,900,0.05502684,0.03951024,0.07674143
+original classification,fill_constant,profiled,1000,0.03169572,0.02275809,0.04357173
+original classification,fill_constant,profiled,1100,0.01929375,0.01376257,0.0267536
+original classification,fill_constant,profiled,1200,0.01147815,0.008090192,0.01605339
+original classification,fill_constant,profiled,1300,0.00734586,0.00514264,0.01047892
+original classification,fill_constant,profiled,1400,0.005143386,0.00358097,0.007378078
+original classification,fill_constant,profiled,1500,0.003860795,0.002687994,0.005569007
+original classification,fill_free_slope,frozen,500,0.1746024,0.1149238,0.2678627
+original classification,fill_free_slope,frozen,600,0.1561574,0.1102271,0.2215146
+original classification,fill_free_slope,frozen,700,0.06518699,0.04585648,0.09298967
+original classification,fill_free_slope,frozen,800,0.03353295,0.02350826,0.04810229
+original classification,fill_free_slope,frozen,900,0.01932338,0.01389575,0.02710278
+original classification,fill_free_slope,frozen,1000,0.01069731,0.007590753,0.01513186
+original classification,fill_free_slope,frozen,1100,0.007409041,0.005257417,0.01045091
+original classification,fill_free_slope,frozen,1200,0.005211702,0.003666227,0.007392979
+original classification,fill_free_slope,frozen,1300,0.003770875,0.00263448,0.005379178
+original classification,fill_free_slope,frozen,1400,0.002870115,0.002012093,0.004128559
+original classification,fill_free_slope,frozen,1500,0.0024202,0.001696681,0.003481372
+original classification,fill_free_slope,profiled,500,0.3492047,0.1906623,0.669352
+original classification,fill_free_slope,profiled,600,0.4003151,0.2816059,0.5726477
+original classification,fill_free_slope,profiled,700,0.1450828,0.1032954,0.2075399
+original classification,fill_free_slope,profiled,800,0.06338717,0.04207757,0.09623349
+original classification,fill_free_slope,profiled,900,0.04990806,0.03606942,0.06860802
+original classification,fill_free_slope,profiled,1000,0.02657565,0.01914423,0.03653322
+original classification,fill_free_slope,profiled,1100,0.01747929,0.01250936,0.02423759
+original classification,fill_free_slope,profiled,1200,0.0104234,0.007371581,0.01461977
+original classification,fill_free_slope,profiled,1300,0.006692895,0.004701448,0.00952078
+original classification,fill_free_slope,profiled,1400,0.004739639,0.003329377,0.006761126
+original classification,fill_free_slope,profiled,1500,0.003659112,0.002561646,0.005248918
+original classification,fillsim_carried_slope,profiled,500,0.314033,0.1772186,0.5693898
+original classification,fillsim_carried_slope,profiled,600,0.2562361,0.17366,0.3859499
+original classification,fillsim_carried_slope,profiled,700,0.1022934,0.06982725,0.1516307
+original classification,fillsim_carried_slope,profiled,800,0.05037016,0.03413759,0.07466426
+original classification,fillsim_carried_slope,profiled,900,0.03647128,0.0263139,0.05057276
+original classification,fillsim_carried_slope,profiled,1000,0.01871267,0.0130734,0.02691751
+original classification,fillsim_carried_slope,profiled,1100,0.01348748,0.009538539,0.01907869
+original classification,fillsim_carried_slope,profiled,1200,0.00837595,0.005851764,0.01194835
+original classification,fillsim_carried_slope,profiled,1300,0.005403288,0.003761921,0.00777244
+original classification,fillsim_carried_slope,profiled,1400,0.003809265,0.002661301,0.005479494
+original classification,fillsim_carried_slope,profiled,1500,0.003111686,0.002173945,0.00447605
+original classification,fillsim_constant,profiled,500,0.303984,0.1746646,0.5463226
+original classification,fillsim_constant,profiled,600,0.3088638,0.2088469,0.4602945
+original classification,fillsim_constant,profiled,700,0.1063049,0.07256558,0.157577
+original classification,fillsim_constant,profiled,800,0.05192654,0.0351924,0.0769713
+original classification,fillsim_constant,profiled,900,0.03570346,0.02588741,0.04950807
+original classification,fillsim_constant,profiled,1000,0.02005364,0.01415529,0.02828691
+original classification,fillsim_constant,profiled,1100,0.01397133,0.009880728,0.01959606
+original classification,fillsim_constant,profiled,1200,0.00853106,0.006012981,0.01216961
+original classification,fillsim_constant,profiled,1300,0.00556653,0.003875574,0.007985068
+original classification,fillsim_constant,profiled,1400,0.003984808,0.002783942,0.005732005
+original classification,fillsim_constant,profiled,1500,0.003207725,0.002241042,0.004626986
+original classification,fillsim_free_slope,profiled,500,0.314033,0.1772186,0.5693898
+original classification,fillsim_free_slope,profiled,600,0.2562361,0.17366,0.3859499
+original classification,fillsim_free_slope,profiled,700,0.1022934,0.06982725,0.1516307
+original classification,fillsim_free_slope,profiled,800,0.05037016,0.03413759,0.07466426
+original classification,fillsim_free_slope,profiled,900,0.03647128,0.0263139,0.05057276
+original classification,fillsim_free_slope,profiled,1000,0.01871267,0.0130734,0.02691751
+original classification,fillsim_free_slope,profiled,1100,0.01348748,0.009538539,0.01907869
+original classification,fillsim_free_slope,profiled,1200,0.00837595,0.005851764,0.01194835
+original classification,fillsim_free_slope,profiled,1300,0.005403288,0.003761921,0.00777244
+original classification,fillsim_free_slope,profiled,1400,0.003809265,0.002661301,0.005479494
+original classification,fillsim_free_slope,profiled,1500,0.003111686,0.002173945,0.00447605
+original classification,no_signal_mcstat,profiled,500,0.218567,0.1376182,0.3440223
+original classification,no_signal_mcstat,profiled,600,0.2148242,0.1524382,0.3047356
+original classification,no_signal_mcstat,profiled,700,0.09259895,0.06469323,0.1324621
+original classification,no_signal_mcstat,profiled,800,0.04754038,0.03268401,0.06876416
+original classification,no_signal_mcstat,profiled,900,0.0359594,0.02615748,0.04957629
+original classification,no_signal_mcstat,profiled,1000,0.01822504,0.01277666,0.02599814
+original classification,no_signal_mcstat,profiled,1100,0.01330603,0.009410218,0.01876899
+original classification,no_signal_mcstat,profiled,1200,0.008282883,0.005806714,0.01181559
+original classification,no_signal_mcstat,profiled,1300,0.005354316,0.003727825,0.007680652
+original classification,no_signal_mcstat,profiled,1400,0.003774157,0.002636773,0.005413948
+original classification,no_signal_mcstat,profiled,1500,0.003092478,0.002160525,0.004436093
+original classification,noevent_1000-1100_2_16,profiled,500,0.2926788,0.1590226,0.5470041
+original classification,noevent_1000-1100_2_16,profiled,600,0.2527852,0.1703029,0.380752
+original classification,noevent_1000-1100_2_16,profiled,700,0.1012906,0.06889538,0.1505479
+original classification,noevent_1000-1100_2_16,profiled,800,0.05008718,0.03394581,0.07444444
+original classification,noevent_1000-1100_2_16,profiled,900,0.03672722,0.02641114,0.05092765
+original classification,noevent_1000-1100_2_16,profiled,1000,0.01859076,0.01294341,0.02674215
+original classification,noevent_1000-1100_2_16,profiled,1100,0.013427,0.009463804,0.01904666
+original classification,noevent_1000-1100_2_16,profiled,1200,0.008344928,0.005861924,0.01193736
+original classification,noevent_1000-1100_2_16,profiled,1300,0.005386964,0.003750555,0.007727485
+original classification,noevent_1000-1100_2_16,profiled,1400,0.003774157,0.002636773,0.005444036
+original classification,noevent_1000-1100_2_16,profiled,1500,0.003082874,0.002153816,0.004434605
+original classification,noevent_700-800_1_6,profiled,500,0.314033,0.1788094,0.5718933
+original classification,noevent_700-800_1_6,profiled,600,0.2501969,0.1564036,0.3967994
+original classification,noevent_700-800_1_6,profiled,700,0.09961909,0.06775849,0.1488577
+original classification,noevent_700-800_1_6,profiled,800,0.04923825,0.03337045,0.07337894
+original classification,noevent_700-800_1_6,profiled,900,0.03570346,0.02558995,0.0497927
+original classification,noevent_700-800_1_6,profiled,1000,0.01712788,0.0117336,0.02511576
+original classification,noevent_700-800_1_6,profiled,1100,0.01270121,0.008842941,0.01821962
+original classification,noevent_700-800_1_6,profiled,1200,0.008251861,0.005776907,0.01177133
+original classification,noevent_700-800_1_6,profiled,1300,0.005223723,0.003624308,0.007534963
+original classification,noevent_700-800_1_6,profiled,1400,0.003633723,0.002521139,0.005241467
+original classification,noevent_700-800_1_6,profiled,1500,0.00302525,0.002113557,0.004363774
+original classification,noevent_700-800_1_9,profiled,500,0.314033,0.1788094,0.5718933
+original classification,noevent_700-800_1_9,profiled,600,0.2527852,0.1703029,0.380752
+original classification,noevent_700-800_1_9,profiled,700,0.1012906,0.06889538,0.1509516
+original classification,noevent_700-800_1_9,profiled,800,0.04768187,0.03219923,0.07143961
+original classification,noevent_700-800_1_9,profiled,900,0.03493564,0.02487331,0.0490004
+original classification,noevent_700-800_1_9,profiled,1000,0.01852981,0.01290097,0.02672834
+original classification,noevent_700-800_1_9,profiled,1100,0.01294314,0.009091956,0.01846348
+original classification,noevent_700-800_1_9,profiled,1200,0.007972663,0.00553157,0.01150017
+original classification,noevent_700-800_1_9,profiled,1300,0.005240047,0.003648268,0.00755851
+original classification,noevent_700-800_1_9,profiled,1400,0.003651278,0.002542122,0.005266788
+original classification,noevent_700-800_1_9,profiled,1500,0.003015646,0.002106848,0.004349921
+original classification,nominal,frozen,500,0.1746024,0.1134319,0.2664707
+original classification,nominal,frozen,600,0.1531378,0.1080956,0.218452
+original classification,nominal,frozen,700,0.06435126,0.04526858,0.092054
+original classification,nominal,frozen,800,0.03353295,0.02342742,0.04783497
+original classification,nominal,frozen,900,0.01938736,0.01389562,0.02711525
+original classification,nominal,frozen,1000,0.01060588,0.007525874,0.0150448
+original classification,nominal,frozen,1100,0.007348559,0.005231991,0.0103656
+original classification,nominal,frozen,1200,0.00518068,0.003663851,0.007390274
+original classification,nominal,frozen,1300,0.003738227,0.002620683,0.005362406
+original classification,nominal,frozen,1400,0.002852561,0.00199291,0.004091937
+original classification,nominal,frozen,1500,0.002410596,0.001684136,0.003457949
+original classification,nominal,profiled,500,0.314033,0.1788094,0.5718933
+original classification,nominal,profiled,600,0.2527852,0.1703029,0.380752
+original classification,nominal,profiled,700,0.1012906,0.06889538,0.1505479
+original classification,nominal,profiled,800,0.05008718,0.03394581,0.07444444
+original classification,nominal,profiled,900,0.03672722,0.02641114,0.05092765
+original classification,nominal,profiled,1000,0.01859076,0.01294341,0.02674215
+original classification,nominal,profiled,1100,0.013427,0.009463804,0.01904666
+original classification,nominal,profiled,1200,0.008344928,0.005861924,0.01193736
+original classification,nominal,profiled,1300,0.00537064,0.00373919,0.007746884
+original classification,nominal,profiled,1400,0.003774157,0.002636773,0.005444036
+original classification,nominal,profiled,1500,0.003102082,0.002167235,0.00444987
+original classification,qcd_mcstat_1e-4,profiled,500,0.2436896,0.1438132,0.4165912
+original classification,qcd_mcstat_1e-4,profiled,600,0.1734123,0.1161304,0.266037
+original classification,qcd_mcstat_1e-4,profiled,700,0.06786133,0.04682034,0.1005916
+original classification,qcd_mcstat_1e-4,profiled,800,0.03438188,0.02380542,0.05014236
+original classification,qcd_mcstat_1e-4,profiled,900,0.01951533,0.01391647,0.02752759
+original classification,qcd_mcstat_1e-4,profiled,1000,0.01066683,0.007569127,0.01517378
+original classification,qcd_mcstat_1e-4,profiled,1100,0.0073788,0.005235958,0.01043767
+original classification,qcd_mcstat_1e-4,profiled,1200,0.005196191,0.003655316,0.0074124
+original classification,qcd_mcstat_1e-4,profiled,1300,0.003754551,0.002632127,0.005385823
+original classification,qcd_mcstat_1e-4,profiled,1400,0.002852561,0.00199291,0.004114678
+original classification,qcd_mcstat_1e-4,profiled,1500,0.002410596,0.001684136,0.003477166
+original classification,without_alpha_0p15_0p25,frozen,500,0.1796269,0.1157971,0.2741389
+original classification,without_alpha_0p15_0p25,frozen,600,0.1742751,0.1221755,0.2499939
+original classification,without_alpha_0p15_0p25,frozen,700,0.08323877,0.05966021,0.1174135
+original classification,without_alpha_0p15_0p25,frozen,800,0.04216379,0.03001957,0.05981079
+original classification,without_alpha_0p15_0p25,frozen,900,0.02105097,0.01513809,0.02944197
+original classification,without_alpha_0p15_0p25,frozen,1000,0.01127636,0.008001648,0.01599591
+original classification,without_alpha_0p15_0p25,frozen,1100,0.007620728,0.005397628,0.01074951
+original classification,without_alpha_0p15_0p25,frozen,1200,0.005242724,0.00368805,0.007457883
+original classification,without_alpha_0p15_0p25,frozen,1300,0.003787199,0.002655015,0.005432656
+original classification,without_alpha_0p15_0p25,frozen,1400,0.002905223,0.002036706,0.004179061
+original classification,without_alpha_0p15_0p25,frozen,1500,0.002429804,0.001703414,0.003504872
+original classification,without_alpha_0p15_0p25,profiled,500,0.3253382,0.1827446,0.6054496
+original classification,without_alpha_0p15_0p25,profiled,600,0.2769421,0.1845238,0.4204495
+original classification,without_alpha_0p15_0p25,profiled,700,0.1370598,0.09740751,0.1944241
+original classification,without_alpha_0p15_0p25,profiled,800,0.06423611,0.04472298,0.09265742
+original classification,without_alpha_0p15_0p25,profiled,900,0.04120615,0.02992626,0.05680984
+original classification,without_alpha_0p15_0p25,profiled,1000,0.02035841,0.01412501,0.02944715
+original classification,without_alpha_0p15_0p25,profiled,1100,0.01433423,0.01013737,0.02027646
+original classification,without_alpha_0p15_0p25,profiled,1200,0.00853106,0.005972367,0.01216961
+original classification,without_alpha_0p15_0p25,profiled,1300,0.005484909,0.003818747,0.007889848
+original classification,without_alpha_0p15_0p25,profiled,1400,0.003879482,0.002710357,0.005580499
+original classification,without_alpha_0p15_0p25,profiled,1500,0.003140498,0.002194074,0.004517495
+original classification,without_alpha_0p25_0p35,frozen,500,0.180883,0.1166068,0.277498
+original classification,without_alpha_0p25_0p35,frozen,600,0.2458832,0.1774039,0.340953
+original classification,without_alpha_0p25_0p35,frozen,700,0.07354429,0.05138091,0.1057909
+original classification,without_alpha_0p25_0p35,frozen,800,0.0367872,0.02570097,0.05277045
+original classification,without_alpha_0p25_0p35,frozen,900,0.02041112,0.01467797,0.02862844
+original classification,without_alpha_0p25_0p35,frozen,1000,0.01243448,0.008882636,0.01749004
+original classification,without_alpha_0p25_0p35,frozen,1100,0.008497717,0.006080245,0.01185107
+original classification,without_alpha_0p25_0p35,frozen,1200,0.006080319,0.004357983,0.008528197
+original classification,without_alpha_0p25_0p35,frozen,1300,0.004538109,0.003241823,0.006401286
+original classification,without_alpha_0p25_0p35,frozen,1400,0.003528398,0.002512131,0.005033283
+original classification,without_alpha_0p25_0p35,frozen,1500,0.002852379,0.002006536,0.004080306
+original classification,without_alpha_0p25_0p35,profiled,500,0.3303627,0.1830061,0.6174339
+original classification,without_alpha_0p25_0p35,profiled,600,0.3985896,0.283275,0.5685906
+original classification,without_alpha_0p25_0p35,profiled,700,0.1146622,0.07639834,0.1740786
+original classification,without_alpha_0p25_0p35,profiled,800,0.05687867,0.0382709,0.08476533
+original classification,without_alpha_0p25_0p35,profiled,900,0.04133411,0.03006714,0.05665675
+original classification,without_alpha_0p25_0p35,profiled,1000,0.02645374,0.01899425,0.03647108
+original classification,without_alpha_0p25_0p35,profiled,1100,0.01753977,0.01279994,0.02397188
+original classification,without_alpha_0p25_0p35,profiled,1200,0.01082669,0.007875519,0.01492648
+original classification,without_alpha_0p25_0p35,profiled,1300,0.007084674,0.005094704,0.009880415
+original classification,without_alpha_0p25_0p35,profiled,1400,0.004967844,0.003548806,0.007007454
+original classification,without_alpha_0p25_0p35,profiled,1500,0.003745548,0.002643876,0.005343048
+original classification,without_alpha_0p35_0p50,frozen,500,0.7159953,0.5054007,1.021372
+original classification,without_alpha_0p35_0p50,frozen,600,0.1669417,0.1170345,0.2394744
+original classification,without_alpha_0p35_0p50,frozen,700,0.08457594,0.05835244,0.1233451
+original classification,without_alpha_0p35_0p50,frozen,800,0.04923825,0.03380622,0.07220134
+original classification,without_alpha_0p35_0p50,frozen,900,0.04248584,0.02978469,0.06128373
+original classification,without_alpha_0p35_0p50,frozen,1000,0.01834695,0.01270311,0.0267571
+original classification,without_alpha_0p35_0p50,frozen,1100,0.01421326,0.009771618,0.02084186
+original classification,without_alpha_0p35_0p50,frozen,1200,0.01101282,0.007409995,0.01650002
+original classification,without_alpha_0p35_0p50,frozen,1300,0.007443805,0.004972229,0.01127141
+original classification,without_alpha_0p35_0p50,frozen,1400,0.005231157,0.003519792,0.007879312
+original classification,without_alpha_0p35_0p50,frozen,1500,0.005070895,0.00343672,0.00755707
+original classification,without_alpha_0p35_0p50,profiled,500,1.959566,1.133352,3.943538
+original classification,without_alpha_0p35_0p50,profiled,600,0.2864323,0.1881198,0.4531251
+original classification,without_alpha_0p35_0p50,profiled,700,0.1300397,0.08513218,0.2041628
+original classification,without_alpha_0p35_0p50,profiled,800,0.06932972,0.04550821,0.1066371
+original classification,without_alpha_0p35_0p50,profiled,900,0.05502684,0.0379653,0.08200558
+original classification,without_alpha_0p35_0p50,profiled,1000,0.02267463,0.01553345,0.03388201
+original classification,without_alpha_0p35_0p50,profiled,1100,0.01802363,0.01221523,0.02686031
+original classification,without_alpha_0p35_0p50,profiled,1200,0.01321539,0.008762937,0.02022144
+original classification,without_alpha_0p35_0p50,profiled,1300,0.008586494,0.005657422,0.01313857
+original classification,without_alpha_0p35_0p50,profiled,1400,0.005968434,0.003991463,0.00901361
+original classification,without_alpha_0p35_0p50,profiled,1500,0.005896836,0.003996489,0.008740946
+pairwise classification,bins_qcd_neff4,frozen,500,0.3152891,0.2267295,0.439708
+pairwise classification,bins_qcd_neff4,frozen,600,0.1065494,0.07662138,0.1485957
+pairwise classification,bins_qcd_neff4,frozen,700,0.06568843,0.04755034,0.09108661
+pairwise classification,bins_qcd_neff4,frozen,800,0.03466486,0.02492806,0.04806789
+pairwise classification,bins_qcd_neff4,frozen,900,0.01900346,0.01371093,0.02635107
+pairwise classification,bins_qcd_neff4,frozen,1000,0.01042302,0.007495361,0.01461922
+pairwise classification,bins_qcd_neff4,frozen,1100,0.006259884,0.004463949,0.008780053
+pairwise classification,bins_qcd_neff4,frozen,1200,0.004994548,0.003561633,0.007025213
+pairwise classification,bins_qcd_neff4,frozen,1300,0.00367293,0.002601472,0.005180897
+pairwise classification,bins_qcd_neff4,frozen,1400,0.002659464,0.00187724,0.003814944
+pairwise classification,bins_qcd_neff4,frozen,1500,0.002497032,0.001750544,0.003611798
+pairwise classification,bins_qcd_neff4,profiled,500,0.5552104,0.3745908,0.8871742
+pairwise classification,bins_qcd_neff4,profiled,600,0.1699613,0.1224294,0.2397411
+pairwise classification,bins_qcd_neff4,profiled,700,0.09761334,0.07192311,0.1326315
+pairwise classification,bins_qcd_neff4,profiled,800,0.04527655,0.03336051,0.06169971
+pairwise classification,bins_qcd_neff4,profiled,900,0.02514599,0.01858706,0.03406672
+pairwise classification,bins_qcd_neff4,profiled,1000,0.01408022,0.01037453,0.01918753
+pairwise classification,bins_qcd_neff4,profiled,1100,0.008830367,0.00650636,0.01203341
+pairwise classification,bins_qcd_neff4,profiled,1200,0.007228134,0.005325808,0.009849995
+pairwise classification,bins_qcd_neff4,profiled,1300,0.005419612,0.003967789,0.007428673
+pairwise classification,bins_qcd_neff4,profiled,1400,0.003791711,0.002744732,0.005272876
+pairwise classification,bins_qcd_neff4,profiled,1500,0.003505448,0.002529169,0.004916708
+pairwise classification,bound95_100-200,frozen,500,0.2725807,0.1934218,0.3910111
+pairwise classification,bound95_100-200,frozen,600,0.09101991,0.06393727,0.1320174
+pairwise classification,bound95_100-200,frozen,700,0.04128509,0.02858509,0.05988084
+pairwise classification,bound95_100-200,frozen,800,0.02129413,0.01474369,0.03088549
+pairwise classification,bound95_100-200,frozen,900,0.01084541,0.007562129,0.01564396
+pairwise classification,bound95_100-200,frozen,1000,0.006369622,0.004465422,0.009213255
+pairwise classification,bound95_100-200,frozen,1100,0.004158135,0.00291506,0.005997905
+pairwise classification,bound95_100-200,frozen,1200,0.003396913,0.002373216,0.004899879
+pairwise classification,bound95_100-200,frozen,1300,0.00264451,0.001831013,0.00385674
+pairwise classification,bound95_100-200,frozen,1400,0.001966073,0.001346875,0.002914331
+pairwise classification,bound95_100-200,frozen,1500,0.001949606,0.001330834,0.002897693
+pairwise classification,bound95_100-200,profiled,500,0.6632377,0.4114268,1.334736
+pairwise classification,bound95_100-200,profiled,600,0.1725496,0.1133936,0.2757181
+pairwise classification,bound95_100-200,profiled,700,0.07688722,0.05065903,0.117342
+pairwise classification,bound95_100-200,profiled,800,0.03565528,0.02407776,0.05342072
+pairwise classification,bound95_100-200,profiled,900,0.01887549,0.01288473,0.02782887
+pairwise classification,bound95_100-200,profiled,1000,0.01088017,0.007480115,0.01586758
+pairwise classification,bound95_100-200,profiled,1100,0.006864703,0.004762849,0.009984085
+pairwise classification,bound95_100-200,profiled,1200,0.005537433,0.003828616,0.008053692
+pairwise classification,bound95_100-200,profiled,1300,0.003999413,0.002720304,0.005928374
+pairwise classification,bound95_100-200,profiled,1400,0.002694573,0.001813047,0.004080121
+pairwise classification,bound95_100-200,profiled,1500,0.002593071,0.001740558,0.003926427
+pairwise classification,bound95_200-300,frozen,500,0.2801174,0.1977269,0.3995894
+pairwise classification,bound95_200-300,frozen,600,0.09231403,0.06506607,0.1335264
+pairwise classification,bound95_200-300,frozen,700,0.04262226,0.02951092,0.0618203
+pairwise classification,bound95_200-300,frozen,800,0.02228455,0.01542944,0.03241085
+pairwise classification,bound95_200-300,frozen,900,0.0112933,0.007889938,0.01629003
+pairwise classification,bound95_200-300,frozen,1000,0.006613435,0.004636347,0.009539554
+pairwise classification,bound95_200-300,frozen,1100,0.004279099,0.002999862,0.00617239
+pairwise classification,bound95_200-300,frozen,1200,0.003474468,0.002435775,0.005039448
+pairwise classification,bound95_200-300,frozen,1300,0.002693482,0.001868784,0.00392816
+pairwise classification,bound95_200-300,frozen,1400,0.001992404,0.001364913,0.002953363
+pairwise classification,bound95_200-300,frozen,1500,0.001968813,0.001343946,0.002926242
+pairwise classification,bound95_200-300,profiled,500,0.6632377,0.412874,1.334736
+pairwise classification,bound95_200-300,profiled,600,0.1734123,0.1139606,0.2757142
+pairwise classification,bound95_200-300,profiled,700,0.07688722,0.05065903,0.1176485
+pairwise classification,bound95_200-300,profiled,800,0.03579677,0.02417331,0.05334733
+pairwise classification,bound95_200-300,profiled,900,0.01893947,0.01292841,0.02784771
+pairwise classification,bound95_200-300,profiled,1000,0.01088017,0.007480115,0.01591095
+pairwise classification,bound95_200-300,profiled,1100,0.006864703,0.004762849,0.009984085
+pairwise classification,bound95_200-300,profiled,1200,0.005537433,0.003820505,0.008053692
+pairwise classification,bound95_200-300,profiled,1300,0.003999413,0.002730068,0.005928374
+pairwise classification,bound95_200-300,profiled,1400,0.002694573,0.001813047,0.00406938
+pairwise classification,bound95_200-300,profiled,1500,0.002593071,0.001740558,0.003926427
+pairwise classification,bound95_300-400,frozen,500,0.3793519,0.2709921,0.5335874
+pairwise classification,bound95_300-400,frozen,600,0.1673731,0.1203607,0.2334216
+pairwise classification,bound95_300-400,frozen,700,0.09828192,0.07091007,0.1362822
+pairwise classification,bound95_300-400,frozen,800,0.0577276,0.04165027,0.08004776
+pairwise classification,bound95_300-400,frozen,900,0.02930499,0.02121321,0.04051884
+pairwise classification,bound95_300-400,frozen,1000,0.01578691,0.01135262,0.02201671
+pairwise classification,bound95_300-400,frozen,1100,0.008769885,0.006274986,0.0122656
+pairwise classification,bound95_300-400,frozen,1200,0.006607694,0.0047517,0.009267887
+pairwise classification,bound95_300-400,frozen,1300,0.004848268,0.00345732,0.006800134
+pairwise classification,bound95_300-400,frozen,1400,0.003581061,0.002545036,0.005079858
+pairwise classification,bound95_300-400,frozen,1500,0.003399805,0.002399826,0.004836292
+pairwise classification,bound95_300-400,profiled,500,1.447064,1.042374,2.098855
+pairwise classification,bound95_300-400,profiled,600,0.5400802,0.4085543,0.7123028
+pairwise classification,bound95_300-400,profiled,700,0.2808055,0.2152488,0.3625146
+pairwise classification,bound95_300-400,profiled,800,0.1471488,0.1127955,0.1887932
+pairwise classification,bound95_300-400,profiled,900,0.07857321,0.06004971,0.1004969
+pairwise classification,bound95_300-400,profiled,1000,0.04839693,0.03687667,0.06247953
+pairwise classification,bound95_300-400,profiled,1100,0.03193448,0.02433289,0.04122681
+pairwise classification,bound95_300-400,profiled,1200,0.02494172,0.01894757,0.03160277
+pairwise classification,bound95_300-400,profiled,1300,0.02043782,0.0154793,0.02654777
+pairwise classification,bound95_300-400,profiled,1400,0.01425403,0.01014851,0.01976529
+pairwise classification,bound95_300-400,profiled,1500,0.01382971,0.009879332,0.0193423
+pairwise classification,boundsim95_100-200,profiled,500,0.5552104,0.346837,1.117336
+pairwise classification,boundsim95_100-200,profiled,600,0.1462358,0.09683301,0.2301737
+pairwise classification,boundsim95_100-200,profiled,700,0.06401697,0.04249564,0.09769998
+pairwise classification,boundsim95_100-200,profiled,800,0.02999572,0.02040236,0.04494124
+pairwise classification,boundsim95_100-200,profiled,900,0.01561227,0.01069532,0.02301777
+pairwise classification,boundsim95_100-200,profiled,1000,0.008990614,0.006181047,0.01318354
+pairwise classification,boundsim95_100-200,profiled,1100,0.005730667,0.003953824,0.008357575
+pairwise classification,boundsim95_100-200,profiled,1200,0.004591261,0.003167701,0.006714173
+pairwise classification,boundsim95_100-200,profiled,1300,0.003444392,0.002351201,0.005091932
+pairwise classification,boundsim95_100-200,profiled,1400,0.002431259,0.001637954,0.003652338
+pairwise classification,boundsim95_100-200,profiled,1500,0.002381784,0.001604622,0.003587509
+pairwise classification,boundsim95_200-300,profiled,500,0.5501858,0.3480301,1.028274
+pairwise classification,boundsim95_200-300,profiled,600,0.145373,0.09721998,0.2253389
+pairwise classification,boundsim95_200-300,profiled,700,0.06468555,0.04309935,0.09846251
+pairwise classification,boundsim95_200-300,profiled,800,0.03070316,0.02088355,0.04600118
+pairwise classification,boundsim95_200-300,profiled,900,0.0158682,0.01087065,0.02339512
+pairwise classification,boundsim95_200-300,profiled,1000,0.009142997,0.006285811,0.01337055
+pairwise classification,boundsim95_200-300,profiled,1100,0.005791148,0.004009692,0.008445781
+pairwise classification,boundsim95_200-300,profiled,1200,0.004637794,0.003217781,0.006782222
+pairwise classification,boundsim95_200-300,profiled,1300,0.003460716,0.002362344,0.005129859
+pairwise classification,boundsim95_200-300,profiled,1400,0.002448814,0.001653667,0.003668948
+pairwise classification,boundsim95_200-300,profiled,1500,0.002391388,0.001611093,0.003601974
+pairwise classification,boundsim95_300-400,profiled,500,0.6682622,0.4352841,1.121095
+pairwise classification,boundsim95_300-400,profiled,600,0.229491,0.1608846,0.3346885
+pairwise classification,boundsim95_300-400,profiled,700,0.1307083,0.09399444,0.1828092
+pairwise classification,boundsim95_300-400,profiled,800,0.0681978,0.0497685,0.09456622
+pairwise classification,boundsim95_300-400,profiled,900,0.03723909,0.02726336,0.05074683
+pairwise classification,boundsim95_300-400,profiled,1000,0.0211508,0.01548485,0.02890714
+pairwise classification,boundsim95_300-400,profiled,1100,0.01197543,0.008739272,0.01646248
+pairwise classification,boundsim95_300-400,profiled,1200,0.009275589,0.006714385,0.01275104
+pairwise classification,boundsim95_300-400,profiled,1300,0.006888784,0.004986632,0.009524847
+pairwise classification,boundsim95_300-400,profiled,1400,0.00482741,0.003471469,0.006770879
+pairwise classification,boundsim95_300-400,profiled,1500,0.004552281,0.003246251,0.006384985
+pairwise classification,fill_carried_slope,frozen,500,0.3240821,0.2330527,0.4545544
+pairwise classification,fill_carried_slope,frozen,600,0.1013729,0.07180064,0.1429928
+pairwise classification,fill_carried_slope,frozen,700,0.06602272,0.04747801,0.09155015
+pairwise classification,fill_carried_slope,frozen,800,0.03466486,0.02484555,0.04862059
+pairwise classification,fill_carried_slope,frozen,900,0.01887549,0.01352874,0.02639934
+pairwise classification,fill_carried_slope,frozen,1000,0.01081921,0.00766306,0.01526118
+pairwise classification,fill_carried_slope,frozen,1100,0.006320366,0.004476604,0.008965657
+pairwise classification,fill_carried_slope,frozen,1200,0.004916993,0.003470765,0.007014122
+pairwise classification,fill_carried_slope,frozen,1300,0.003623958,0.002540575,0.00519849
+pairwise classification,fill_carried_slope,frozen,1400,0.002659464,0.001851593,0.003857348
+pairwise classification,fill_carried_slope,frozen,1500,0.002545052,0.001755936,0.00371169
+pairwise classification,fill_carried_slope,profiled,500,0.7813141,0.5360328,1.198637
+pairwise classification,fill_carried_slope,profiled,600,0.2916088,0.2169179,0.397384
+pairwise classification,fill_carried_slope,profiled,700,0.1517687,0.1144564,0.1995602
+pairwise classification,fill_carried_slope,profiled,800,0.07498929,0.05672713,0.09860322
+pairwise classification,fill_carried_slope,profiled,900,0.03979848,0.03019865,0.05169636
+pairwise classification,fill_carried_slope,profiled,1000,0.02328417,0.01774167,0.03024504
+pairwise classification,fill_carried_slope,profiled,1100,0.01457615,0.01118567,0.01887564
+pairwise classification,fill_carried_slope,profiled,1200,0.01172633,0.008935028,0.01523195
+pairwise classification,fill_carried_slope,profiled,1300,0.009206811,0.006964674,0.01203261
+pairwise classification,fill_carried_slope,profiled,1400,0.00674082,0.005052324,0.008970963
+pairwise classification,fill_carried_slope,profiled,1500,0.006415451,0.004793576,0.008589093
+pairwise classification,fill_constant,frozen,500,0.351717,0.2508109,0.4933148
+pairwise classification,fill_constant,frozen,600,0.1324318,0.09491862,0.1857476
+pairwise classification,fill_constant,frozen,700,0.08089872,0.05865701,0.1121779
+pairwise classification,fill_constant,frozen,800,0.04584251,0.03296609,0.06356734
+pairwise classification,fill_constant,frozen,900,0.02386629,0.01721945,0.0330941
+pairwise classification,fill_constant,frozen,1000,0.01316592,0.009467824,0.01836143
+pairwise classification,fill_constant,frozen,1100,0.007530005,0.005397025,0.01056151
+pairwise classification,fill_constant,frozen,1200,0.00578561,0.004146754,0.008160964
+pairwise classification,fill_constant,frozen,1300,0.004260599,0.003027979,0.006009841
+pairwise classification,fill_constant,frozen,1400,0.003150982,0.002224189,0.004494897
+pairwise classification,fill_constant,frozen,1500,0.003006042,0.002121879,0.004312103
+pairwise classification,fill_constant,profiled,500,1.210911,0.8351622,1.881829
+pairwise classification,fill_constant,profiled,600,0.5780411,0.4211826,0.8061467
+pairwise classification,fill_constant,profiled,700,0.2547307,0.1926961,0.3369755
+pairwise classification,fill_constant,profiled,800,0.1335658,0.1007287,0.1766902
+pairwise classification,fill_constant,profiled,900,0.06884753,0.05245927,0.0891553
+pairwise classification,fill_constant,profiled,1000,0.04071682,0.03093151,0.05305153
+pairwise classification,fill_constant,profiled,1100,0.02673303,0.02016073,0.03493807
+pairwise classification,fill_constant,profiled,1200,0.02016432,0.01541062,0.02603176
+pairwise classification,fill_constant,profiled,1300,0.01593235,0.01213986,0.02056837
+pairwise classification,fill_constant,profiled,1400,0.0112347,0.008290254,0.01504117
+pairwise classification,fill_constant,profiled,1500,0.0106412,0.007840608,0.01424658
+pairwise classification,fill_free_slope,frozen,500,0.3240821,0.2330527,0.4545544
+pairwise classification,fill_free_slope,frozen,600,0.1009415,0.07173846,0.1423843
+pairwise classification,fill_free_slope,frozen,700,0.06618987,0.04759821,0.09178192
+pairwise classification,fill_free_slope,frozen,800,0.03466486,0.02484555,0.04862059
+pairwise classification,fill_free_slope,frozen,900,0.01874752,0.01343702,0.02622036
+pairwise classification,fill_free_slope,frozen,1000,0.01081921,0.007703011,0.01526118
+pairwise classification,fill_free_slope,frozen,1100,0.006290125,0.004478412,0.008922759
+pairwise classification,fill_free_slope,frozen,1200,0.004916993,0.003470765,0.006994523
+pairwise classification,fill_free_slope,frozen,1300,0.003607634,0.002537829,0.005203834
+pairwise classification,fill_free_slope,frozen,1400,0.002659464,0.001851593,0.003857348
+pairwise classification,fill_free_slope,frozen,1500,0.002545052,0.0017658,0.00371169
+pairwise classification,fill_free_slope,profiled,500,0.7813141,0.5360328,1.198637
+pairwise classification,fill_free_slope,profiled,600,0.2916088,0.2169179,0.397384
+pairwise classification,fill_free_slope,profiled,700,0.1517687,0.1144564,0.1995602
+pairwise classification,fill_free_slope,profiled,800,0.07498929,0.05672713,0.09860322
+pairwise classification,fill_free_slope,profiled,900,0.03979848,0.03019865,0.05169636
+pairwise classification,fill_free_slope,profiled,1000,0.02328417,0.01774167,0.03024504
+pairwise classification,fill_free_slope,profiled,1100,0.01457615,0.01118567,0.01887564
+pairwise classification,fill_free_slope,profiled,1200,0.01172633,0.008935028,0.01523195
+pairwise classification,fill_free_slope,profiled,1300,0.009206811,0.006964674,0.01203261
+pairwise classification,fill_free_slope,profiled,1400,0.00674082,0.005052324,0.008970963
+pairwise classification,fill_free_slope,profiled,1500,0.006415451,0.004793576,0.008589093
+pairwise classification,fillsim_carried_slope,profiled,500,0.5702839,0.3836294,0.9112604
+pairwise classification,fillsim_carried_slope,profiled,600,0.152275,0.1054326,0.2220771
+pairwise classification,fillsim_carried_slope,profiled,700,0.09393612,0.06777459,0.1302562
+pairwise classification,fillsim_carried_slope,profiled,800,0.04372017,0.03143988,0.06097295
+pairwise classification,fillsim_carried_slope,profiled,900,0.02380231,0.01705997,0.03310026
+pairwise classification,fillsim_carried_slope,profiled,1000,0.0138364,0.00988411,0.01940681
+pairwise classification,fillsim_carried_slope,profiled,1100,0.008346512,0.005962376,0.01174001
+pairwise classification,fillsim_carried_slope,profiled,1200,0.006607694,0.004664183,0.009320564
+pairwise classification,fillsim_carried_slope,profiled,1300,0.004880916,0.003409998,0.00700157
+pairwise classification,fillsim_carried_slope,profiled,1400,0.003414296,0.002360665,0.004993001
+pairwise classification,fillsim_carried_slope,profiled,1500,0.003246141,0.002231722,0.004772974
+pairwise classification,fillsim_constant,profiled,500,0.6230415,0.4115709,1.025364
+pairwise classification,fillsim_constant,profiled,600,0.1906673,0.1332076,0.2795882
+pairwise classification,fillsim_constant,profiled,700,0.1126565,0.08128127,0.1562147
+pairwise classification,fillsim_constant,profiled,800,0.05574675,0.04048649,0.07707881
+pairwise classification,fillsim_constant,profiled,900,0.03071265,0.0223784,0.0420979
+pairwise classification,fillsim_constant,profiled,1000,0.0174936,0.01276625,0.02411798
+pairwise classification,fillsim_constant,profiled,1100,0.01034242,0.007486637,0.01425882
+pairwise classification,fillsim_constant,profiled,1200,0.008096751,0.005841778,0.01119506
+pairwise classification,fillsim_constant,profiled,1300,0.005974633,0.004296455,0.008332332
+pairwise classification,fillsim_constant,profiled,1400,0.004195458,0.00297157,0.005951402
+pairwise classification,fillsim_constant,profiled,1500,0.003956835,0.002807749,0.005644451
+pairwise classification,fillsim_free_slope,profiled,500,0.5702839,0.3836294,0.9112604
+pairwise classification,fillsim_free_slope,profiled,600,0.1518436,0.1057178,0.221448
+pairwise classification,fillsim_free_slope,profiled,700,0.09427041,0.06801578,0.1307197
+pairwise classification,fillsim_free_slope,profiled,800,0.04372017,0.03143988,0.06097295
+pairwise classification,fillsim_free_slope,profiled,900,0.02361035,0.01692239,0.03283332
+pairwise classification,fillsim_free_slope,profiled,1000,0.0138364,0.00988411,0.01946196
+pairwise classification,fillsim_free_slope,profiled,1100,0.008316271,0.005910318,0.01166432
+pairwise classification,fillsim_free_slope,profiled,1200,0.006545649,0.004644758,0.00928523
+pairwise classification,fillsim_free_slope,profiled,1300,0.004864592,0.003398593,0.006978153
+pairwise classification,fillsim_free_slope,profiled,1400,0.003414296,0.002360665,0.004979391
+pairwise classification,fillsim_free_slope,profiled,1500,0.003246141,0.002231722,0.004772974
+pairwise classification,keep_zero_signal_categories,frozen,500,0.3115207,0.2240196,0.4356942
+pairwise classification,keep_zero_signal_categories,frozen,600,0.09274541,0.06581165,0.1319322
+pairwise classification,keep_zero_signal_categories,frozen,700,0.05164815,0.03595889,0.07449992
+pairwise classification,keep_zero_signal_categories,frozen,800,0.02709519,0.01886443,0.03919147
+pairwise classification,keep_zero_signal_categories,frozen,900,0.01516437,0.01055786,0.02193431
+pairwise classification,keep_zero_signal_categories,frozen,1000,0.008777278,0.006110987,0.01266079
+pairwise classification,keep_zero_signal_categories,frozen,1100,0.005367775,0.003750136,0.007742751
+pairwise classification,keep_zero_signal_categories,frozen,1200,0.004250019,0.002958982,0.006164325
+pairwise classification,keep_zero_signal_categories,frozen,1300,0.003085261,0.002133169,0.004499529
+pairwise classification,keep_zero_signal_categories,frozen,1400,0.002194277,0.001489146,0.003252602
+pairwise classification,keep_zero_signal_categories,frozen,1500,0.002122477,0.001443657,0.003154632
+pairwise classification,keep_zero_signal_categories,profiled,500,0.5501858,0.3712008,0.8747594
+pairwise classification,keep_zero_signal_categories,profiled,600,0.1436475,0.0993188,0.2100674
+pairwise classification,keep_zero_signal_categories,profiled,700,0.07187283,0.04835975,0.1068244
+pairwise classification,keep_zero_signal_categories,profiled,800,0.03367443,0.02298675,0.04911063
+pairwise classification,keep_zero_signal_categories,profiled,900,0.01855556,0.0127847,0.02706134
+pairwise classification,keep_zero_signal_categories,profiled,1000,0.01078874,0.0074594,0.01569123
+pairwise classification,keep_zero_signal_categories,profiled,1100,0.006804221,0.00473729,0.009868998
+pairwise classification,keep_zero_signal_categories,profiled,1200,0.005475389,0.003785718,0.00794163
+pairwise classification,keep_zero_signal_categories,profiled,1300,0.003934116,0.002685495,0.005815903
+pairwise classification,keep_zero_signal_categories,profiled,1400,0.002668241,0.001784419,0.004018978
+pairwise classification,keep_zero_signal_categories,profiled,1500,0.002564259,0.001721218,0.003872579
+pairwise classification,no_signal_mcstat,profiled,500,0.4597443,0.3387472,0.6210097
+pairwise classification,no_signal_mcstat,profiled,600,0.1302749,0.09244241,0.1827224
+pairwise classification,no_signal_mcstat,profiled,700,0.06685845,0.04563873,0.09670652
+pairwise classification,no_signal_mcstat,profiled,800,0.03240103,0.02252884,0.04673689
+pairwise classification,no_signal_mcstat,profiled,900,0.01810767,0.01256341,0.0261916
+pairwise classification,no_signal_mcstat,profiled,1000,0.01066683,0.007400829,0.01538638
+pairwise classification,no_signal_mcstat,profiled,1100,0.006743739,0.00469518,0.009727512
+pairwise classification,no_signal_mcstat,profiled,1200,0.005428856,0.003766633,0.007874137
+pairwise classification,no_signal_mcstat,profiled,1300,0.003901468,0.002663209,0.005767638
+pairwise classification,no_signal_mcstat,profiled,1400,0.002650687,0.001779232,0.003992537
+pairwise classification,no_signal_mcstat,profiled,1500,0.002554655,0.001725141,0.003847892
+pairwise classification,noevent_400-500_2_1,profiled,500,0.4773302,0.3298397,0.7341891
+pairwise classification,noevent_400-500_2_1,profiled,600,0.1160396,0.08190906,0.1673814
+pairwise classification,noevent_400-500_2_1,profiled,700,0.06150977,0.04252824,0.08897
+pairwise classification,noevent_400-500_2_1,profiled,800,0.03197656,0.0221088,0.04612462
+pairwise classification,noevent_400-500_2_1,profiled,900,0.01746782,0.01211947,0.02505722
+pairwise classification,noevent_400-500_2_1,profiled,1000,0.01054492,0.007316249,0.01525257
+pairwise classification,noevent_400-500_2_1,profiled,1100,0.00677398,0.004716235,0.009798134
+pairwise classification,noevent_400-500_2_1,profiled,1200,0.0054909,0.003796443,0.007964128
+pairwise classification,noevent_400-500_2_1,profiled,1300,0.003934116,0.002685495,0.005831584
+pairwise classification,noevent_400-500_2_1,profiled,1400,0.002668241,0.001784419,0.004018978
+pairwise classification,noevent_400-500_2_1,profiled,1500,0.002564259,0.001721218,0.003862358
+pairwise classification,noevent_600-700_1_0,profiled,500,0.5552104,0.3745908,0.882748
+pairwise classification,noevent_600-700_1_0,profiled,600,0.1281181,0.08536382,0.192975
+pairwise classification,noevent_600-700_1_0,profiled,700,0.07254142,0.0486325,0.1072398
+pairwise classification,noevent_600-700_1_0,profiled,800,0.03310848,0.02260042,0.04854918
+pairwise classification,noevent_600-700_1_0,profiled,900,0.01733985,0.01183648,0.02556482
+pairwise classification,noevent_600-700_1_0,profiled,1000,0.009508717,0.006444385,0.01413278
+pairwise classification,noevent_600-700_1_0,profiled,1100,0.00644133,0.004428414,0.009368327
+pairwise classification,noevent_600-700_1_0,profiled,1200,0.005165169,0.003551054,0.007553445
+pairwise classification,noevent_600-700_1_0,profiled,1300,0.003738227,0.002542651,0.005541215
+pairwise classification,noevent_600-700_1_0,profiled,1400,0.002615579,0.001755666,0.003950082
+pairwise classification,noevent_600-700_1_0,profiled,1500,0.002506636,0.001692713,0.003785555
+pairwise classification,nominal,frozen,500,0.3152891,0.2267295,0.439708
+pairwise classification,nominal,frozen,600,0.09274541,0.06603242,0.1323019
+pairwise classification,nominal,frozen,700,0.05164815,0.03595889,0.07449992
+pairwise classification,nominal,frozen,800,0.02716593,0.01884819,0.0392938
+pairwise classification,nominal,frozen,900,0.01516437,0.01055786,0.02193431
+pairwise classification,nominal,frozen,1000,0.008777278,0.006110987,0.01269578
+pairwise classification,nominal,frozen,1100,0.005367775,0.003750136,0.007742751
+pairwise classification,nominal,frozen,1200,0.004250019,0.002958982,0.006164325
+pairwise classification,nominal,frozen,1300,0.003085261,0.002133169,0.004499529
+pairwise classification,nominal,frozen,1400,0.002194277,0.001489146,0.003252602
+pairwise classification,nominal,frozen,1500,0.002122477,0.001443657,0.003154632
+pairwise classification,nominal,profiled,500,0.5552104,0.3745908,0.882748
+pairwise classification,nominal,profiled,600,0.1436475,0.0993188,0.21064
+pairwise classification,nominal,profiled,700,0.07220713,0.04840839,0.1070334
+pairwise classification,nominal,profiled,800,0.03367443,0.02312034,0.04924485
+pairwise classification,nominal,profiled,900,0.01855556,0.0127847,0.02706134
+pairwise classification,nominal,profiled,1000,0.01081921,0.007438209,0.01573556
+pairwise classification,nominal,profiled,1100,0.006804221,0.00473729,0.009868998
+pairwise classification,nominal,profiled,1200,0.005475389,0.003785718,0.00794163
+pairwise classification,nominal,profiled,1300,0.003934116,0.002685495,0.005815903
+pairwise classification,nominal,profiled,1400,0.002668241,0.001784419,0.004018978
+pairwise classification,nominal,profiled,1500,0.002564259,0.001721218,0.003872579
+pairwise classification,qcd_mcstat_1e-4,profiled,500,0.3818641,0.2503187,0.64367
+pairwise classification,qcd_mcstat_1e-4,profiled,600,0.1013729,0.06904728,0.1530947
+pairwise classification,qcd_mcstat_1e-4,profiled,700,0.05482393,0.03728991,0.08192171
+pairwise classification,qcd_mcstat_1e-4,profiled,800,0.02808561,0.01924029,0.04140771
+pairwise classification,qcd_mcstat_1e-4,profiled,900,0.0154843,0.01070594,0.0225205
+pairwise classification,qcd_mcstat_1e-4,profiled,1000,0.008868708,0.006140541,0.01289873
+pairwise classification,qcd_mcstat_1e-4,profiled,1100,0.005398016,0.00375825,0.007829406
+pairwise classification,qcd_mcstat_1e-4,profiled,1200,0.00426553,0.002969781,0.006203825
+pairwise classification,qcd_mcstat_1e-4,profiled,1300,0.003093423,0.002126729,0.004536094
+pairwise classification,qcd_mcstat_1e-4,profiled,1400,0.002203054,0.001498464,0.003274394
+pairwise classification,qcd_mcstat_1e-4,profiled,1500,0.002122477,0.001443657,0.003163092
+pairwise classification,without_alpha_0p15_0p25,frozen,500,0.3152891,0.2267295,0.439708
+pairwise classification,without_alpha_0p15_0p25,frozen,600,0.09274541,0.06603242,0.1323019
+pairwise classification,without_alpha_0p15_0p25,frozen,700,0.05164815,0.03595889,0.07449992
+pairwise classification,without_alpha_0p15_0p25,frozen,800,0.02716593,0.01884819,0.0392938
+pairwise classification,without_alpha_0p15_0p25,frozen,900,0.01522836,0.01060241,0.02196616
+pairwise classification,without_alpha_0p15_0p25,frozen,1000,0.008777278,0.006110987,0.01269578
+pairwise classification,without_alpha_0p15_0p25,frozen,1100,0.005367775,0.003750136,0.007742751
+pairwise classification,without_alpha_0p15_0p25,frozen,1200,0.004250019,0.002958982,0.006164325
+pairwise classification,without_alpha_0p15_0p25,frozen,1300,0.003085261,0.00212865,0.004511828
+pairwise classification,without_alpha_0p15_0p25,frozen,1400,0.002194277,0.001489146,0.003252602
+pairwise classification,without_alpha_0p15_0p25,frozen,1500,0.002122477,0.001443657,0.003154632
+pairwise classification,without_alpha_0p15_0p25,profiled,500,0.5552104,0.3745908,0.882748
+pairwise classification,without_alpha_0p15_0p25,profiled,600,0.1436475,0.0993188,0.21064
+pairwise classification,without_alpha_0p15_0p25,profiled,700,0.07220713,0.04840839,0.1070334
+pairwise classification,without_alpha_0p15_0p25,profiled,800,0.03367443,0.02312034,0.04924485
+pairwise classification,without_alpha_0p15_0p25,profiled,900,0.01861955,0.01275548,0.02715465
+pairwise classification,without_alpha_0p15_0p25,profiled,1000,0.01081921,0.007438209,0.01573556
+pairwise classification,without_alpha_0p15_0p25,profiled,1100,0.006834462,0.004741867,0.009885618
+pairwise classification,without_alpha_0p15_0p25,profiled,1200,0.005475389,0.003785718,0.00794163
+pairwise classification,without_alpha_0p15_0p25,profiled,1300,0.00395044,0.002686994,0.005840035
+pairwise classification,without_alpha_0p15_0p25,profiled,1400,0.002668241,0.001784419,0.004018978
+pairwise classification,without_alpha_0p15_0p25,profiled,1500,0.002564259,0.001721218,0.003872579
+pairwise classification,without_alpha_0p25_0p35,frozen,500,0.3152891,0.2267295,0.439708
+pairwise classification,without_alpha_0p25_0p35,frozen,600,0.09360815,0.06642385,0.1335326
+pairwise classification,without_alpha_0p25_0p35,frozen,700,0.06535413,0.04699722,0.09062306
+pairwise classification,without_alpha_0p25_0p35,frozen,800,0.03183507,0.02274156,0.04503226
+pairwise classification,without_alpha_0p25_0p35,frozen,900,0.01765978,0.01253128,0.02498061
+pairwise classification,without_alpha_0p25_0p35,frozen,1000,0.009935391,0.006965204,0.0141729
+pairwise classification,without_alpha_0p25_0p35,frozen,1100,0.005927233,0.004155285,0.008478863
+pairwise classification,without_alpha_0p25_0p35,frozen,1200,0.004591261,0.003218703,0.006622668
+pairwise classification,without_alpha_0p25_0p35,frozen,1300,0.003346447,0.00232989,0.004880442
+pairwise classification,without_alpha_0p25_0p35,frozen,1400,0.002466368,0.001689606,0.003646094
+pairwise classification,without_alpha_0p25_0p35,frozen,1500,0.00237218,0.001619291,0.003516309
+pairwise classification,without_alpha_0p25_0p35,profiled,500,0.5552104,0.3745908,0.882748
+pairwise classification,without_alpha_0p25_0p35,profiled,600,0.145373,0.1005118,0.2131702
+pairwise classification,without_alpha_0p25_0p35,profiled,700,0.09727904,0.07076243,0.1333406
+pairwise classification,without_alpha_0p25_0p35,profiled,800,0.04103187,0.02931134,0.05755091
+pairwise classification,without_alpha_0p25_0p35,profiled,900,0.0225866,0.01594324,0.03167975
+pairwise classification,without_alpha_0p25_0p35,profiled,1000,0.01267829,0.00890591,0.01803513
+pairwise classification,without_alpha_0p25_0p35,profiled,1100,0.007832415,0.005520552,0.01117299
+pairwise classification,without_alpha_0p25_0p35,profiled,1200,0.006111341,0.004254887,0.008766589
+pairwise classification,without_alpha_0p25_0p35,profiled,1300,0.004440164,0.003048548,0.006510911
+pairwise classification,without_alpha_0p25_0p35,profiled,1400,0.003133428,0.002111009,0.004682185
+pairwise classification,without_alpha_0p25_0p35,profiled,1500,0.002986834,0.002009696,0.004486946
+pairwise classification,without_alpha_0p35_0p50,frozen,600,0.647061,0.4268454,1.01073
+pairwise classification,without_alpha_0p35_0p50,frozen,700,0.1049678,0.06433632,0.1777704
+pairwise classification,without_alpha_0p35_0p50,frozen,800,0.06876376,0.0417938,0.1164563
+pairwise classification,without_alpha_0p35_0p50,frozen,900,0.0359594,0.0225701,0.05860644
+pairwise classification,without_alpha_0p35_0p50,frozen,1000,0.02224796,0.01428655,0.03555016
+pairwise classification,without_alpha_0p35_0p50,frozen,1100,0.01566483,0.01001998,0.02528069
+pairwise classification,without_alpha_0p35_0p50,frozen,1200,0.01420809,0.009123739,0.02281647
+pairwise classification,without_alpha_0p35_0p50,frozen,1300,0.01025156,0.006512341,0.01654448
+pairwise classification,without_alpha_0p35_0p50,frozen,1400,0.0068637,0.004273265,0.01140529
+pairwise classification,without_alpha_0p35_0p50,frozen,1500,0.006722778,0.004219585,0.01101034
+pairwise classification,without_alpha_0p35_0p50,profiled,600,3.975543,1.33881,8.0006
+pairwise classification,without_alpha_0p35_0p50,profiled,700,0.14642,0.07765158,0.2946637
+pairwise classification,without_alpha_0p35_0p50,profiled,800,0.08602545,0.04767524,0.1724365
+pairwise classification,without_alpha_0p35_0p50,profiled,900,0.04159005,0.02497586,0.07375132
+pairwise classification,without_alpha_0p35_0p50,profiled,1000,0.0257223,0.0159634,0.04274231
+pairwise classification,without_alpha_0p35_0p50,profiled,1100,0.01717688,0.01073765,0.02867947
+pairwise classification,without_alpha_0p35_0p50,profiled,1200,0.01557306,0.009813956,0.02562919
+pairwise classification,without_alpha_0p35_0p50,profiled,1300,0.01110041,0.006967229,0.01826838
+pairwise classification,without_alpha_0p35_0p50,profiled,1400,0.007127013,0.004402835,0.01207011
+pairwise classification,without_alpha_0p35_0p50,profiled,1500,0.007030105,0.004362921,0.01168181

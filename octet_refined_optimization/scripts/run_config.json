@@ -1,0 +1,13 @@
+{
+ "combine_version": "v10.1.0 (CMSSW_14_1_0_pre4)",
+ "combine_command": "combine -M AsymptoticLimits <workspace> -m <mass> -t -1 --expectSignal 0 --run blind --rMin 0 --rMax 100",
+ "frozen_option": "--freezeParameters rgx{prop_bin.*}",
+ "luminosity_fb": 355, "sqrt_s_TeV": 13.6,
+ "masses_GeV": [500,600,700,800,900,1000,1100,1200,1300,1400,1500],
+ "alpha_categories": [[0.15,0.25],[0.25,0.35],[0.35,0.50]], "mass_thresholds_GeV": [354,526,606],
+ "binning": "CMS-like variable mass bins, merged from the left until the weighted QCD content is non-zero; empty tail dropped",
+ "nuisances": {"lumi": "lnN 1.016 on signal and QCD", "qcd_norm": "lnN 1.20 on QCD, common to all categories", "MC statistics": "* autoMCStats 10 0 1"},
+ "data_obs": "equal to the QCD template (Asimov)",
+ "signal_Neff_minimum": 25, "QCD_Neff_minimum": null,
+ "refined_grid": {"dR_max": [2.5,3.0,3.5,"none"], "DP_min": ["none",0.3,0.5,0.6], "PS_min": [0.9982,0.9984,0.9986,0.9988,0.9991,0.9992,0.9993,0.9994,0.99955,0.9996,0.99965,0.9997,0.99975,0.99985,0.999925,0.999975]}
+}

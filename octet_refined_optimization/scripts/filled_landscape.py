@@ -1,0 +1,9 @@
+"""Phase 3.4/3.7: J of every eligible classification candidate after the empty (slice, category) cells are given their extrapolated yield (carried slope). Diagnostic; the nominal points are not changed by it."""
+from missing import *; from screen import many, strategy; import multiprocessing as mp; from concurrent.futures import ProcessPoolExecutor
+def mk(k): B,V=with_addition(k,extrapolated(k,'carried slope'),mcstat=False); P=get(k); return pack(B,V,P.sr),float(sum(b.sum() for b in B))
+if __name__=='__main__':
+    mp.set_start_method('fork'); K=[k for a in ARCH for k in strategy(1,a) if ok(k,25) and k[1][2]>=.99 and pt(k).J<.05]; print(len(K))
+    with ProcessPoolExecutor(8) as ex: T=list(ex.map(mk,K,chunksize=8))
+    L=many([t for t,_ in T]); F=many([t for t,_ in T],frozen=True); rows=[dict(cut(k),J_nominal_pb=pt(k).J,J_with_empty_slices_filled_pb=gm(l),J_filled_MC_statistics_frozen_pb=gm(f),ratio=gm(l)/pt(k).J,QCD_yield=float(sum(b.sum() for b in pt(k).b)),QCD_yield_filled=y,min_signal_Neff=pt(k).minsig,min_QCD_Neff=pt(k).minneff,nominal_choice=int(k in [x for _,x in five()])) for k,l,f,(_,y) in zip(K,L,F,T)]; rows.sort(key=lambda r:(r['architecture'],r['J_with_empty_slices_filled_pb'])); write('filled_background_landscape.csv',rows)
+    for a in ARCH:
+        x=[r for r in rows if r['architecture']==a]; fr=min(x,key=lambda r:r['J_filled_MC_statistics_frozen_pb']); print('  frozen best',fr['dR_max'],fr['DP_min'],fr['PS_min'],fr['J_filled_MC_statistics_frozen_pb']); print(a,[(r['dR_max'],r['DP_min'],r['PS_min'],round(r['J_nominal_pb'],4),round(r['J_with_empty_slices_filled_pb'],4),r['min_signal_Neff'],round(r['min_QCD_Neff'],1)) for r in x[:8]]); s=[r for r in x if r['nominal_choice']][0]; print('  nominal choice',round(s['J_nominal_pb'],4),round(s['J_with_empty_slices_filled_pb'],4),'rank',x.index(s)+1,'of',len(x))

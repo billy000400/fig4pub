@@ -1,0 +1,17 @@
+method,within,configurations,dR_values,DP_values,PS_values,QCD_yield_min,QCD_yield_max,signal_m1000_min,signal_m1000_max,max_of_min_QCD_Neff
+original assignment only,1%,1,1.4,0.7,none,17799.57,17799.57,232,232,5.66324
+original assignment only,2%,1,1.4,0.7,none,17799.57,17799.57,232,232,5.66324
+original assignment only,5%,3,1.4 1.6,0.7 0.6,none,17799.57,35606.37,232,422,9.002512
+original assignment only,10%,4,1.4 1.6,0.7 0.6,none,17799.57,69111.8,232,594,17.40124
+pairwise assignment only,1%,1,1.6,0.7,none,15222.44,15222.44,392,392,2.339167
+pairwise assignment only,2%,2,1.6,0.7 0.8,none,6802.02,15222.44,263,392,2.339167
+pairwise assignment only,5%,3,1.6,0.7 0.8 0.6,none,6802.02,25484.68,263,477,3.827528
+pairwise assignment only,10%,4,1.6,0.7 0.8 0.6 0.5,none,6802.02,37262.48,263,528,8.098171
+original classification,1%,2,3.0,0.3 none,0.99995,2601.653,2603.117,1593,1598,19.83139
+original classification,2%,4,3.0,0.3 none,0.99995 0.999975,1091.975,2603.117,1055,1598,19.83139
+original classification,5%,7,3.0,0.3 none 0.5,0.99995 0.999975 0.99998,796.6717,2603.117,736,1598,19.83139
+original classification,10%,21,3.0 3.5 none,0.3 none 0.5 0.6,0.99995 0.999975 0.99998 0.999925 0.9999,796.6717,5014.6,736,2394,39.53927
+pairwise classification,1%,2,none,0.3 none,0.9996,420.4889,428.1187,935,944,1.832043
+pairwise classification,2%,2,none,0.3 none,0.9996,420.4889,428.1187,935,944,1.832043
+pairwise classification,5%,2,none,0.3 none,0.9996,420.4889,428.1187,935,944,1.832043
+pairwise classification,10%,2,none,0.3 none,0.9996,420.4889,428.1187,935,944,1.832043

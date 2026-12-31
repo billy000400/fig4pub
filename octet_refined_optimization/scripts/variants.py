@@ -23,26 +23,37 @@ def bound_yield(k,s):
     if f is None: f=next(n[t] for t in range(s+1,20) if n[t].sum()>0)
     Y=np.zeros((20,3)); Y[s]=y*f/f.sum(); return Y
 def variants(k):
+    """fill_*, bound95_*: added yield Y enters with sumw2 = w*Y. For Y well below one event per bin Combine then sees an error above 100%, an extreme case.
+    fillsim_*, boundsim95_*: same added yield, sumw2 as simulated (no statistical term for the addition)."""
     P=get(k); E=edges_of(P); N=(E,P.b,P.v,P.sr); V={}
     V['nominal']=(N,{},('nominal','frozen')); V['no_signal_mcstat']=(N,dict(sig_err=0.),('nominal',)); V['qcd_mcstat_1e-4']=(N,dict(qcd_rel=1e-4),('nominal',))
     for c in range(3): V[f'without_{CH[c]}']=(N,dict(keep=tuple(x for x in range(3) if x!=c)),('nominal','frozen'))
     if any(P.sr[c][j].sum()==0 for c in range(3) for j in range(11)): V['keep_zero_signal_categories']=(N,dict(trim=False),('nominal','frozen'))
     V['bins_qcd_neff4']=(tuple(rebin(P)),{},('nominal','frozen'))
     for v in VARIANTS:
-        B,W=with_addition(k,extrapolated(k,v)); V['fill_'+v.replace(' ','_')]=((E,B,W,P.sr),{},('nominal','frozen'))
+        B,W=with_addition(k,extrapolated(k,v)); V['fill_'+v.replace(' ','_')]=((E,B,W,P.sr),{},('nominal','frozen')); V['fillsim_'+v.replace(' ','_')]=((E,B,P.v,P.sr),{},('nominal',))
         if k=='cms' or not k[1][2]: break                   # the three variants differ only for a classifier threshold
     n=np.stack([x.sum(1) for x in P.q],1).sum(1)
     for s in range(1,20):
-        if n[s]==0 and WQ[s]>1: B,W=with_addition(k,bound_yield(k,s)); V[f'bound95_{SL[s]}']=((E,B,W,P.sr),{},('nominal','frozen'))
+        if n[s]==0 and WQ[s]>1: B,W=with_addition(k,bound_yield(k,s)); V[f'bound95_{SL[s]}']=((E,B,W,P.sr),{},('nominal','frozen')); V[f'boundsim95_{SL[s]}']=((E,B,P.v,P.sr),{},('nominal',))
     return V
 if __name__=='__main__' and sys.argv[1]=='build':
-    R=Path(sys.argv[2]); J={'nominal':[],'frozen':[]}
+    R=Path(sys.argv[2]); only=sys.argv[3:]; J={'nominal':[],'frozen':[]}
     for sh,(lab,k) in zip(SHORT,five()):
         for v,(T,z,mo) in variants(k).items():
+            if only and not any(v.startswith(o) for o in only): continue
             done=write_set(R,f'v_{sh}__{v}',*T,**z)
             for m in mo: J[m]+=[f'v_{sh}__{v} {x}' for x in done]
             if len(done)<11: print(sh,v,'no card at',sorted(set(M)-set(done)))
     for m,j in J.items(): (R.parent/f'jobs_v_{m}.txt').write_text('\n'.join(j)+'\n'); print(m,len(j))
+if __name__=='__main__' and sys.argv[1]=='build_events':            # the most influential single events of single_event_removal.csv, in Combine
+    from influence import removed
+    R=Path(sys.argv[2]); J=[]; T=list(csv.DictReader(open(OUT/'single_event_removal.csv')))
+    for sh,(lab,k) in zip(SHORT,five()):
+        x=[r for r in T if r['method']==lab]; top=sorted(x,key=lambda r:-abs(float(r['J_change'])))[:2]+sorted(x,key=lambda r:-abs(float(r['change_m500'])))[:1]
+        for r in {id(r):r for r in top}.values():
+            c=AL.index(r['alpha']); f=int(np.argmin(abs(FE[c]-float(r['m_lo'])))); P,B,W,S=removed(k,SL.index(r['pthat_slice_GeV']),c,f); v=f"noevent_{r['pthat_slice_GeV']}_{c}_{f}"; J+=[f'v_{sh}__{v} {m}' for m in write_set(R,f'v_{sh}__{v}',edges_of(P),B,W,S)]
+    J=list(dict.fromkeys(J)); (R.parent/'jobs_ev.txt').write_text('\n'.join(J)+'\n'); print(len(J))
 if __name__=='__main__' and sys.argv[1]=='ingest':
     F=dict(zip(SHORT,five())); rows=[]
     for r in csv.reader(open(sys.argv[2])):

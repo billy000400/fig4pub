@@ -1,0 +1,32 @@
+method,architecture,dR_max,DP_min,PS_min,J_pb,source,J_over_best,min_signal_Neff,QCD_Neff_0.15-0.25,QCD_Neff_0.25-0.35,QCD_Neff_0.35-0.50,QCD_yield,signal_eff_m500_raw,signal_m1000_raw,reliability_note
+original assignment only,original,1.4,0.7,none,0.09588587,Combine,1,33,1566.55,336.7269,5.66324,17799.57,33,232,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+original assignment only,original,1.6,0.7,none,0.09931571,Combine,1.03577,39,1570.407,670.5802,5.337555,35606.37,39,422,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+original assignment only,original,1.4,0.6,none,0.1002643,Combine,1.045663,53,3173.402,539.2473,9.002512,32714.91,53,305,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+original assignment only,original,1.6,0.6,none,0.1008185,Combine,1.051443,67,3419.653,1085.904,17.40124,69111.8,67,594,no survivors in slices 200-300
+pairwise assignment only,pairwise,1.6,0.7,none,0.07371928,Combine,1,50,306.0783,894.3706,2.339167,15222.44,50,392,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+pairwise assignment only,pairwise,1.6,0.8,none,0.07500619,Combine,1.017457,25,233.1885,439.859,1.081935,6802.02,25,263,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+pairwise assignment only,pairwise,1.6,0.6,none,0.07699206,Combine,1.044395,76,796.6149,1207.282,3.827528,25484.68,76,477,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+pairwise assignment only,pairwise,1.6,0.5,none,0.08062258,Combine,1.093643,93,1567.772,1641.644,8.098171,37262.48,93,528,QCD N_eff<10 in 0.35-0.50; no survivors in slices 200-300
+original classification,original,3,0.3,0.99995,0.02453275,Combine,1,65,19.83139,30.88459,70.97693,2601.653,65,1593,no survivors in slices 200-300
+original classification,original,3,none,0.99995,0.02454103,Combine,1.000337,65,19.83139,30.91175,71.06409,2603.117,65,1598,no survivors in slices 200-300
+original classification,original,3,0.3,0.999975,0.02489814,Combine,1.014894,45,17.88744,24.19278,44.88425,1091.975,45,1055,no survivors in slices 200-300
+original classification,original,3,none,0.999975,0.02493138,Combine,1.016249,45,17.88744,24.25034,44.89215,1092.145,45,1058,no survivors in slices 200-300
+original classification,original,3,0.5,0.999975,0.02517462,Combine,1.026164,33,17.24349,19.47646,37.03512,951.7009,33,859,no survivors in slices 200-300
+original classification,original,3,0.5,0.99998,0.02530767,Combine,1.031587,28,13.46964,17.17418,27.7374,796.6717,28,736,no survivors in slices 200-300
+original classification,original,3,0.5,0.99995,0.02552284,Combine,1.040358,50,17.29339,23.76568,76.77956,2053.974,50,1286,no survivors in slices 200-300
+original classification,original,3,0.3,0.99998,0.02584869,Combine,1.05364,39,13.92066,20.77552,34.12147,924.1373,39,915,no survivors in slices 200-300
+original classification,original,3,none,0.99998,0.0258594,Combine,1.054077,39,13.92066,20.83778,34.12854,924.307,39,918,no survivors in slices 200-300
+original classification,original,3,none,0.999925,0.02595366,Combine,1.057919,87,29.83551,54.50325,130.1036,3754.375,87,2023,no survivors in slices 200-300
+original classification,original,3,0.3,0.999925,0.02595761,Combine,1.05808,87,29.83551,54.34041,129.9941,3752.56,87,2018,no survivors in slices 200-300
+original classification,original,3.5,none,0.999975,0.02644627,Combine,1.077999,112,17.95199,29.46873,172.5038,2653.793,112,2015,no survivors in slices 200-300
+original classification,original,3.5,0.3,0.999975,0.02645453,Combine,1.078335,112,17.93822,29.4068,171.153,2620.579,112,2009,no survivors in slices 200-300
+original classification,original,3,0.5,0.999925,0.02649749,Combine,1.080086,68,26.51466,40.53518,136.9558,2975.096,68,1634,no survivors in slices 200-300
+original classification,original,3,0.6,0.99995,0.02658941,Combine,1.083833,37,13.58599,25.66204,50.35319,1569.688,37,896,no survivors in slices 200-300
+original classification,original,3,none,0.9999,0.02667552,Combine,1.087343,118,39.53927,60.44836,202.5935,5014.6,118,2394,no survivors in slices 200-300
+original classification,original,3.5,0.5,0.999975,0.02669327,Combine,1.088067,86,17.24349,24.4898,140.8066,2216.895,86,1594,no survivors in slices 200-300
+original classification,original,3,0.3,0.9999,0.02671337,Combine,1.088886,118,39.43399,60.32706,201.8976,5005.197,118,2388,no survivors in slices 200-300
+original classification,original,none,0.3,0.999975,0.02686518,Combine,1.095074,121,17.93822,30.79474,153.2229,3024.738,121,2121,no survivors in slices 200-300
+original classification,original,none,none,0.999975,0.02689062,Combine,1.096111,121,17.95199,30.98452,154.9235,3059.037,121,2130,no survivors in slices 200-300
+original classification,original,3.5,0.6,0.99998,0.02694759,Combine,1.098434,57,10.66916,11.73779,69.54957,1337.829,57,929,no survivors in slices 200-300
+pairwise classification,pairwise,none,0.3,0.9996,0.0172026,Combine,1,26,1.832043,2.640478,57.42974,420.4889,26,935,QCD N_eff<10 in 0.15-0.25 0.25-0.35; no survivors in slices 200-300 300-400
+pairwise classification,pairwise,none,none,0.9996,0.01723198,Combine,1.001708,27,1.832043,2.640478,58.59227,428.1187,27,944,QCD N_eff<10 in 0.15-0.25 0.25-0.35; no survivors in slices 200-300 300-400

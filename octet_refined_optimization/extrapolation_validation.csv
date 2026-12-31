@@ -1,0 +1,319 @@
+method,PS_min,alpha,pthat_slice_GeV,raw_at_0p98,raw_simulated,raw_predicted,assumption
+original classification,0.99,0.15-0.25,300-400,182,78,84.15016,free slope
+original classification,0.99,0.15-0.25,300-400,182,78,97.33339,constant
+original classification,0.99,0.15-0.25,400-500,1300,623,648.5912,free slope
+original classification,0.99,0.15-0.25,400-500,1300,623,695.6217,constant
+original classification,0.99,0.15-0.25,500-600,4329,2241,2228.026,free slope
+original classification,0.99,0.15-0.25,500-600,4329,2241,2316.489,constant
+original classification,0.99,0.15-0.25,600-700,9372,4998,4939.071,free slope
+original classification,0.99,0.15-0.25,600-700,9372,4998,5011.851,constant
+original classification,0.99,0.25-0.35,300-400,502,251,237.2358,free slope
+original classification,0.99,0.25-0.35,300-400,502,251,268.4523,constant
+original classification,0.99,0.25-0.35,400-500,3090,1544,1553.124,free slope
+original classification,0.99,0.25-0.35,400-500,3090,1544,1653.59,constant
+original classification,0.99,0.25-0.35,500-600,9141,4773,4713.904,free slope
+original classification,0.99,0.25-0.35,500-600,9141,4773,4892.092,constant
+original classification,0.99,0.25-0.35,600-700,17725,9383,9340.492,free slope
+original classification,0.99,0.25-0.35,600-700,17725,9383,9484.837,constant
+original classification,0.99,0.35-0.50,200-300,32,13,14.31264,free slope
+original classification,0.99,0.35-0.50,200-300,32,13,20.12129,constant
+original classification,0.99,0.35-0.50,300-400,1545,816,821.9335,free slope
+original classification,0.99,0.35-0.50,300-400,1545,816,971.9955,constant
+original classification,0.99,0.35-0.50,400-500,9916,5708,5751.266,free slope
+original classification,0.99,0.35-0.50,400-500,9916,5708,6246.876,constant
+original classification,0.99,0.35-0.50,500-600,27578,16783,16688.15,free slope
+original classification,0.99,0.35-0.50,500-600,27578,16783,17376.97,constant
+original classification,0.99,0.35-0.50,600-700,46802,29094,29155.85,free slope
+original classification,0.99,0.35-0.50,600-700,46802,29094,29466.93,constant
+original classification,0.995,0.15-0.25,300-400,182,29,36.9293,free slope
+original classification,0.995,0.15-0.25,300-400,182,29,49.49812,constant
+original classification,0.995,0.15-0.25,400-500,1300,281,302.0489,free slope
+original classification,0.995,0.15-0.25,400-500,1300,281,353.9351,constant
+original classification,0.995,0.15-0.25,500-600,4329,1096,1066.153,free slope
+original classification,0.995,0.15-0.25,500-600,4329,1096,1178.841,constant
+original classification,0.995,0.15-0.25,600-700,9372,2515,2425.544,free slope
+original classification,0.995,0.15-0.25,600-700,9372,2515,2549.613,constant
+original classification,0.995,0.25-0.35,300-400,502,116,100.6629,free slope
+original classification,0.995,0.25-0.35,300-400,502,116,135.896,constant
+original classification,0.995,0.25-0.35,400-500,3090,699,714.8501,free slope
+original classification,0.995,0.25-0.35,400-500,3090,699,837.9966,constant
+original classification,0.995,0.25-0.35,500-600,9141,2285,2250.924,free slope
+original classification,0.995,0.25-0.35,500-600,9141,2285,2481.142,constant
+original classification,0.995,0.25-0.35,600-700,17725,4589,4593.901,free slope
+original classification,0.995,0.25-0.35,600-700,17725,4589,4813.127,constant
+original classification,0.995,0.35-0.50,200-300,32,4,6.141597,free slope
+original classification,0.995,0.35-0.50,200-300,32,4,11.95728,constant
+original classification,0.995,0.35-0.50,300-400,1545,404,409.1016,free slope
+original classification,0.995,0.35-0.50,300-400,1545,404,577.8857,constant
+original classification,0.995,0.35-0.50,400-500,9916,3067,3118.283,free slope
+original classification,0.995,0.35-0.50,400-500,9916,3067,3719.555,constant
+original classification,0.995,0.35-0.50,500-600,27578,9573,9456.411,free slope
+original classification,0.995,0.35-0.50,500-600,27578,9573,10352.51,constant
+original classification,0.995,0.35-0.50,600-700,46802,17110,17028.96,free slope
+original classification,0.995,0.35-0.50,600-700,46802,17110,17531.55,constant
+original classification,0.998,0.15-0.25,300-400,182,8,11.32127,free slope
+original classification,0.998,0.15-0.25,300-400,182,8,18.94828,constant
+original classification,0.998,0.15-0.25,400-500,1300,86,100.5959,free slope
+original classification,0.998,0.15-0.25,400-500,1300,86,135.6229,constant
+original classification,0.998,0.15-0.25,500-600,4329,408,355.4547,free slope
+original classification,0.998,0.15-0.25,500-600,4329,408,451.4772,constant
+original classification,0.998,0.15-0.25,600-700,9372,900,865.3589,free slope
+original classification,0.998,0.15-0.25,600-700,9372,900,979.2743,constant
+original classification,0.998,0.25-0.35,300-400,502,36,25.73289,free slope
+original classification,0.998,0.25-0.35,300-400,502,36,51.76322,constant
+original classification,0.998,0.25-0.35,400-500,3090,214,210.3611,free slope
+original classification,0.998,0.25-0.35,400-500,3090,214,319.7598,constant
+original classification,0.998,0.25-0.35,500-600,9141,735,734.6215,free slope
+original classification,0.998,0.25-0.35,500-600,9141,735,950.0154,constant
+original classification,0.998,0.25-0.35,600-700,17725,1609,1580.664,free slope
+original classification,0.998,0.25-0.35,600-700,17725,1609,1843.559,constant
+original classification,0.998,0.35-0.50,200-300,32,0,2.122294,free slope
+original classification,0.998,0.35-0.50,200-300,32,0,5.508489,constant
+original classification,0.998,0.35-0.50,300-400,1545,165,156.7669,free slope
+original classification,0.998,0.35-0.50,300-400,1545,165,266.2876,constant
+original classification,0.998,0.35-0.50,400-500,9916,1248,1307.992,free slope
+original classification,0.998,0.35-0.50,400-500,9916,1248,1717.225,constant
+original classification,0.998,0.35-0.50,500-600,27578,4213,4100.048,free slope
+original classification,0.998,0.35-0.50,500-600,27578,4213,4782.036,constant
+original classification,0.998,0.35-0.50,600-700,46802,7758,7631.464,free slope
+original classification,0.998,0.35-0.50,600-700,46802,7758,8090.757,constant
+original classification,0.999,0.15-0.25,300-400,182,1,4.340126,free slope
+original classification,0.999,0.15-0.25,300-400,182,1,8.84832,constant
+original classification,0.999,0.15-0.25,400-500,1300,26,42.44351,free slope
+original classification,0.999,0.15-0.25,400-500,1300,26,63.4149,constant
+original classification,0.999,0.15-0.25,500-600,4329,190,143.4589,free slope
+original classification,0.999,0.15-0.25,500-600,4329,190,210.7731,constant
+original classification,0.999,0.15-0.25,600-700,9372,400,376.3754,free slope
+original classification,0.999,0.15-0.25,600-700,9372,400,458.253,constant
+original classification,0.999,0.25-0.35,300-400,502,11,9.973506,free slope
+original classification,0.999,0.25-0.35,300-400,502,11,23.93713,constant
+original classification,0.999,0.25-0.35,400-500,3090,82,85.43923,free slope
+original classification,0.999,0.25-0.35,400-500,3090,82,148.013,constant
+original classification,0.999,0.25-0.35,500-600,9141,313,305.0726,free slope
+original classification,0.999,0.25-0.35,500-600,9141,313,440.1456,constant
+original classification,0.999,0.25-0.35,600-700,17725,734,669.9686,free slope
+original classification,0.999,0.25-0.35,600-700,17725,734,852.8712,constant
+original classification,0.999,0.35-0.50,200-300,32,0,0.7897196,free slope
+original classification,0.999,0.35-0.50,200-300,32,0,2.888241,constant
+original classification,0.999,0.35-0.50,300-400,1545,62,68.011,free slope
+original classification,0.999,0.35-0.50,300-400,1545,62,139.7064,constant
+original classification,0.999,0.35-0.50,400-500,9916,583,604.2293,free slope
+original classification,0.999,0.35-0.50,400-500,9916,583,902.0029,constant
+original classification,0.999,0.35-0.50,500-600,27578,2098,1987.444,free slope
+original classification,0.999,0.35-0.50,500-600,27578,2098,2514.637,constant
+original classification,0.999,0.35-0.50,600-700,46802,3923,3871.697,free slope
+original classification,0.999,0.35-0.50,600-700,46802,3923,4259.105,constant
+original classification,0.9995,0.15-0.25,300-400,182,0,1.579598,free slope
+original classification,0.9995,0.15-0.25,300-400,182,0,4.122823,constant
+original classification,0.9995,0.15-0.25,400-500,1300,13,15.50518,free slope
+original classification,0.9995,0.15-0.25,400-500,1300,13,29.53801,constant
+original classification,0.9995,0.15-0.25,500-600,4329,76,57.9847,free slope
+original classification,0.9995,0.15-0.25,500-600,4329,76,98.50446,constant
+original classification,0.9995,0.15-0.25,600-700,9372,163,158.2046,free slope
+original classification,0.9995,0.15-0.25,600-700,9372,163,214.773,constant
+original classification,0.9995,0.25-0.35,300-400,502,4,3.16427,free slope
+original classification,0.9995,0.25-0.35,300-400,502,4,10.89133,constant
+original classification,0.9995,0.25-0.35,400-500,3090,29,30.99448,free slope
+original classification,0.9995,0.25-0.35,400-500,3090,29,67.43904,constant
+original classification,0.9995,0.25-0.35,500-600,9141,123,119.4055,free slope
+original classification,0.9995,0.25-0.35,500-600,9141,123,200.9802,constant
+original classification,0.9995,0.25-0.35,600-700,17725,296,280.6348,free slope
+original classification,0.9995,0.25-0.35,600-700,17725,296,390.9439,constant
+original classification,0.9995,0.35-0.50,200-300,32,0,0.2518388,free slope
+original classification,0.9995,0.35-0.50,200-300,32,0,1.465483,constant
+original classification,0.9995,0.35-0.50,300-400,1545,28,25.73899,free slope
+original classification,0.9995,0.35-0.50,300-400,1545,28,70.89849,constant
+original classification,0.9995,0.35-0.50,400-500,9916,247,261.8691,free slope
+original classification,0.9995,0.35-0.50,400-500,9916,247,458.7798,constant
+original classification,0.9995,0.35-0.50,500-600,27578,983,913.8573,free slope
+original classification,0.9995,0.35-0.50,500-600,27578,983,1281.275,constant
+original classification,0.9995,0.35-0.50,600-700,46802,1888,1884.473,free slope
+original classification,0.9995,0.35-0.50,600-700,46802,1888,2173.037,constant
+original classification,0.9998,0.15-0.25,300-400,182,0,0.353216,free slope
+original classification,0.9998,0.15-0.25,300-400,182,0,1.539888,constant
+original classification,0.9998,0.15-0.25,400-500,1300,3,4.324348,free slope
+original classification,0.9998,0.15-0.25,400-500,1300,3,11.04598,constant
+original classification,0.9998,0.15-0.25,500-600,4329,27,16.80265,free slope
+original classification,0.9998,0.15-0.25,500-600,4329,27,36.82575,constant
+original classification,0.9998,0.15-0.25,600-700,9372,47,55.79955,free slope
+original classification,0.9998,0.15-0.25,600-700,9372,47,80.97741,constant
+original classification,0.9998,0.25-0.35,300-400,502,1,0.6543823,free slope
+original classification,0.9998,0.25-0.35,300-400,502,1,3.847879,constant
+original classification,0.9998,0.25-0.35,400-500,3090,8,7.810022,free slope
+original classification,0.9998,0.25-0.35,400-500,3090,8,23.84949,constant
+original classification,0.9998,0.25-0.35,500-600,9141,45,31.4007,free slope
+original classification,0.9998,0.25-0.35,500-600,9141,45,70.92973,constant
+original classification,0.9998,0.25-0.35,600-700,17725,83,94.12117,free slope
+original classification,0.9998,0.25-0.35,600-700,17725,83,139.7738,constant
+original classification,0.9998,0.35-0.50,200-300,32,0,0.07214691,free slope
+original classification,0.9998,0.35-0.50,200-300,32,0,0.5818567,constant
+original classification,0.9998,0.35-0.50,300-400,1545,8,8.371061,free slope
+original classification,0.9998,0.35-0.50,300-400,1545,8,28.16041,constant
+original classification,0.9998,0.35-0.50,400-500,9916,92,88.10903,free slope
+original classification,0.9998,0.35-0.50,400-500,9916,92,182.292,constant
+original classification,0.9998,0.35-0.50,500-600,27578,344,339.7205,free slope
+original classification,0.9998,0.35-0.50,500-600,27578,344,511.7608,constant
+original classification,0.9998,0.35-0.50,600-700,46802,730,704.9913,free slope
+original classification,0.9998,0.35-0.50,600-700,46802,730,865.0772,constant
+original classification,0.9999,0.15-0.25,300-400,182,0,0.1418826,free slope
+original classification,0.9999,0.15-0.25,300-400,182,0,0.7598661,constant
+original classification,0.9999,0.15-0.25,400-500,1300,2,1.764442,free slope
+original classification,0.9999,0.15-0.25,400-500,1300,2,5.446938,constant
+original classification,0.9999,0.15-0.25,500-600,4329,12,7.839773,free slope
+original classification,0.9999,0.15-0.25,500-600,4329,12,18.20433,constant
+original classification,0.9999,0.15-0.25,600-700,9372,18,27.90389,free slope
+original classification,0.9999,0.15-0.25,600-700,9372,18,40.24266,constant
+original classification,0.9999,0.25-0.35,300-400,502,0,0.2456,free slope
+original classification,0.9999,0.25-0.35,300-400,502,0,1.90542,constant
+original classification,0.9999,0.25-0.35,400-500,3090,3,3.072163,free slope
+original classification,0.9999,0.25-0.35,400-500,3090,3,11.81593,constant
+original classification,0.9999,0.25-0.35,500-600,9141,18,13.5195,free slope
+original classification,0.9999,0.25-0.35,500-600,9141,18,35.27064,constant
+original classification,0.9999,0.25-0.35,600-700,17725,35,41.99195,free slope
+original classification,0.9999,0.25-0.35,600-700,17725,35,69.65236,constant
+original classification,0.9999,0.35-0.50,200-300,32,0,0.02510666,free slope
+original classification,0.9999,0.35-0.50,200-300,32,0,0.2984776,constant
+original classification,0.9999,0.35-0.50,300-400,1545,4,3.341198,free slope
+original classification,0.9999,0.35-0.50,300-400,1545,4,14.44593,constant
+original classification,0.9999,0.35-0.50,400-500,9916,40,39.5306,free slope
+original classification,0.9999,0.35-0.50,400-500,9916,40,93.67424,constant
+original classification,0.9999,0.35-0.50,500-600,27578,159,161.9736,free slope
+original classification,0.9999,0.35-0.50,500-600,27578,159,263.6679,constant
+original classification,0.9999,0.35-0.50,600-700,46802,344,351.2867,free slope
+original classification,0.9999,0.35-0.50,600-700,46802,344,447.3241,constant
+original classification,0.99995,0.15-0.25,300-400,182,0,0.1333542,free slope
+original classification,0.99995,0.15-0.25,300-400,182,0,0.4061353,constant
+original classification,0.99995,0.15-0.25,400-500,1300,2,1.203986,free slope
+original classification,0.99995,0.15-0.25,400-500,1300,2,2.904551,constant
+original classification,0.99995,0.15-0.25,500-600,4329,9,4.578499,free slope
+original classification,0.99995,0.15-0.25,500-600,4329,9,9.666452,constant
+original classification,0.99995,0.15-0.25,600-700,9372,9,16.77926,free slope
+original classification,0.99995,0.15-0.25,600-700,9372,9,21.54294,constant
+original classification,0.99995,0.25-0.35,300-400,502,0,0.06278657,free slope
+original classification,0.99995,0.25-0.35,300-400,502,0,0.9588832,constant
+original classification,0.99995,0.25-0.35,400-500,3090,1,1.034246,free slope
+original classification,0.99995,0.25-0.35,400-500,3090,1,5.952771,constant
+original classification,0.99995,0.25-0.35,500-600,9141,9,4.812871,free slope
+original classification,0.99995,0.25-0.35,500-600,9141,9,17.75185,constant
+original classification,0.99995,0.25-0.35,600-700,17725,14,19.19073,free slope
+original classification,0.99995,0.25-0.35,600-700,17725,14,35.33431,constant
+original classification,0.99995,0.35-0.50,200-300,32,0,0.009903694,free slope
+original classification,0.99995,0.35-0.50,200-300,32,0,0.1602233,constant
+original classification,0.99995,0.35-0.50,300-400,1545,4,1.317208,free slope
+original classification,0.99995,0.35-0.50,300-400,1545,4,7.748176,constant
+original classification,0.99995,0.35-0.50,400-500,9916,14,19.65802,free slope
+original classification,0.99995,0.35-0.50,400-500,9916,14,50.45393,constant
+original classification,0.99995,0.35-0.50,500-600,27578,72,80.65321,free slope
+original classification,0.99995,0.35-0.50,500-600,27578,72,142.4148,constant
+original classification,0.99995,0.35-0.50,600-700,46802,180,172.8521,free slope
+original classification,0.99995,0.35-0.50,600-700,46802,180,240.669,constant
+pairwise classification,0.99,0.15-0.25,400-500,32,9,12.4468,free slope
+pairwise classification,0.99,0.15-0.25,400-500,32,9,12.19126,constant
+pairwise classification,0.99,0.15-0.25,500-600,137,57,52.05195,free slope
+pairwise classification,0.99,0.15-0.25,500-600,137,57,52.0991,constant
+pairwise classification,0.99,0.15-0.25,600-700,360,164,135.4164,free slope
+pairwise classification,0.99,0.15-0.25,600-700,360,164,136.1982,constant
+pairwise classification,0.99,0.25-0.35,300-400,35,11,10.02509,free slope
+pairwise classification,0.99,0.25-0.35,300-400,35,11,14.5345,constant
+pairwise classification,0.99,0.25-0.35,400-500,258,84,87.69532,free slope
+pairwise classification,0.99,0.25-0.35,400-500,258,84,107.2596,constant
+pairwise classification,0.99,0.25-0.35,500-600,990,354,370.9212,free slope
+pairwise classification,0.99,0.25-0.35,500-600,990,354,412.3948,constant
+pairwise classification,0.99,0.25-0.35,600-700,2084,808,818.1612,free slope
+pairwise classification,0.99,0.25-0.35,600-700,2084,808,868.2004,constant
+pairwise classification,0.99,0.35-0.50,300-400,539,189,195.036,free slope
+pairwise classification,0.99,0.35-0.50,300-400,539,189,269.3977,constant
+pairwise classification,0.99,0.35-0.50,400-500,4393,1839,1838.183,free slope
+pairwise classification,0.99,0.35-0.50,400-500,4393,1839,2201.182,constant
+pairwise classification,0.99,0.35-0.50,500-600,13063,5936,5966.24,free slope
+pairwise classification,0.99,0.35-0.50,500-600,13063,5936,6560.704,constant
+pairwise classification,0.99,0.35-0.50,600-700,22320,10771,10705.24,free slope
+pairwise classification,0.99,0.35-0.50,600-700,22320,10771,11189.38,constant
+pairwise classification,0.995,0.15-0.25,400-500,32,4,3.070119,free slope
+pairwise classification,0.995,0.15-0.25,400-500,32,4,3.984233,constant
+pairwise classification,0.995,0.15-0.25,500-600,137,13,17.08016,free slope
+pairwise classification,0.995,0.15-0.25,500-600,137,13,17.10575,constant
+pairwise classification,0.995,0.15-0.25,600-700,360,54,43.1989,free slope
+pairwise classification,0.995,0.15-0.25,600-700,360,54,44.53183,constant
+pairwise classification,0.995,0.25-0.35,300-400,35,4,2.872491,free slope
+pairwise classification,0.995,0.25-0.35,300-400,35,4,5.416588,constant
+pairwise classification,0.995,0.25-0.35,400-500,258,22,29.25365,free slope
+pairwise classification,0.995,0.25-0.35,400-500,258,22,40.0287,constant
+pairwise classification,0.995,0.25-0.35,500-600,990,115,129.4461,free slope
+pairwise classification,0.995,0.25-0.35,500-600,990,115,154.0884,constant
+pairwise classification,0.995,0.25-0.35,600-700,2084,300,287.6134,free slope
+pairwise classification,0.995,0.25-0.35,600-700,2084,300,323.6057,constant
+pairwise classification,0.995,0.35-0.50,300-400,539,53,64.41962,free slope
+pairwise classification,0.995,0.35-0.50,300-400,539,53,122.8256,constant
+pairwise classification,0.995,0.35-0.50,400-500,4393,676,696.7754,free slope
+pairwise classification,0.995,0.35-0.50,400-500,4393,676,1006.159,constant
+pairwise classification,0.995,0.35-0.50,500-600,13063,2444,2443.041,free slope
+pairwise classification,0.995,0.35-0.50,500-600,13063,2444,3005.367,constant
+pairwise classification,0.995,0.35-0.50,600-700,22320,4767,4616.325,free slope
+pairwise classification,0.995,0.35-0.50,600-700,22320,4767,5113.753,constant
+pairwise classification,0.998,0.15-0.25,400-500,32,0,0.7042334,free slope
+pairwise classification,0.998,0.15-0.25,400-500,32,0,0.6663229,constant
+pairwise classification,0.998,0.15-0.25,500-600,137,3,3.15832,free slope
+pairwise classification,0.998,0.15-0.25,500-600,137,3,2.843057,constant
+pairwise classification,0.998,0.15-0.25,600-700,360,8,9.331249,free slope
+pairwise classification,0.998,0.15-0.25,600-700,360,8,7.458991,constant
+pairwise classification,0.998,0.25-0.35,300-400,35,0,0.4160192,free slope
+pairwise classification,0.998,0.25-0.35,300-400,35,0,1.139944,constant
+pairwise classification,0.998,0.25-0.35,400-500,258,3,4.943339,free slope
+pairwise classification,0.998,0.25-0.35,400-500,258,3,8.429019,constant
+pairwise classification,0.998,0.25-0.35,500-600,990,25,22.76794,free slope
+pairwise classification,0.998,0.25-0.35,500-600,990,25,32.38951,constant
+pairwise classification,0.998,0.25-0.35,600-700,2084,54,60.48189,free slope
+pairwise classification,0.998,0.25-0.35,600-700,2084,54,68.53128,constant
+pairwise classification,0.998,0.35-0.50,300-400,539,7,12.05819,free slope
+pairwise classification,0.998,0.35-0.50,300-400,539,7,34.67961,constant
+pairwise classification,0.998,0.35-0.50,400-500,4393,160,147.4246,free slope
+pairwise classification,0.998,0.35-0.50,400-500,4393,160,284.5447,constant
+pairwise classification,0.998,0.35-0.50,500-600,13063,574,607.0146,free slope
+pairwise classification,0.998,0.35-0.50,500-600,13063,574,855.242,constant
+pairwise classification,0.998,0.35-0.50,600-700,22320,1240,1213.576,free slope
+pairwise classification,0.998,0.35-0.50,600-700,22320,1240,1454.683,constant
+pairwise classification,0.999,0.15-0.25,400-500,32,0,0.3181178,free slope
+pairwise classification,0.999,0.15-0.25,400-500,32,0,0.1508141,constant
+pairwise classification,0.999,0.15-0.25,500-600,137,1,1.13289,free slope
+pairwise classification,0.999,0.15-0.25,500-600,137,1,0.6396888,constant
+pairwise classification,0.999,0.15-0.25,600-700,360,1,2.99553,free slope
+pairwise classification,0.999,0.15-0.25,600-700,360,1,1.713984,constant
+pairwise classification,0.999,0.25-0.35,300-400,35,0,0.08782994,free slope
+pairwise classification,0.999,0.25-0.35,300-400,35,0,0.2781959,constant
+pairwise classification,0.999,0.25-0.35,400-500,258,1,1.070559,free slope
+pairwise classification,0.999,0.25-0.35,400-500,258,1,2.055412,constant
+pairwise classification,0.999,0.25-0.35,500-600,990,4,6.252225,free slope
+pairwise classification,0.999,0.25-0.35,500-600,990,4,7.954486,constant
+pairwise classification,0.999,0.25-0.35,600-700,2084,15,14.19852,free slope
+pairwise classification,0.999,0.25-0.35,600-700,2084,15,16.63081,constant
+pairwise classification,0.999,0.35-0.50,300-400,539,1,2.388333,free slope
+pairwise classification,0.999,0.35-0.50,300-400,539,1,10.54787,constant
+pairwise classification,0.999,0.35-0.50,400-500,4393,37,34.4086,free slope
+pairwise classification,0.999,0.35-0.50,400-500,4393,37,86.7549,constant
+pairwise classification,0.999,0.35-0.50,500-600,13063,153,154.1759,free slope
+pairwise classification,0.999,0.35-0.50,500-600,13063,153,261.3869,constant
+pairwise classification,0.999,0.35-0.50,600-700,22320,342,337.7099,free slope
+pairwise classification,0.999,0.35-0.50,600-700,22320,342,446.2005,constant
+pairwise classification,0.9995,0.15-0.25,400-500,32,0,0.1409842,free slope
+pairwise classification,0.9995,0.15-0.25,400-500,32,0,0.02193659,constant
+pairwise classification,0.9995,0.15-0.25,500-600,137,0,0.4493238,free slope
+pairwise classification,0.9995,0.15-0.25,500-600,137,0,0.09476871,constant
+pairwise classification,0.9995,0.15-0.25,600-700,360,0,0.8906859,free slope
+pairwise classification,0.9995,0.15-0.25,600-700,360,0,0.2539235,constant
+pairwise classification,0.9995,0.25-0.35,300-400,35,0,0.03503207,free slope
+pairwise classification,0.9995,0.25-0.35,300-400,35,0,0.03950711,constant
+pairwise classification,0.9995,0.25-0.35,400-500,258,0,0.2775701,free slope
+pairwise classification,0.9995,0.25-0.35,400-500,258,0,0.2927591,constant
+pairwise classification,0.9995,0.25-0.35,500-600,990,0,1.19651,free slope
+pairwise classification,0.9995,0.25-0.35,500-600,990,0,1.14316,constant
+pairwise classification,0.9995,0.25-0.35,600-700,2084,2,2.261421,free slope
+pairwise classification,0.9995,0.25-0.35,600-700,2084,2,2.368475,constant
+pairwise classification,0.9995,0.35-0.50,300-400,539,0,0.3467416,free slope
+pairwise classification,0.9995,0.35-0.50,300-400,539,0,2.306516,constant
+pairwise classification,0.9995,0.35-0.50,400-500,4393,6,6.043336,free slope
+pairwise classification,0.9995,0.35-0.50,400-500,4393,6,19.00824,constant
+pairwise classification,0.9995,0.35-0.50,500-600,13063,28,30.41054,free slope
+pairwise classification,0.9995,0.35-0.50,500-600,13063,28,57.48173,constant
+pairwise classification,0.9995,0.35-0.50,600-700,22320,75,67.93442,free slope
+pairwise classification,0.9995,0.35-0.50,600-700,22320,75,97.52368,constant

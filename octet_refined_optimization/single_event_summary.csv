@@ -1,0 +1,6 @@
+method,single_event_removals_tested,minimum_weight_tested,largest_J_change,J_event,largest_change_at_500,event_at_500,largest_change_any_mass,removals_changing_J_over_1pct,removals_changing_J_over_3pct
+CMS baseline,81,7,-0.003152733,300-400 alpha 0.25-0.35 m2j 788-838,-0.004128844,300-400 alpha 0.15-0.25 m2j 419-453,0.01589272,0,0
+original assignment only,71,0.9,-0.003592973,700-800 alpha 0.25-0.35 m2j 1058-1118,-0.009956813,400-500 alpha 0.15-0.25 m2j 453-489,0.02160478,0,0
+pairwise assignment only,97,0.9,-0.01467392,1000-1100 alpha 0.35-0.50 m2j 1058-1118,-0.1357274,1000-1100 alpha 0.35-0.50 m2j 1058-1118,0.1357274,1,0
+original classification,86,0.9,-0.02835516,700-800 alpha 0.25-0.35 m2j 788-838,-0.06930814,1000-1100 alpha 0.35-0.50 m2j 1530-1607,0.07635574,6,0
+pairwise classification,41,0.9,-0.05884573,400-500 alpha 0.35-0.50 m2j 649-693,-0.139006,400-500 alpha 0.35-0.50 m2j 649-693,0.1934586,11,2

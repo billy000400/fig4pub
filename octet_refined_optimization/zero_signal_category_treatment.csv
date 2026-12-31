@@ -1,0 +1,7 @@
+method,mc_statistics,J_ratio,limit_ratio_m500,limit_ratio_m600,limit_ratio_m700,limit_ratio_m800,limit_ratio_m900,limit_ratio_m1000,limit_ratio_m1100,limit_ratio_m1200,limit_ratio_m1300,limit_ratio_m1400,limit_ratio_m1500
+original assignment only,profiled,0.9930035,0.9256754,1,1,1,1,1,1,1,1,1,1
+original assignment only,frozen,0.9972488,0.9701494,1,1,1,1,1,1,1,1,1,1
+pairwise assignment only,profiled,1,1,1,1,1,1,1,1,1,1,1,1
+pairwise assignment only,frozen,1,1,1,1,1,1,1,1,1,1,1,1
+pairwise classification,profiled,0.9984964,0.9909501,1,0.9953703,1,1,0.9971837,1,1,1,1,1
+pairwise classification,frozen,0.9986707,0.9880478,1,1,0.997396,1,1,1,1,1,1,1

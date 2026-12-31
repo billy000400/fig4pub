@@ -1,0 +1,6 @@
+method,bins,bins_Neff_below_4,bins_Neff_below_10,bins_with_one_raw_event,yield_fraction_in_bins_Neff_below_4,yield_fraction_in_bins_Neff_below_10,median_bin_Neff
+CMS baseline,100,10,14,3,3.553099e-07,4.8099e-07,101.1594
+original assignment only,51,8,10,5,2.555066e-06,3.960347e-06,75.42277
+pairwise assignment only,65,14,19,4,3.834346e-05,4.14218e-05,82.66155
+original classification,46,17,28,3,0.04287924,0.09868922,5.958624
+pairwise classification,24,14,18,5,0.02175416,0.476151,2.343067

@@ -1,0 +1,13 @@
+configuration,description,strategy,architecture,dR_max,DP_min,PS_min,eligible,J_combine_pb,improvement_over_cms,original_over_pairwise,classification_over_assignment,min_signal_Neff,min_QCD_Neff,min_QCD_Neff_alpha
+A,earlier grid; signal and per-category QCD N_eff >= 25,assignment_only,original,1.4,0.5,none,27,0.1058399,1.301316,1.293466,,75,28.77679,0.35-0.50
+A,earlier grid; signal and per-category QCD N_eff >= 25,assignment_only,pairwise,1.8,0.8,none,27,0.08182656,1.683208,1.293466,,27,59.45311,0.35-0.50
+A,earlier grid; signal and per-category QCD N_eff >= 25,classification,original,3,none,0.9999,252,0.02667552,5.163204,0.6348459,3.967678,118,39.53927,0.15-0.25
+A,earlier grid; signal and per-category QCD N_eff >= 25,classification,pairwise,3.5,0.3,0.998,111,0.04201889,3.277839,0.6348459,1.947375,216,25.87012,0.15-0.25
+B,earlier grid; signal N_eff >= 25,assignment_only,original,1.4,0.7,none,34,0.09588587,1.436407,1.300689,,33,5.66324,0.35-0.50
+B,earlier grid; signal N_eff >= 25,assignment_only,pairwise,1.6,0.7,none,38,0.07371928,1.868319,1.300689,,50,2.339167,0.35-0.50
+B,earlier grid; signal N_eff >= 25,classification,original,3,0.3,0.99995,327,0.02453275,5.614175,1.196644,3.908484,65,19.83139,0.15-0.25
+B,earlier grid; signal N_eff >= 25,classification,pairwise,3.5,0.5,0.9995,151,0.02050129,6.718169,1.196644,3.595835,27,5.442174,0.15-0.25
+C,expanded grid; signal N_eff >= 25,assignment_only,original,1.4,0.7,none,53,0.09588587,1.436407,1.300689,,33,5.66324,0.35-0.50
+C,expanded grid; signal N_eff >= 25,assignment_only,pairwise,1.6,0.7,none,60,0.07371928,1.868319,1.300689,,50,2.339167,0.35-0.50
+C,expanded grid; signal N_eff >= 25,classification,original,3,0.3,0.99995,592,0.02453275,5.614175,1.426107,3.908484,65,19.83139,0.15-0.25
+C,expanded grid; signal N_eff >= 25,classification,pairwise,none,0.3,0.9996,263,0.0172026,8.006417,1.426107,4.285358,26,1.832043,0.15-0.25

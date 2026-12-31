@@ -965,3 +965,10 @@ publication choices**. No existing figure or result in this repository was repla
 [`octet_optimization_diagnostics/`](octet_optimization_diagnostics/OCTET_OPTIMIZATION_DIAGNOSTICS.md) — why the architecture ranking with event classification
 depends on the QCD statistics requirement: score distributions, scan coverage, bin-level
 templates, the Combine statistical model, and signal mispairing. It selects no final working point.
+
+## Octet refined optimization, 2026-12-30
+
+[`octet_refined_optimization/`](octet_refined_optimization/OCTET_REFINED_OPTIMIZATION.md) — nominal working points of the four SPA-Net strategies under one
+frozen prescription, and their robustness: QCD slice coverage, simulation statistics, category removal,
+binning, empty slices, single events and low-mass pairing. It includes a separate draft for Section 5.C.
+No existing figure or result in this repository was replaced.

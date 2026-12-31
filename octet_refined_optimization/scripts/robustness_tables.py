@@ -20,9 +20,9 @@ if __name__=='__main__':
     for t,v in [(f'without alpha {AL[c]}',f'without_{CH[c]}') for c in range(3)]+[('bins with QCD N_eff >= 4','bins_qcd_neff4')]:
         for mc in('profiled','frozen'): ratios(t+(', frozen' if mc=='frozen' else ''),lambda l:J(l,v,mc))
     for t,v in (('missing slices extrapolated, carried slope','fill_carried_slope'),('missing slices extrapolated, free slope','fill_free_slope'),('missing slices extrapolated, constant retention','fill_constant')):
-        for mc in('profiled','frozen'): ratios(t+(', frozen' if mc=='frozen' else ''),lambda l:J(l,v if has(l,v) else 'fill_carried_slope',mc))
+        w=v.replace('fill_','fillsim_'); ratios(t,lambda l:J(l,w if has(l,w) else 'fillsim_carried_slope')); ratios(t+', frozen',lambda l:J(l,v if has(l,v) else 'fill_carried_slope','frozen')); ratios(t+', with statistical error of the addition',lambda l:J(l,v if has(l,v) else 'fill_carried_slope'))
     for s in('100-200','200-300','300-400'):
-        ratios(f'95% bound in slice {s} where it is empty',lambda l:J(l,f'bound95_{s}' if has(l,f'bound95_{s}') else 'nominal'))
+        ratios(f'95% bound in slice {s} where it is empty',lambda l:J(l,f'boundsim95_{s}' if has(l,f'boundsim95_{s}') else 'nominal')); ratios(f'95% bound in slice {s} where it is empty, frozen',lambda l:J(l,f'bound95_{s}' if has(l,f'bound95_{s}') else 'nominal','frozen')); ratios(f'95% bound in slice {s} where it is empty, with statistical error of the addition',lambda l:J(l,f'bound95_{s}' if has(l,f'bound95_{s}') else 'nominal'))
     write('robustness_summary.csv',sm)
     lo=[]
     for l,k in F:
@@ -40,17 +40,23 @@ if __name__=='__main__':
     for l,k in F:
         for (a,v,mc),_ in V.items():
             if a==l and(v.startswith('fill') or v.startswith('bound')):
-                Y=extrapolated(k,v[5:].replace('_',' ')) if v.startswith('fill') else None; x=L(l,v,mc)/L(l,'nominal',mc); ms.append(dict(method=l,addition=v,mc_statistics=mc,added_yield=float(Y.sum()) if Y is not None else None,nominal_yield=float(sum(b.sum() for b in get(k).b)),J_ratio=gm(x),**{f'limit_ratio_m{m}':y for m,y in zip(M,x)}))
+                Y=extrapolated(k,v.split('_',1)[1].replace('_',' ')) if v.startswith('fill') else None; x=L(l,v,mc)/L(l,'nominal',mc); ms.append(dict(method=l,addition=v,mc_statistics=mc,added_yield=float(Y.sum()) if Y is not None else None,nominal_yield=float(sum(b.sum() for b in get(k).b)),J_ratio=gm(x),**{f'limit_ratio_m{m}':y for m,y in zip(M,x)}))
     write('missing_slice_limits.csv',ms)
     kz=[]
     for l,k in F:
         if has(l,'keep_zero_signal_categories'):
             for mc in('profiled','frozen'): x=L(l,'keep_zero_signal_categories',mc)/L(l,'nominal',mc); kz.append(dict(method=l,mc_statistics=mc,J_ratio=gm(x),**{f'limit_ratio_m{m}':y for m,y in zip(M,x)}))
     write('zero_signal_category_treatment.csv',kz)
+    ev=[]; T={(r['method'],r['pthat_slice_GeV'],AL.index(r['alpha']),r['m_lo']):r for r in csv.DictReader(open(OUT/'single_event_removal.csv'))}
+    for l,k in F:
+        for (a,v,mc),_ in V.items():
+            if a==l and v.startswith('noevent'):
+                _x,s,c,f=v.split('_'); r=T[l,s,int(c),'%g'%FE[int(c)][int(f)]]; x=L(l,v)/L(l,'nominal')-1; ev.append(dict(method=l,pthat_slice_GeV=s,alpha=AL[int(c)],m_lo=r['m_lo'],m_hi=r['m_hi'],weight=r['weight'],J_change_combine=gm(x+1)-1,J_change_approx=float(r['J_change']),**{f'change_m{m}':y for m,y in zip(M,x)}))
+    write('single_event_removal_combine.csv',ev)
+    for r in ev: print(r['method'],r['pthat_slice_GeV'],r['alpha'],r['m_lo'],round(r['J_change_combine'],4),round(r['J_change_approx'],4),round(r['change_m500'],3))
     for r in sm: print(r['scenario'],[None if r[x] is None else round(r[x],3) for x in list(r)[6:]])
     for r in lo:
         if r['mc_statistics']=='profiled': print(r['method'],r['removed_alpha'],r['geometric_mean_impact'] and round(r['geometric_mean_impact'],3),r['masses_without_a_limit'],r['impact_m500'])
     for r in ab: print(r['method'],r['alpha'],r['bins_nominal'],r['bins_alternative'],round(r['min_bin_Neff_alternative'],2),r['requirement_met'],round(r['J_ratio'],4),round(r['J_ratio_frozen'],4),round(r['limit_ratio_m500'],3))
     for r in ms: print(r['method'],r['addition'],r['mc_statistics'],r['added_yield'] and round(r['added_yield'],1),round(r['nominal_yield'],1),round(r['J_ratio'],3))
     print(kz)
-    x=[]                                  # approximate-likelihood check of the binomial bound per (slice, category)

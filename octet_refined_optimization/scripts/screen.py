@@ -1,10 +1,10 @@
 """Phase 1, step 1: approximate objective of every new candidate, and the list of candidates that need Combine."""
 from shared import *; from concurrent.futures import ProcessPoolExecutor; import multiprocessing as mp
-def ap(L): return approx(L)
-def many(T,n=8):
+def ap(a): return approx(a[0],frozen=a[1])
+def many(T,n=8,frozen=False):
     ch=[list(range(len(T)))[i::32] for i in range(32)]; ch=[c for c in ch if c]; o=[None]*len(T)
     with ProcessPoolExecutor(n) as ex:
-        for c,v in zip(ch,ex.map(ap,[[T[i] for i in c] for c in ch])):
+        for c,v in zip(ch,ex.map(ap,[([T[i] for i in c],frozen) for c in ch])):
             for i,x in zip(c,v): o[i]=x
     return o
 AX=[[1.2,1.4,1.6,1.8,2.,2.2,2.5,3.,3.5,INF],[0.,.3,.5,.6,.7,.8,.85,.9,.95]]
